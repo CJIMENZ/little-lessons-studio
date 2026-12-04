@@ -24,7 +24,7 @@ for (const lesson of players) {
     }
   });
 
-  // Two children can choose either lesson without competing audio.
+  // Pause the other lessons when one starts playing.
   video.addEventListener("play", () => {
     for (const other of players) {
       if (other !== lesson) other.querySelector("video").pause();
