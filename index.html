@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6eddf">
+  <meta name="description" content="Two quiet, illustrated videos for learning letters and counting.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; font-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Little Lessons</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div>
+        <h1>Little<br class="title-break"> Lessons</h1>
+        <p>Look, listen, and say it together.</p>
+      </div>
+      <img src="media/cover.webp" width="563" height="300" alt="">
+    </header>
+
+    <section class="library" aria-label="Lessons">
+      <article class="lesson">
+        <header>
+          <h2 id="letters">Letters A–Z</h2>
+          <span class="runtime">2:48</span>
+        </header>
+        <div class="player">
+          <video controls playsinline preload="none" width="1280" height="720"
+            poster="media/letters-a-z.webp" aria-labelledby="letters">
+            <source src="media/letters-a-z.mp4" type="video/mp4">
+            <track src="media/letters-a-z.en.vtt" kind="captions" srclang="en" label="English" default>
+            Your browser does not support embedded video. <a href="media/letters-a-z.mp4">Open Letters A–Z</a>.
+          </video>
+          <button class="play" type="button" aria-label="Play Letters A–Z" hidden>
+            <span aria-hidden="true"></span> Play
+          </button>
+        </div>
+        <p class="player-status" role="status" hidden></p>
+        <p>Say each letter and name its picture, from apple to zipper.</p>
+      </article>
+
+      <article class="lesson">
+        <header>
+          <h2 id="counting">Count up and back</h2>
+          <span class="runtime">3:46</span>
+        </header>
+        <div class="player">
+          <video controls playsinline preload="none" width="1280" height="720"
+            poster="media/count-up-and-back.webp" aria-labelledby="counting">
+            <source src="media/count-up-and-back.mp4" type="video/mp4">
+            <track src="media/count-up-and-back.en.vtt" kind="captions" srclang="en" label="English" default>
+            Your browser does not support embedded video. <a href="media/count-up-and-back.mp4">Open Count up and back</a>.
+          </video>
+          <button class="play" type="button" aria-label="Play Count up and back" hidden>
+            <span aria-hidden="true"></span> Play
+          </button>
+        </div>
+        <p class="player-status" role="status" hidden></p>
+        <p>Count to ten and back to one. Point to each picture as you count.</p>
+      </article>
+    </section>
+
+    <aside class="activity" aria-labelledby="activity-title">
+      <div>
+        <h2 id="activity-title">Play away from the screen</h2>
+        <p>Find a letter, name a picture, or take turns counting.</p>
+      </div>
+      <a href="media/little-lessons-play-cards.pdf">Print play cards <span>(PDF)</span></a>
+    </aside>
+  </main>
+</body>
+</html>
