@@ -21,9 +21,20 @@ npm install
 node scripts/build-timeline.mjs      # measures every take, lays out scenes, writes timeline.json + captions
 node scripts/synth-sfx.mjs           # only if the sound effects change
 npx remotion studio src/index.ts     # preview with audio
-npx remotion render src/index.ts LL01 out/ll01-v2-picture.mp4 --muted --gl=angle --crf=16 --props='{"withAudio":false}'
+npx remotion render src/index.ts LL01 out/ll01-v2-picture.mp4 --muted --gl=angle --crf=16 --props='{"withAudio":false,"theme":"light"}'
 node scripts/mix.mjs out/ll01-v2-picture.mp4   # voice + sfx stems, -19 LUFS master, final 1080p and 720p MP4s
+# dark cut: same composition, timeline, captions and audio, only the theme prop changes
+npx remotion render src/index.ts LL01 out/ll01-v2-dark-picture.mp4 --muted --gl=angle --crf=16 --props='{"withAudio":false,"theme":"dark"}'
+node scripts/mix.mjs --mux-only out/ll01-v2-dark-picture.mp4 dark   # reuses the same master WAV unchanged
 ```
+
+## Themes
+
+`src/themes.ts` holds one token set per theme (`light`, `dark`): paper, grain, vignette, text colours,
+per-letter colour lift, Three.js lights (including a warm rim light on dark), shadow vs. glow for objects,
+object palette adjustments (dark browns lifted so hats, nests and hair don't sink into the page), halo strength,
+and title/end card tiles. The composition takes a single `theme` prop; no scene is duplicated.
+The light tokens reproduce the first published v2 cut pixel for pixel.
 
 ## Changing things for v3
 

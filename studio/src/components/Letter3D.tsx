@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { SVGLoader } from 'three/examples/jsm/loaders/SVGLoader.js';
 import glyphs from '../data/glyphs.json';
 import { W, H } from '../theme';
+import { theme } from '../themes';
 
 type Glyph = { d: string; advance: number; bbox: [number, number, number, number] };
 const G = glyphs as unknown as Record<string, Glyph>;
@@ -41,27 +42,31 @@ const TileMesh: React.FC<{ tile: Tile }> = ({ tile }) => {
   return (
     <group position={[wx, wy, 0.02 + tile.lift]} rotation={[tile.rotX ?? 0, tile.rotY ?? 0, tile.rotZ]} scale={[s, s, s]}>
       <mesh geometry={geo} castShadow receiveShadow>
-        <meshPhysicalMaterial color={tile.color} roughness={0.58} metalness={0} sheen={0.6} sheenRoughness={0.8} sheenColor={'#fff3e0'} clearcoat={0.08} transparent opacity={tile.opacity} />
+        <meshPhysicalMaterial color={tile.color} roughness={0.58} metalness={0} sheen={0.6} sheenRoughness={0.8} sheenColor={theme().three.sheenColor} clearcoat={0.08} transparent opacity={tile.opacity} />
       </mesh>
     </group>
   );
 };
 
 /** Transparent WebGL layer: soft-lit extruded letters casting real shadows onto an invisible paper plane. */
-export const Letters3D: React.FC<{ tiles: Tile[]; camDrift: number; shadowOpacity?: number }> = ({ tiles, camDrift, shadowOpacity = 0.2 }) => (
+export const Letters3D: React.FC<{ tiles: Tile[]; camDrift: number }> = ({ tiles, camDrift }) => {
+  const L = theme().three;
+  return (
   <ThreeCanvas width={W} height={H} shadows="soft" flat linear={false} gl={{ alpha: true, antialias: true, preserveDrawingBuffer: true }}
     camera={{ fov: FOV, position: [camDrift * 0.5, -0.25 + camDrift * 0.12, CAM_Z], near: 0.1, far: 100 }}
     style={{ position: 'absolute', inset: 0 }}>
-    <ambientLight intensity={0.55} color={'#fff1de'} />
-    <hemisphereLight args={['#fff6e8', '#c9a27a', 0.35]} />
-    <directionalLight position={[-4.5, 6, 9]} intensity={1.45} color={'#fff4e2'} castShadow
+    <ambientLight intensity={L.ambient} color={L.ambientColor} />
+    <hemisphereLight args={L.hemi} />
+    <directionalLight position={[-4.5, 6, 9]} intensity={L.key} color={L.keyColor} castShadow
       shadow-mapSize-width={2048} shadow-mapSize-height={2048} shadow-bias={-0.0004} shadow-radius={8}
       shadow-camera-left={-8} shadow-camera-right={8} shadow-camera-top={6} shadow-camera-bottom={-6} shadow-camera-near={1} shadow-camera-far={30} />
-    <directionalLight position={[5, -2, 6]} intensity={0.35} color={'#ffe0c0'} />
+    <directionalLight position={[5, -2, 6]} intensity={L.fill} color={L.fillColor} />
+    {L.rim > 0 && <directionalLight position={[4, 6, -1.5]} intensity={L.rim} color={L.rimColor} />}
     <mesh position={[0, 0, 0]} receiveShadow>
       <planeGeometry args={[40, 24]} />
-      <shadowMaterial color={'#5a3d2a'} opacity={shadowOpacity} transparent />
+      <shadowMaterial color={L.shadowColor} opacity={L.shadowOpacity} transparent />
     </mesh>
     {tiles.map((tile, i) => <TileMesh key={i} tile={tile} />)}
   </ThreeCanvas>
-);
+  );
+};

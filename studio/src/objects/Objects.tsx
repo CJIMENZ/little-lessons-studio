@@ -4,6 +4,7 @@
 // mt = seconds since the signature motion started (negative before it), t = seconds since scene start.
 import React from 'react';
 import { C } from '../theme';
+import { theme } from '../themes';
 import { bump, wobble, ramp, easeInOut, easeOut, clamp01, lerp } from '../anim';
 
 export type ObjProps = { t: number; mt: number; ml: number };
@@ -65,7 +66,7 @@ const Boy: Obj = ({ mt, t }) => {
       <g transform={rot(tilt, 200, 290)}>
         <circle cx="112" cy="215" r="17" fill={C.skin} /><circle cx="288" cy="215" r="17" fill={C.skin} />
         <circle cx="200" cy="205" r="90" fill={C.skin} />
-        <path d="M108 200 C100 112 160 92 205 96 C255 92 303 120 292 200 C272 158 240 148 200 148 C160 148 130 162 108 200Z" fill="#4B3228" />
+        <path d="M108 200 C100 112 160 92 205 96 C255 92 303 120 292 200 C272 158 240 148 200 148 C160 148 130 162 108 200Z" fill={C.hair} />
         <g transform={`translate(0 215) scale(1 ${blink.toFixed(3)}) translate(0 -215)`}>
           <circle cx="165" cy="215" r="10" fill="#2f2019" /><circle cx="235" cy="215" r="10" fill="#2f2019" />
         </g>
@@ -290,13 +291,24 @@ const Leaf: Obj = ({ mt, ml }) => {
   );
 };
 
+/** Halo gradient: light theme keeps its original two stops; dark uses the theme's softer warm falloff. */
+const Halo: React.FC<{ id: string; color: string }> = ({ id, color }) => {
+  const h = theme().object.halo;
+  return (
+    <radialGradient id={id}>
+      {h ? h.stops.map(([o, a]) => <stop key={o} offset={o} stopColor={h.color} stopOpacity={a} />)
+        : <><stop offset="0" stopColor={color} stopOpacity="1" /><stop offset="1" stopColor={color} stopOpacity="0" /></>}
+    </radialGradient>
+  );
+};
+
 const Moon: Obj = ({ mt, t }) => {
   const glow = 0.18 + 0.5 * bump(mt, 0, 1.6) + 0.05 * Math.sin(t * 1.2);
   const tw = (k: number) => 0.4 + 0.5 * bump(mt, 0.2 + k * 0.35, 0.8);
   return (
     <g>
-      <defs><radialGradient id="moonGlow"><stop offset="0" stopColor="#FCE7A8" stopOpacity="1" /><stop offset="1" stopColor="#FCE7A8" stopOpacity="0" /></radialGradient></defs>
-      <circle cx="215" cy="200" r="190" fill="url(#moonGlow)" opacity={glow} />
+      <defs><Halo id="moonGlow" color="#FCE7A8" /></defs>
+      <circle cx="215" cy="200" r="190" fill="url(#moonGlow)" opacity={glow * theme().object.glow} />
       <path d="M262 62 A140 140 0 1 0 340 282 A112 112 0 1 1 262 62Z" fill="#F0C560" />
       <path d="M262 62 A140 140 0 0 0 150 330 A140 140 0 0 1 262 62Z" fill="#fff" opacity=".18" />
       <circle cx="150" cy="195" r="11" fill={C.mustardD} opacity=".25" /><circle cx="185" cy="268" r="8" fill={C.mustardD} opacity=".25" /><circle cx="125" cy="262" r="6" fill={C.mustardD} opacity=".25" />
@@ -409,8 +421,8 @@ const Star: Obj = ({ mt, t }) => {
   const s = 1 + 0.07 * b;
   return (
     <g>
-      <defs><radialGradient id="starGlow"><stop offset="0" stopColor="#FBE3A0" stopOpacity="1" /><stop offset="1" stopColor="#FBE3A0" stopOpacity="0" /></radialGradient></defs>
-      <circle cx="200" cy="212" r="200" fill="url(#starGlow)" opacity={0.15 + 0.5 * b} />
+      <defs><Halo id="starGlow" color="#FBE3A0" /></defs>
+      <circle cx="200" cy="212" r="200" fill="url(#starGlow)" opacity={(0.15 + 0.5 * b) * theme().object.glow} />
       <g transform={`translate(200 212) rotate(${(10 * easeInOut(clamp01(mt / 1.5)) + 2 * Math.sin(t * 0.7)).toFixed(2)}) scale(${s.toFixed(4)}) translate(-200 -212)`}>
         <polygon points={starPts} fill={C.mustard} stroke={C.mustard} strokeWidth="22" strokeLinejoin="round" />
         <polygon points={starPts} fill="#F3C35E" stroke="#F3C35E" strokeWidth="8" strokeLinejoin="round" />
