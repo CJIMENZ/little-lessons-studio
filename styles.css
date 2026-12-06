@@ -183,3 +183,6 @@ a { color: var(--green); }
 .version-links { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: baseline; }
 .site-versions { margin-top: 1rem; color: var(--secondary); }
 .version .version-variant { margin: 0 .15rem .5rem; color: var(--secondary); font-size: .92rem; font-style: italic; }
+.theme-choice { display: flex; gap: .5rem; margin: .6rem .15rem 0 !important; }
+.theme-button { min-height: 40px; padding: .3rem .85rem; border: 1px solid var(--line); border-radius: 1.2rem; background: var(--panel); color: var(--ink); font: 600 .92rem/1 system-ui, sans-serif; cursor: pointer; }
+.theme-button[aria-pressed="true"] { background: #573d31; border-color: #573d31; color: #fff9ed; }

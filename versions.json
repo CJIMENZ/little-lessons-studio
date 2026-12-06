@@ -5,15 +5,50 @@
       "id": "ll01",
       "code": "LL01",
       "title": "Letters A–Z",
-      "note": "The main lesson page keeps v1 until a newer version is approved. v2 and v3 each come in two theme variants of the same cut, light and dark, to compare.",
+      "note": "The main lesson page plays v4 (light screen, with a dark-screen choice). Every earlier cut stays here to compare.",
       "versions": [
+        {
+          "id": "v4",
+          "variantOf": "v4",
+          "date": "2026-12-06",
+          "runtime": "3:16",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll01/v4/letters-a-z-v4.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1v8ux0G73CfOeB6hTX8y-N2drQ4-37rl7",
+          "theme": "light",
+          "summary": "One scene per letter, A to Z. Light screen.",
+          "changes": [
+            "Exactly one scene and one spoken line per letter, A to Z in order (the second A “alligator” and second B “banana” scenes are gone, with their snap and bite sounds)",
+            "Same look, motion and narration as v3; separate title and “The end” cards; captions and sound retimed"
+          ],
+          "video": "media/versions/ll01/v4/letters-a-z-v4-light-1080p.mp4",
+          "poster": "media/versions/ll01/v4/letters-a-z-v4-light-poster.jpg",
+          "contactSheet": "media/versions/ll01/v4/ll01-v4-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v4",
+          "variantOf": "v4",
+          "date": "2026-12-06",
+          "runtime": "3:16",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll01/v4/letters-a-z-v4.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1v8ux0G73CfOeB6hTX8y-N2drQ4-37rl7",
+          "theme": "dark",
+          "summary": "One scene per letter, A to Z. Dark screen; same timing, narration and captions as the light screen.",
+          "changes": [
+            "Theme variant of v4: identical timing, audio and captions"
+          ],
+          "video": "media/versions/ll01/v4/letters-a-z-v4-dark-1080p.mp4",
+          "poster": "media/versions/ll01/v4/letters-a-z-v4-dark-poster.jpg",
+          "contactSheet": "media/versions/ll01/v4/ll01-v4-dark-contact-sheet.jpg"
+        },
         {
           "id": "v3",
           "theme": "light",
           "variantOf": "v3",
           "date": "2026-12-06",
           "runtime": "3:29",
-          "status": "Awaiting CJ’s notes",
+          "status": "Kept for comparison; v4 removes the doubled A and B scenes",
           "summary": "Refined motion after the first review: clear gestures, real 3D objects, clean scene changes and slower narration. Light theme.",
           "changes": [
             "Every picture now does one clear gesture with a small anticipation and a soft settle, timed just after the spoken word (the alligator opens wide and snaps once, the feather floats down along an S, the train and wagon roll in and stop, the kite rises, the umbrella opens, the boy waves)",
@@ -35,7 +70,7 @@
           "variantOf": "v3",
           "date": "2026-12-06",
           "runtime": "3:29",
-          "status": "Awaiting CJ’s notes",
+          "status": "Kept for comparison; v4 removes the doubled A and B scenes",
           "summary": "The same v3 cut on the warm near-black page. Dark theme.",
           "changes": [
             "Theme variant of v3: same composition, timing, narration, sounds and captions as v3 · light"
