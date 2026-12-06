@@ -52,4 +52,9 @@ mkdirSync(new URL('../public/audio/sfx/', import.meta.url), { recursive: true })
   const note = (f) => buf(1.1).map((_, i) => (Math.sin(2 * Math.PI * f * i / SR) + 0.25 * Math.sin(2 * Math.PI * f * 3.9 * i / SR) * Math.exp(-i / SR / 0.05)) * env(i, 0.003, 0.32));
   [[523.25, 0], [659.25, 0.35], [783.99, 0.7]].forEach(([f, at]) => mixInto(x, note(f), at, 1));
   wav('xylophone', fadeOut(normalize(x, -9))); }
-console.log('sfx: snap bite drum xylophone');
+// tick: a tiny soft wooden tick for each counted picture (LL02)
+{ const x = buf(0.25);
+  const tone = buf(0.25).map((_, i) => (Math.sin(2 * Math.PI * 1180 * i / SR) * 0.6 + Math.sin(2 * Math.PI * 620 * i / SR) * 0.4) * env(i, 0.002, 0.035));
+  mixInto(x, tone, 0, 1);
+  wav('tick', fadeOut(normalize(biquad(x, 'lp', 3000), -12))); }
+console.log('sfx: snap bite drum xylophone tick');

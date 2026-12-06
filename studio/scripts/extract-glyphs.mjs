@@ -11,7 +11,7 @@ const font = opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + bu
 const em = font.unitsPerEm;
 const f = (n) => +(n / em).toFixed(5);
 const out = {};
-for (const ch of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') {
+for (const ch of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789') {
   const g = font.charToGlyph(ch);
   const parts = [];
   for (const c of g.path.commands) {

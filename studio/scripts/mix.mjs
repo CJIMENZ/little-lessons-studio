@@ -8,8 +8,10 @@ import { readFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const tl = JSON.parse(readFileSync(`${root}/src/data/timeline.json`, 'utf8'));
-const VER = JSON.parse(readFileSync(`${root}/src/data/cues.json`, 'utf8')).version; // e.g. v3
+// Episode selection (default LL01): TIMELINE=src/data/ll02-timeline.json EPID=ll02 SLUG=count-up-and-back
+const tl = JSON.parse(readFileSync(`${root}/${process.env.TIMELINE ?? 'src/data/timeline.json'}`, 'utf8'));
+const VER = tl.version ?? JSON.parse(readFileSync(`${root}/src/data/cues.json`, 'utf8')).version; // e.g. v3
+const EPID = process.env.EPID ?? 'll01', SLUG = process.env.SLUG ?? 'letters-a-z';
 const out = `${root}/out/audio`; mkdirSync(out, { recursive: true });
 const total = tl.totalF / tl.fps;
 const SFX_GAIN_DB = -9; // sound effects sit well under the voice
@@ -31,8 +33,9 @@ const muxOnly = process.argv[2] === '--mux-only';
 const voice = [], sfx = [];
 for (const s of tl.scenes) {
   const base = s.absStartF / tl.fps;
-  voice.push({ file: s.voice.wav, at: base + Math.round(s.voice.atS * tl.fps) / tl.fps, gainDb: 0 });
+  for (const v of [s.voice, ...(s.counts ?? []).map((c) => c.voice)]) voice.push({ file: v.wav, at: base + Math.round(v.atS * tl.fps) / tl.fps, gainDb: 0 });
   if (s.sfx) sfx.push({ file: `public/audio/sfx/${s.sfx.name}.wav`, at: base + Math.round(s.sfx.atS * tl.fps) / tl.fps, gainDb: SFX_GAIN_DB, pan: SFX_PAN });
+  for (const c of s.counts ?? []) sfx.push({ file: 'public/audio/sfx/tick.wav', at: base + Math.round(c.hitS * tl.fps) / tl.fps, gainDb: -16, pan: SFX_PAN });
 }
 if (!muxOnly) { stem('voice', voice); stem('sfx', sfx); }
 
@@ -48,21 +51,21 @@ sh(['-i', `${out}/voice-proc.wav`, '-i', `${out}/sfx-raw.wav`, '-filter_complex'
 const pre = loud(`${out}/premix.wav`);
 const gain = +(-19 - pre.I).toFixed(2);
 // same gain on both stems, so stems sum to the master
-for (const n of ['voice-proc', 'sfx-raw']) sh(['-i', `${out}/${n}.wav`, '-af', `volume=${gain}dB${n.startsWith('voice') ? ',alimiter=limit=0.70:attack=5:release=80:level=false' : ''}`, '-c:a', 'pcm_s24le', `${out}/${n.startsWith('voice') ? `ll01-${VER}-voice-stem` : `ll01-${VER}-sfx-stem`}.wav`]);
-sh(['-i', `${out}/ll01-${VER}-voice-stem.wav`, '-i', `${out}/ll01-${VER}-sfx-stem.wav`, '-filter_complex', '[0][1]amix=inputs=2:normalize=0,alimiter=limit=0.70:attack=5:release=80:level=false', '-c:a', 'pcm_s24le', `${out}/ll01-${VER}-mix.wav`]);
-const fin = loud(`${out}/ll01-${VER}-mix.wav`);
-console.log(JSON.stringify({ premix: pre, gainDb: gain, master: fin, voiceStem: loud(`${out}/ll01-${VER}-voice-stem.wav`), sfxStem: loud(`${out}/ll01-${VER}-sfx-stem.wav`) }));
+for (const n of ['voice-proc', 'sfx-raw']) sh(['-i', `${out}/${n}.wav`, '-af', `volume=${gain}dB${n.startsWith('voice') ? ',alimiter=limit=0.70:attack=5:release=80:level=false' : ''}`, '-c:a', 'pcm_s24le', `${out}/${n.startsWith('voice') ? `${EPID}-${VER}-voice-stem` : `${EPID}-${VER}-sfx-stem`}.wav`]);
+sh(['-i', `${out}/${EPID}-${VER}-voice-stem.wav`, '-i', `${out}/${EPID}-${VER}-sfx-stem.wav`, '-filter_complex', '[0][1]amix=inputs=2:normalize=0,alimiter=limit=0.70:attack=5:release=80:level=false', '-c:a', 'pcm_s24le', `${out}/${EPID}-${VER}-mix.wav`]);
+const fin = loud(`${out}/${EPID}-${VER}-mix.wav`);
+console.log(JSON.stringify({ premix: pre, gainDb: gain, master: fin, voiceStem: loud(`${out}/${EPID}-${VER}-voice-stem.wav`), sfxStem: loud(`${out}/${EPID}-${VER}-sfx-stem.wav`) }));
 
 }
 const pic = muxOnly ? process.argv[3] : process.argv[2];
 const variant = muxOnly ? process.argv[4] : null; // e.g. "dark"
 if (pic) {
   const tag = variant ? `-${variant}` : '';
-  const fin1080 = `${root}/out/letters-a-z-${VER}${tag}-1080p.mp4`, fin720 = `${root}/out/letters-a-z-${VER}${tag}-720p.mp4`;
+  const fin1080 = `${root}/out/${SLUG}-${VER}${tag}-1080p.mp4`, fin720 = `${root}/out/${SLUG}-${VER}${tag}-720p.mp4`;
   const enc = (scale, kbps, file) => {
-    const v = ['-i', pic, '-i', `${out}/ll01-${VER}-mix.wav`, '-map', '0:v', '-map', '1:a', ...(scale ? ['-vf', `scale=${scale}:flags=lanczos`] : []), '-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-b:v', `${kbps}k`, '-maxrate', `${Math.round(kbps * 1.8)}k`, '-bufsize', `${kbps * 4}k`, '-g', '60', '-movflags', '+faststart'];
-    sh([...v, '-pass', '1', '-passlogfile', `${out}/x264${tag}`, '-an', '-f', 'mp4', '/dev/null']);
-    sh([...v, '-pass', '2', '-passlogfile', `${out}/x264${tag}`, '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-shortest', file]);
+    const v = ['-i', pic, '-i', `${out}/${EPID}-${VER}-mix.wav`, '-map', '0:v', '-map', '1:a', ...(scale ? ['-vf', `scale=${scale}:flags=lanczos`] : []), '-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-b:v', `${kbps}k`, '-maxrate', `${Math.round(kbps * 1.8)}k`, '-bufsize', `${kbps * 4}k`, '-g', '60', '-movflags', '+faststart'];
+    sh([...v, '-pass', '1', '-passlogfile', `${out}/x264-${EPID}${tag}`, '-an', '-f', 'mp4', '/dev/null']);
+    sh([...v, '-pass', '2', '-passlogfile', `${out}/x264-${EPID}${tag}`, '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-shortest', file]);
   };
   enc(null, 780, fin1080); // v3: keeps the 1080p file under 25 MB at 3:29
   enc('1280:720', 600, fin720);

@@ -11,24 +11,26 @@ const tileAt = (ch: string, color: string, x: number, y: number, h: number, t: n
 };
 const fadeUp = (t: number, at: number, len = 0.9) => { const p = easeOut((t - at) / len); return { opacity: clamp01(p * 1.3), transform: `translateY(${(1 - p) * 20}px)` }; };
 
-export const TitleCard: React.FC<{ durS: number; exitS: number }> = ({ durS, exitS }) => {
+export const TitleCard: React.FC<{ durS: number; exitS: number; chars?: string[]; title?: string }> = ({ durS, exitS, chars = ['A', 'B', 'C'], title = 'Letters A to Z' }) => {
   const t = useCurrentFrame() / useVideoConfig().fps;
   const th = theme(); const T = th.cardTiles;
   const ex = easeInOut(clamp01((t - (durS - exitS)) / exitS));
-  const tiles = [tileAt('A', T.A, 640, 400, 240, t, 0.15, ex), tileAt('B', T.B, 960, 400, 240, t, 0.45, ex), tileAt('C', T.C, 1280, 400, 240, t, 0.75, ex)];
+  const cols = [T.A, T.B, T.C];
+  const tiles = chars.map((ch, i) => tileAt(ch, cols[i % 3], 960 + (i - (chars.length - 1) / 2) * 320, 400, 240, t, 0.15 + 0.3 * i, ex));
   return (
     <AbsoluteFill>
       <Letters3D tiles={tiles} camDrift={Math.sin(t * 0.3) * 0.3} shadowScale={1 - ex} />
       <div style={{ position: 'absolute', top: 128, width: '100%', textAlign: 'center', fontFamily: SERIF, fontWeight: 600, fontSize: 44, color: th.muted, letterSpacing: 2, ...fadeUp(t, 0.6), ...(ex > 0 ? { opacity: 1 - ex } : {}) }}>Little Lessons</div>
-      <div style={{ position: 'absolute', top: 660, width: '100%', textAlign: 'center', fontFamily: SERIF, fontWeight: 600, fontSize: 112, color: th.ink, ...fadeUp(t, 2.6), ...(ex > 0 ? { opacity: 1 - ex } : {}) }}>Letters A to Z</div>
+      <div style={{ position: 'absolute', top: 660, width: '100%', textAlign: 'center', fontFamily: SERIF, fontWeight: 600, fontSize: 112, color: th.ink, ...fadeUp(t, 2.6), ...(ex > 0 ? { opacity: 1 - ex } : {}) }}>{title}</div>
     </AbsoluteFill>
   );
 };
 
-export const EndCard: React.FC<{ durS: number }> = ({ durS }) => {
+export const EndCard: React.FC<{ durS: number; left?: string; right?: string }> = ({ durS, left = 'A', right = 'Z' }) => {
   const t = useCurrentFrame() / useVideoConfig().fps;
   const th = theme(); const T = th.cardTiles;
-  const tiles = [tileAt('A', T.A, 720, 420, 300, t, 0.2), tileAt('Z', T.Z, 1200, 420, 300, t, 0.7)];
+  const side = (word: string, cx: number, col: string, at: number) => word.split('').map((ch, i) => tileAt(ch, col, cx + (i - (word.length - 1) / 2) * 190, 420, 300, t, at));
+  const tiles = [...side(left, 720, T.A, 0.2), ...side(right, 1200, T.Z, 0.7)];
   const out = 1 - clamp01((t - (durS - 1.6)) / 1.5) * 0.85; // gently quiets the picture, never to black
   return (
     <AbsoluteFill>

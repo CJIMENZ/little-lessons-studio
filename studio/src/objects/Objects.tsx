@@ -689,3 +689,6 @@ export const OBJECTS: Record<string, { C: Obj; shadowY: number; shadowRx: number
   xylophone: { C: Xylophone, shadowY: 300, shadowRx: 175, entrance: 'slide', scale: 1.28 },
   zipper: { C: Zipper, shadowY: 378, shadowRx: 100, entrance: 'slide', scale: 1.18 },
 };
+
+/** The 2D drawings of objects that LL01 v3+ shows in 3D; LL02 uses them small, for counting. */
+export const DRAWINGS_2D: Record<string, Obj> = { apple: Apple, egg: Egg, moon: Moon, orange: Orange, pear: Pear, star: Star };
