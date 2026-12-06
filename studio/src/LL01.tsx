@@ -1,7 +1,6 @@
 import React from 'react';
-import { AbsoluteFill, Audio, Easing, Sequence, staticFile } from 'remotion';
-import { TransitionSeries, linearTiming } from '@remotion/transitions';
-import { fade } from '@remotion/transitions/fade';
+import { AbsoluteFill, Audio, Sequence, Series, staticFile, useCurrentFrame } from 'remotion';
+import { Paper } from './components/Paper';
 import timeline from './data/timeline.json';
 import { LetterScene, LetterSceneData } from './components/LetterScene';
 import { TitleCard, EndCard } from './components/Cards';
@@ -16,16 +15,18 @@ const fps = timeline.fps;
 export const LL01: React.FC<{ withAudio?: boolean; theme?: ThemeName }> = ({ withAudio = true, theme: themeName = 'light' }) => {
   setTheme(themeName); // one theme per render; every component reads its tokens from here
   ensureFonts();
+  const frame = useCurrentFrame();
   let letterIndex = 0;
   return (
     <AbsoluteFill style={{ background: theme().paper }}>
-      <TransitionSeries>
-        {scenes.flatMap((s, i) => {
-          const node = s.kind === 'title' ? <TitleCard /> : s.kind === 'end' ? <EndCard durS={s.durS} /> : <LetterScene s={{ ...(s as unknown as LetterSceneData), index: letterIndex++ }} />;
-          const seq = <TransitionSeries.Sequence key={s.id} durationInFrames={s.durF}>{node}</TransitionSeries.Sequence>;
-          return i === 0 ? [seq] : [<TransitionSeries.Transition key={`${s.id}-x`} presentation={fade()} timing={linearTiming({ durationInFrames: timeline.xfadeF, easing: Easing.inOut(Easing.sin) })} />, seq];
+      {/* one steady page for the whole episode; scenes play back to back and never overlap */}
+      <Paper t={frame / fps} tint="#E9C9A0" drift={0} />
+      <Series>
+        {scenes.map((s) => {
+          const node = s.kind === 'title' ? <TitleCard durS={s.durS} exitS={(s as { exitS?: number }).exitS ?? 0.5} /> : s.kind === 'end' ? <EndCard durS={s.durS} /> : <LetterScene s={{ ...(s as unknown as LetterSceneData), index: letterIndex++ }} />;
+          return <Series.Sequence key={s.id} durationInFrames={s.durF}>{node}</Series.Sequence>;
         })}
-      </TransitionSeries>
+      </Series>
       {withAudio && scenes.map((s) => (
         <React.Fragment key={`a-${s.id}`}>
           <Sequence from={s.absStartF + Math.round(s.voice.atS * fps)} layout="none"><Audio src={staticFile(s.voice.wav.replace(/^public\//, ''))} /></Sequence>

@@ -1,4 +1,5 @@
-import React, { useMemo } from 'react';
+import React, { useLayoutEffect, useMemo } from 'react';
+import { useThree } from '@react-three/fiber';
 import { ThreeCanvas } from '@remotion/three';
 import * as THREE from 'three';
 import { SVGLoader } from 'three/examples/jsm/loaders/SVGLoader.js';
@@ -19,7 +20,7 @@ export const glyphGeometry = (ch: string) => {
   const shapes = data.paths.flatMap((p) => SVGLoader.createShapes(p));
   const [x1, y1, x2, y2] = g.bbox;
   const h = y2 - y1;
-  const geo = new THREE.ExtrudeGeometry(shapes, { depth: 0.13 * h, bevelEnabled: true, bevelThickness: 0.035 * h, bevelSize: 0.018 * h, bevelSegments: 5, curveSegments: 20 });
+  const geo = new THREE.ExtrudeGeometry(shapes, { depth: 0.3 * h, bevelEnabled: true, bevelThickness: 0.06 * h, bevelSize: 0.028 * h, bevelSegments: 8, curveSegments: 22 });
   geo.translate(-(x1 + x2) / 2, -(y1 + y2) / 2, 0);
   geo.scale(1 / h, 1 / h, 1 / h);
   geo.computeVertexNormals();
@@ -40,7 +41,7 @@ const TileMesh: React.FC<{ tile: Tile }> = ({ tile }) => {
   const [wx, wy] = toWorld(tile.x, tile.y);
   const s = (tile.heightPx / PX) * (tile.scale ?? 1);
   return (
-    <group position={[wx, wy, 0.02 + tile.lift]} rotation={[tile.rotX ?? 0, tile.rotY ?? 0, tile.rotZ]} scale={[s, s, s]}>
+    <group position={[wx, wy, 0.06 + tile.lift]} rotation={[tile.rotX ?? 0, tile.rotY ?? 0, tile.rotZ]} scale={[s, s, s]}>
       <mesh geometry={geo} castShadow receiveShadow>
         <meshPhysicalMaterial color={tile.color} roughness={0.58} metalness={0} sheen={0.6} sheenRoughness={0.8} sheenColor={theme().three.sheenColor} clearcoat={0.08} transparent opacity={tile.opacity} />
       </mesh>
@@ -48,8 +49,19 @@ const TileMesh: React.FC<{ tile: Tile }> = ({ tile }) => {
   );
 };
 
+/** Moves the camera every frame (the Canvas camera prop is only read once, at creation). */
+const CameraRig: React.FC<{ drift: number }> = ({ drift }) => {
+  const { camera } = useThree();
+  useLayoutEffect(() => {
+    camera.position.set(drift * 0.9, -0.25 + drift * 0.2, CAM_Z);
+    camera.lookAt(drift * 0.25, 0, 0);
+    camera.updateMatrixWorld();
+  }, [camera, drift]);
+  return null;
+};
+
 /** Transparent WebGL layer: soft-lit extruded letters casting real shadows onto an invisible paper plane. */
-export const Letters3D: React.FC<{ tiles: Tile[]; camDrift: number }> = ({ tiles, camDrift }) => {
+export const Letters3D: React.FC<{ tiles: Tile[]; camDrift: number; shadowScale?: number; children?: React.ReactNode }> = ({ tiles, camDrift, shadowScale = 1, children }) => {
   const L = theme().three;
   return (
   <ThreeCanvas width={W} height={H} shadows="soft" flat linear={false} gl={{ alpha: true, antialias: true, preserveDrawingBuffer: true }}
@@ -64,9 +76,11 @@ export const Letters3D: React.FC<{ tiles: Tile[]; camDrift: number }> = ({ tiles
     {L.rim > 0 && <directionalLight position={[4, 6, -1.5]} intensity={L.rim} color={L.rimColor} />}
     <mesh position={[0, 0, 0]} receiveShadow>
       <planeGeometry args={[40, 24]} />
-      <shadowMaterial color={L.shadowColor} opacity={L.shadowOpacity} transparent />
+      <shadowMaterial color={L.shadowColor} opacity={L.shadowOpacity * shadowScale} transparent />
     </mesh>
     {tiles.map((tile, i) => <TileMesh key={i} tile={tile} />)}
+    {children}
+    <CameraRig drift={camDrift} />
   </ThreeCanvas>
   );
 };

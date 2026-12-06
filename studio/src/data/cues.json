@@ -1,7 +1,7 @@
 {
   "episode": "LL01",
   "title": "Letters A–Z",
-  "version": "v2",
+  "version": "v3",
   "voice": {
     "provider": "ElevenLabs",
     "name": "Gabriella - Warm Narrator",
@@ -27,9 +27,10 @@
       "text": "A is for apple.",
       "object": "apple",
       "color": "#B9503C",
-      "wordStart": 1.04,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AB-01.mp3"
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AB-01.mp3"
     },
     {
       "id": "LL01-AB-02",
@@ -38,8 +39,9 @@
       "text": "A is for alligator.",
       "object": "alligator",
       "color": "#5E8A52",
-      "wordStart": 1.12,
       "sfx": "snap",
+      "wordStart": 1.12,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AB-02.mp3"
     },
     {
@@ -49,8 +51,9 @@
       "text": "B is for boy.",
       "object": "boy",
       "color": "#3E7F7C",
-      "wordStart": 1.12,
       "sfx": null,
+      "wordStart": 1.12,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AB-03.mp3"
     },
     {
@@ -60,8 +63,9 @@
       "text": "B is for banana.",
       "object": "banana",
       "color": "#B98322",
-      "wordStart": 1.2,
       "sfx": "bite",
+      "wordStart": 1.2,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AB-04.mp3"
     },
     {
@@ -71,9 +75,10 @@
       "text": "C is for a cat.",
       "object": "cat",
       "color": "#C0702E",
-      "wordStart": 1.2,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-C.mp3"
+      "wordStart": 2,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-C.mp3"
     },
     {
       "id": "LL01-AZ-D",
@@ -82,8 +87,9 @@
       "text": "D is for a drum.",
       "object": "drum",
       "color": "#B4473A",
-      "wordStart": 1.52,
       "sfx": "drum",
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-D.mp3"
     },
     {
@@ -93,9 +99,10 @@
       "text": "E is for an egg.",
       "object": "egg",
       "color": "#8C6A4A",
-      "wordStart": 1.52,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-E.mp3"
+      "wordStart": 2.32,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-E.mp3"
     },
     {
       "id": "LL01-AZ-F",
@@ -104,8 +111,9 @@
       "text": "F is for a feather.",
       "object": "feather",
       "color": "#3E7F7C",
-      "wordStart": 1.44,
       "sfx": null,
+      "wordStart": 1.44,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-F.mp3"
     },
     {
@@ -115,8 +123,9 @@
       "text": "G is for a gift.",
       "object": "gift",
       "color": "#B4473A",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-G.mp3"
     },
     {
@@ -126,9 +135,10 @@
       "text": "H is for a hat.",
       "object": "hat",
       "color": "#3E6F8C",
-      "wordStart": 1.36,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-H.mp3"
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-H.mp3"
     },
     {
       "id": "LL01-AZ-I",
@@ -137,9 +147,10 @@
       "text": "I is for an igloo.",
       "object": "igloo",
       "color": "#4C7896",
-      "wordStart": 1.52,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-I.mp3"
+      "wordStart": 2.52,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-I.mp3"
     },
     {
       "id": "LL01-AZ-J",
@@ -148,8 +159,9 @@
       "text": "J is for a jar.",
       "object": "jar",
       "color": "#3E7F7C",
-      "wordStart": 1.6,
       "sfx": null,
+      "wordStart": 1.6,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-J.mp3"
     },
     {
@@ -159,9 +171,10 @@
       "text": "K is for a kite.",
       "object": "kite",
       "color": "#B4473A",
-      "wordStart": 1.44,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-K.mp3"
+      "wordStart": 2,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-K.mp3"
     },
     {
       "id": "LL01-AZ-L",
@@ -170,9 +183,10 @@
       "text": "L is for a leaf.",
       "object": "leaf",
       "color": "#5E8A52",
-      "wordStart": 1.44,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-L.mp3"
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-L.mp3"
     },
     {
       "id": "LL01-AZ-M",
@@ -181,9 +195,10 @@
       "text": "M is for a moon.",
       "object": "moon",
       "color": "#9A7624",
-      "wordStart": 1.44,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-M.mp3"
+      "wordStart": 2.16,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-M.mp3"
     },
     {
       "id": "LL01-AZ-N",
@@ -192,9 +207,10 @@
       "text": "N is for a nest.",
       "object": "nest",
       "color": "#7B5442",
-      "wordStart": 1.36,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-N.mp3"
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-N.mp3"
     },
     {
       "id": "LL01-AZ-O",
@@ -203,8 +219,9 @@
       "text": "O is for an orange.",
       "object": "orange",
       "color": "#C0702E",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-O.mp3"
     },
     {
@@ -214,9 +231,10 @@
       "text": "P is for a pear.",
       "object": "pear",
       "color": "#6E8A3E",
-      "wordStart": 1.36,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-P.mp3"
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-P.mp3"
     },
     {
       "id": "LL01-AZ-Q",
@@ -225,8 +243,9 @@
       "text": "Q is for a quilt.",
       "object": "quilt",
       "color": "#8A5E8C",
-      "wordStart": 1.6,
       "sfx": null,
+      "wordStart": 1.6,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-Q.mp3"
     },
     {
@@ -236,8 +255,9 @@
       "text": "R is for a rocket.",
       "object": "rocket",
       "color": "#B4473A",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-R.mp3"
     },
     {
@@ -247,9 +267,10 @@
       "text": "S is for a star.",
       "object": "star",
       "color": "#A9781E",
-      "wordStart": 1.12,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-S.mp3"
+      "wordStart": 2,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-S.mp3"
     },
     {
       "id": "LL01-AZ-T",
@@ -258,9 +279,10 @@
       "text": "T is for a train.",
       "object": "train",
       "color": "#3E7F7C",
-      "wordStart": 1.36,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-T.mp3"
+      "wordStart": 1.92,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-T.mp3"
     },
     {
       "id": "LL01-AZ-U",
@@ -269,8 +291,9 @@
       "text": "U is for an umbrella.",
       "object": "umbrella",
       "color": "#7E5C8C",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-U.mp3"
     },
     {
@@ -280,8 +303,9 @@
       "text": "V is for a vase.",
       "object": "vase",
       "color": "#3E7F7C",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-V.mp3"
     },
     {
@@ -291,8 +315,9 @@
       "text": "W is for a wagon.",
       "object": "wagon",
       "color": "#B4473A",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-W.mp3"
     },
     {
@@ -302,8 +327,9 @@
       "text": "X is for a xylophone.",
       "object": "xylophone",
       "color": "#4C7896",
-      "wordStart": 1.36,
       "sfx": "xylophone",
+      "wordStart": 1.36,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-X.mp3"
     },
     {
@@ -313,8 +339,9 @@
       "text": "Y is for yarn.",
       "object": "yarn",
       "color": "#B9503C",
-      "wordStart": 1.2,
       "sfx": null,
+      "wordStart": 1.2,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-Y.mp3"
     },
     {
@@ -324,9 +351,10 @@
       "text": "Z is for a zipper.",
       "object": "zipper",
       "color": "#3E7F7C",
-      "wordStart": 1.44,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-Z.mp3"
+      "wordStart": 1.76,
+      "trimStart": 1.2,
+      "take": "assets/voice-takes-v3/LL01-AZ-Z.mp3"
     }
   ]
 }

@@ -35,6 +35,7 @@ export type Theme = {
     specular: number;
     glow: number;                      // strength of halos (moon, star)
     halo: { color: string; stops: [number, number][] } | null; // dark: softer, warmer halo falloff
+    tint3D: (c: string) => string;     // colour adjustment for real 3D objects
   };
   cardTiles: { A: string; B: string; C: string; Z: string };
 };
@@ -67,6 +68,7 @@ export const LIGHT: Theme = {
     specular: 0.35,
     glow: 1,
     halo: null,
+    tint3D: (c) => c,
   },
   cardTiles: { A: '#B9503C', B: '#3E7F7C', C: '#B98322', Z: '#3E7F7C' },
 };
@@ -105,6 +107,7 @@ export const DARK: Theme = {
     specular: 0.28,
     glow: 0.55,
     halo: { color: '#E8C27E', stops: [[0, 0.7], [0.3, 0.32], [0.62, 0.08], [1, 0]] },
+    tint3D: (c) => mix(c, '#3a2c20', 0.2),
   },
   cardTiles: { A: lift('#B9503C'), B: lift('#3E7F7C'), C: lift('#B98322'), Z: lift('#3E7F7C') },
 };

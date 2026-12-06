@@ -1,8 +1,8 @@
 {
   "fps": 30,
-  "xfadeF": 27,
-  "totalF": 5352,
-  "totalS": 178.4,
+  "xfadeF": 0,
+  "totalF": 6259,
+  "totalS": 208.633,
   "scenes": [
     {
       "kind": "title",
@@ -13,12 +13,13 @@
         "dur": 3.36,
         "onset": 0.111,
         "offset": 3.157,
-        "atS": 1.2
+        "atS": 1.6
       },
-      "durS": 6.76,
+      "exitS": 0.55,
+      "durS": 7.31,
       "startS": 0,
       "startF": 0,
-      "durF": 203,
+      "durF": 219,
       "absStartF": 0
     },
     {
@@ -29,24 +30,26 @@
       "text": "A is for apple.",
       "object": "apple",
       "color": "#B9503C",
-      "wordStart": 1.04,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AB-01.mp3",
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AB-01.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AB-01.wav",
-        "dur": 1.68,
-        "onset": 0,
-        "offset": 1.54,
-        "atS": 1.05
+        "dur": 2.8,
+        "onset": 0.267,
+        "offset": 2.607,
+        "atS": 1
       },
-      "wordAtS": 2.01,
-      "motionAtS": 2.89,
+      "wordAtS": 3,
+      "motionAtS": 3.807,
       "motionLenS": 1.5,
-      "durS": 6.39,
-      "startS": 5.86,
-      "startF": 176,
-      "durF": 192,
-      "absStartF": 176
+      "exitS": 0.55,
+      "durS": 7.207,
+      "startS": 7.31,
+      "startF": 219,
+      "durF": 216,
+      "absStartF": 219
     },
     {
       "kind": "letter",
@@ -56,27 +59,29 @@
       "text": "A is for alligator.",
       "object": "alligator",
       "color": "#5E8A52",
-      "wordStart": 1.12,
       "sfx": {
         "name": "snap",
-        "atS": 3.735
+        "atS": 3.785
       },
+      "wordStart": 1.12,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AB-02.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AB-02.wav",
         "dur": 2,
         "onset": 0,
         "offset": 1.835,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.09,
-      "motionAtS": 3.185,
+      "wordAtS": 2.04,
+      "motionAtS": 3.035,
       "motionLenS": 1.5,
-      "durS": 6.685,
-      "startS": 11.35,
-      "startF": 341,
-      "durF": 201,
-      "absStartF": 341
+      "exitS": 0.55,
+      "durS": 6.435,
+      "startS": 14.517,
+      "startF": 436,
+      "durF": 193,
+      "absStartF": 435
     },
     {
       "kind": "letter",
@@ -86,24 +91,26 @@
       "text": "B is for boy.",
       "object": "boy",
       "color": "#3E7F7C",
-      "wordStart": 1.12,
       "sfx": null,
+      "wordStart": 1.12,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AB-03.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AB-03.wav",
         "dur": 1.84,
         "onset": 0,
         "offset": 1.612,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.09,
-      "motionAtS": 2.962,
+      "wordAtS": 2.04,
+      "motionAtS": 2.812,
       "motionLenS": 1.5,
-      "durS": 6.462,
-      "startS": 17.135,
-      "startF": 514,
-      "durF": 194,
-      "absStartF": 515
+      "exitS": 0.55,
+      "durS": 6.212,
+      "startS": 20.952,
+      "startF": 629,
+      "durF": 186,
+      "absStartF": 628
     },
     {
       "kind": "letter",
@@ -113,27 +120,29 @@
       "text": "B is for banana.",
       "object": "banana",
       "color": "#B98322",
-      "wordStart": 1.2,
       "sfx": {
         "name": "bite",
-        "atS": 3.743
+        "atS": 3.693
       },
+      "wordStart": 1.2,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AB-04.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AB-04.wav",
         "dur": 2,
         "onset": 0,
         "offset": 1.793,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.17,
-      "motionAtS": 3.143,
+      "wordAtS": 2.12,
+      "motionAtS": 2.993,
       "motionLenS": 1.5,
-      "durS": 6.643,
-      "startS": 22.697,
-      "startF": 681,
-      "durF": 199,
-      "absStartF": 682
+      "exitS": 0.55,
+      "durS": 6.393,
+      "startS": 27.164,
+      "startF": 815,
+      "durF": 192,
+      "absStartF": 814
     },
     {
       "kind": "letter",
@@ -143,24 +152,26 @@
       "text": "C is for a cat.",
       "object": "cat",
       "color": "#C0702E",
-      "wordStart": 1.2,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-C.mp3",
+      "wordStart": 2,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-C.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-C.wav",
-        "dur": 1.84,
-        "onset": 0,
-        "offset": 1.693,
-        "atS": 1.05
+        "dur": 2.64,
+        "onset": 0.187,
+        "offset": 2.542,
+        "atS": 1
       },
-      "wordAtS": 2.17,
-      "motionAtS": 3.043,
+      "wordAtS": 2.92,
+      "motionAtS": 3.742,
       "motionLenS": 1.5,
-      "durS": 6.543,
-      "startS": 28.44,
-      "startF": 853,
-      "durF": 196,
-      "absStartF": 854
+      "exitS": 0.55,
+      "durS": 7.142,
+      "startS": 33.557,
+      "startF": 1007,
+      "durF": 214,
+      "absStartF": 1006
     },
     {
       "kind": "letter",
@@ -170,27 +181,29 @@
       "text": "D is for a drum.",
       "object": "drum",
       "color": "#B4473A",
-      "wordStart": 1.52,
       "sfx": {
         "name": "drum",
         "atS": 3.848
       },
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-D.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-D.wav",
         "dur": 2.24,
         "onset": 0,
         "offset": 2.048,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.398,
+      "wordAtS": 2.44,
+      "motionAtS": 3.248,
       "motionLenS": 1.5,
-      "durS": 6.898,
-      "startS": 34.083,
-      "startF": 1022,
-      "durF": 207,
-      "absStartF": 1023
+      "exitS": 0.55,
+      "durS": 6.648,
+      "startS": 40.699,
+      "startF": 1221,
+      "durF": 199,
+      "absStartF": 1220
     },
     {
       "kind": "letter",
@@ -200,24 +213,26 @@
       "text": "E is for an egg.",
       "object": "egg",
       "color": "#8C6A4A",
-      "wordStart": 1.52,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-E.mp3",
+      "wordStart": 2.32,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-E.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-E.wav",
-        "dur": 2.08,
-        "onset": 0,
-        "offset": 1.906,
-        "atS": 1.05
+        "dur": 2.96,
+        "onset": 0.264,
+        "offset": 2.744,
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.256,
+      "wordAtS": 3.24,
+      "motionAtS": 3.944,
       "motionLenS": 1.5,
-      "durS": 6.756,
-      "startS": 40.081,
-      "startF": 1202,
-      "durF": 203,
-      "absStartF": 1203
+      "exitS": 0.55,
+      "durS": 7.344,
+      "startS": 47.347,
+      "startF": 1420,
+      "durF": 220,
+      "absStartF": 1419
     },
     {
       "kind": "letter",
@@ -227,24 +242,26 @@
       "text": "F is for a feather.",
       "object": "feather",
       "color": "#3E7F7C",
-      "wordStart": 1.44,
       "sfx": null,
+      "wordStart": 1.44,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-F.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-F.wav",
         "dur": 2.08,
         "onset": 0,
         "offset": 1.894,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.41,
-      "motionAtS": 3.244,
+      "wordAtS": 2.36,
+      "motionAtS": 3.094,
       "motionLenS": 1.5,
-      "durS": 6.744,
-      "startS": 45.937,
-      "startF": 1378,
-      "durF": 202,
-      "absStartF": 1379
+      "exitS": 0.55,
+      "durS": 6.494,
+      "startS": 54.691,
+      "startF": 1641,
+      "durF": 195,
+      "absStartF": 1639
     },
     {
       "kind": "letter",
@@ -254,24 +271,26 @@
       "text": "G is for a gift.",
       "object": "gift",
       "color": "#B4473A",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-G.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-G.wav",
         "dur": 2.16,
         "onset": 0,
         "offset": 2.015,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.365,
+      "wordAtS": 2.44,
+      "motionAtS": 3.215,
       "motionLenS": 1.5,
-      "durS": 6.865,
-      "startS": 51.781,
-      "startF": 1553,
-      "durF": 206,
-      "absStartF": 1554
+      "exitS": 0.55,
+      "durS": 6.615,
+      "startS": 61.185,
+      "startF": 1836,
+      "durF": 198,
+      "absStartF": 1834
     },
     {
       "kind": "letter",
@@ -281,24 +300,26 @@
       "text": "H is for a hat.",
       "object": "hat",
       "color": "#3E6F8C",
-      "wordStart": 1.36,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-H.mp3",
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-H.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-H.wav",
-        "dur": 1.92,
-        "onset": 0,
-        "offset": 1.815,
-        "atS": 1.05
+        "dur": 2.8,
+        "onset": 0.107,
+        "offset": 2.633,
+        "atS": 1
       },
-      "wordAtS": 2.33,
-      "motionAtS": 3.165,
+      "wordAtS": 3,
+      "motionAtS": 3.833,
       "motionLenS": 1.5,
-      "durS": 6.665,
-      "startS": 57.746,
-      "startF": 1732,
-      "durF": 200,
-      "absStartF": 1733
+      "exitS": 0.55,
+      "durS": 7.233,
+      "startS": 67.8,
+      "startF": 2034,
+      "durF": 217,
+      "absStartF": 2032
     },
     {
       "kind": "letter",
@@ -308,24 +329,26 @@
       "text": "I is for an igloo.",
       "object": "igloo",
       "color": "#4C7896",
-      "wordStart": 1.52,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-I.mp3",
+      "wordStart": 2.52,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-I.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-I.wav",
-        "dur": 2.24,
-        "onset": 0.092,
-        "offset": 2.045,
-        "atS": 1.05
+        "dur": 3.2,
+        "onset": 0.258,
+        "offset": 3.004,
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.395,
+      "wordAtS": 3.44,
+      "motionAtS": 4.204,
       "motionLenS": 1.5,
-      "durS": 6.895,
-      "startS": 63.511,
-      "startF": 1905,
-      "durF": 207,
-      "absStartF": 1906
+      "exitS": 0.55,
+      "durS": 7.604,
+      "startS": 75.033,
+      "startF": 2251,
+      "durF": 228,
+      "absStartF": 2249
     },
     {
       "kind": "letter",
@@ -335,24 +358,26 @@
       "text": "J is for a jar.",
       "object": "jar",
       "color": "#3E7F7C",
-      "wordStart": 1.6,
       "sfx": null,
+      "wordStart": 1.6,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-J.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-J.wav",
         "dur": 2.24,
         "onset": 0,
         "offset": 2.127,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.57,
-      "motionAtS": 3.477,
+      "wordAtS": 2.52,
+      "motionAtS": 3.327,
       "motionLenS": 1.5,
-      "durS": 6.977,
-      "startS": 69.506,
-      "startF": 2085,
-      "durF": 209,
-      "absStartF": 2086
+      "exitS": 0.55,
+      "durS": 6.727,
+      "startS": 82.637,
+      "startF": 2479,
+      "durF": 202,
+      "absStartF": 2477
     },
     {
       "kind": "letter",
@@ -362,24 +387,26 @@
       "text": "K is for a kite.",
       "object": "kite",
       "color": "#B4473A",
-      "wordStart": 1.44,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-K.mp3",
+      "wordStart": 2,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-K.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-K.wav",
-        "dur": 2.08,
-        "onset": 0,
-        "offset": 1.941,
-        "atS": 1.05
+        "dur": 2.72,
+        "onset": 0.14,
+        "offset": 2.539,
+        "atS": 1
       },
-      "wordAtS": 2.41,
-      "motionAtS": 3.291,
+      "wordAtS": 2.92,
+      "motionAtS": 3.739,
       "motionLenS": 1.5,
-      "durS": 6.791,
-      "startS": 75.583,
-      "startF": 2267,
-      "durF": 204,
-      "absStartF": 2268
+      "exitS": 0.55,
+      "durS": 7.139,
+      "startS": 89.364,
+      "startF": 2681,
+      "durF": 214,
+      "absStartF": 2679
     },
     {
       "kind": "letter",
@@ -389,24 +416,26 @@
       "text": "L is for a leaf.",
       "object": "leaf",
       "color": "#5E8A52",
-      "wordStart": 1.44,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-L.mp3",
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-L.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-L.wav",
-        "dur": 2.08,
-        "onset": 0,
-        "offset": 1.953,
-        "atS": 1.05
+        "dur": 2.8,
+        "onset": 0.169,
+        "offset": 2.694,
+        "atS": 1
       },
-      "wordAtS": 2.41,
-      "motionAtS": 3.303,
+      "wordAtS": 3,
+      "motionAtS": 3.894,
       "motionLenS": 1.5,
-      "durS": 6.803,
-      "startS": 81.474,
-      "startF": 2444,
-      "durF": 204,
-      "absStartF": 2445
+      "exitS": 0.55,
+      "durS": 7.294,
+      "startS": 96.503,
+      "startF": 2895,
+      "durF": 219,
+      "absStartF": 2893
     },
     {
       "kind": "letter",
@@ -416,24 +445,26 @@
       "text": "M is for a moon.",
       "object": "moon",
       "color": "#9A7624",
-      "wordStart": 1.44,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-M.mp3",
+      "wordStart": 2.16,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-M.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-M.wav",
-        "dur": 2.08,
-        "onset": 0,
-        "offset": 1.915,
-        "atS": 1.05
+        "dur": 2.88,
+        "onset": 0.232,
+        "offset": 2.714,
+        "atS": 1
       },
-      "wordAtS": 2.41,
-      "motionAtS": 3.265,
+      "wordAtS": 3.08,
+      "motionAtS": 3.914,
       "motionLenS": 1.5,
-      "durS": 6.765,
-      "startS": 87.377,
-      "startF": 2621,
-      "durF": 203,
-      "absStartF": 2622
+      "exitS": 0.55,
+      "durS": 7.314,
+      "startS": 103.797,
+      "startF": 3114,
+      "durF": 219,
+      "absStartF": 3112
     },
     {
       "kind": "letter",
@@ -443,24 +474,26 @@
       "text": "N is for a nest.",
       "object": "nest",
       "color": "#7B5442",
-      "wordStart": 1.36,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-N.mp3",
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-N.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-N.wav",
-        "dur": 2,
-        "onset": 0,
-        "offset": 1.864,
-        "atS": 1.05
+        "dur": 2.88,
+        "onset": 0.263,
+        "offset": 2.586,
+        "atS": 1
       },
-      "wordAtS": 2.33,
-      "motionAtS": 3.214,
+      "wordAtS": 3,
+      "motionAtS": 3.786,
       "motionLenS": 1.5,
-      "durS": 6.714,
-      "startS": 93.242,
-      "startF": 2797,
-      "durF": 201,
-      "absStartF": 2798
+      "exitS": 0.55,
+      "durS": 7.186,
+      "startS": 111.111,
+      "startF": 3333,
+      "durF": 216,
+      "absStartF": 3331
     },
     {
       "kind": "letter",
@@ -470,24 +503,26 @@
       "text": "O is for an orange.",
       "object": "orange",
       "color": "#C0702E",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-O.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-O.wav",
         "dur": 2.24,
         "onset": 0,
         "offset": 2.09,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.44,
+      "wordAtS": 2.44,
+      "motionAtS": 3.29,
       "motionLenS": 1.5,
-      "durS": 6.94,
-      "startS": 99.056,
-      "startF": 2972,
-      "durF": 208,
-      "absStartF": 2972
+      "exitS": 0.55,
+      "durS": 6.69,
+      "startS": 118.297,
+      "startF": 3549,
+      "durF": 201,
+      "absStartF": 3547
     },
     {
       "kind": "letter",
@@ -497,24 +532,26 @@
       "text": "P is for a pear.",
       "object": "pear",
       "color": "#6E8A3E",
-      "wordStart": 1.36,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-P.mp3",
+      "wordStart": 2.08,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-P.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-P.wav",
-        "dur": 2.08,
-        "onset": 0,
-        "offset": 1.889,
-        "atS": 1.05
+        "dur": 2.96,
+        "onset": 0.166,
+        "offset": 2.679,
+        "atS": 1
       },
-      "wordAtS": 2.33,
-      "motionAtS": 3.239,
+      "wordAtS": 3,
+      "motionAtS": 3.879,
       "motionLenS": 1.5,
-      "durS": 6.739,
-      "startS": 105.096,
-      "startF": 3153,
-      "durF": 202,
-      "absStartF": 3153
+      "exitS": 0.55,
+      "durS": 7.279,
+      "startS": 124.987,
+      "startF": 3750,
+      "durF": 218,
+      "absStartF": 3748
     },
     {
       "kind": "letter",
@@ -524,24 +561,26 @@
       "text": "Q is for a quilt.",
       "object": "quilt",
       "color": "#8A5E8C",
-      "wordStart": 1.6,
       "sfx": null,
+      "wordStart": 1.6,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-Q.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-Q.wav",
         "dur": 2.24,
         "onset": 0,
         "offset": 2.115,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.57,
-      "motionAtS": 3.465,
+      "wordAtS": 2.52,
+      "motionAtS": 3.315,
       "motionLenS": 1.5,
-      "durS": 6.965,
-      "startS": 110.935,
-      "startF": 3328,
-      "durF": 209,
-      "absStartF": 3328
+      "exitS": 0.55,
+      "durS": 6.715,
+      "startS": 132.266,
+      "startF": 3968,
+      "durF": 201,
+      "absStartF": 3966
     },
     {
       "kind": "letter",
@@ -551,24 +590,26 @@
       "text": "R is for a rocket.",
       "object": "rocket",
       "color": "#B4473A",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-R.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-R.wav",
         "dur": 2.24,
         "onset": 0,
         "offset": 2.127,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.477,
+      "wordAtS": 2.44,
+      "motionAtS": 3.327,
       "motionLenS": 1.5,
-      "durS": 6.977,
-      "startS": 117,
-      "startF": 3510,
-      "durF": 209,
-      "absStartF": 3510
+      "exitS": 0.55,
+      "durS": 6.727,
+      "startS": 138.981,
+      "startF": 4169,
+      "durF": 202,
+      "absStartF": 4167
     },
     {
       "kind": "letter",
@@ -578,24 +619,26 @@
       "text": "S is for a star.",
       "object": "star",
       "color": "#A9781E",
-      "wordStart": 1.12,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-S.mp3",
+      "wordStart": 2,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-S.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-S.wav",
-        "dur": 1.76,
-        "onset": 0,
-        "offset": 1.618,
-        "atS": 1.05
+        "dur": 2.88,
+        "onset": 0.268,
+        "offset": 2.618,
+        "atS": 1
       },
-      "wordAtS": 2.09,
-      "motionAtS": 2.968,
+      "wordAtS": 2.92,
+      "motionAtS": 3.818,
       "motionLenS": 1.5,
-      "durS": 6.468,
-      "startS": 123.077,
-      "startF": 3692,
-      "durF": 194,
-      "absStartF": 3692
+      "exitS": 0.55,
+      "durS": 7.218,
+      "startS": 145.708,
+      "startF": 4371,
+      "durF": 217,
+      "absStartF": 4369
     },
     {
       "kind": "letter",
@@ -605,24 +648,26 @@
       "text": "T is for a train.",
       "object": "train",
       "color": "#3E7F7C",
-      "wordStart": 1.36,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-T.mp3",
+      "wordStart": 1.92,
+      "trimStart": 0,
+      "take": "assets/voice-takes-v3/LL01-AZ-T.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-T.wav",
-        "dur": 2.08,
-        "onset": 0,
-        "offset": 1.898,
-        "atS": 1.05
+        "dur": 2.72,
+        "onset": 0.136,
+        "offset": 2.553,
+        "atS": 1
       },
-      "wordAtS": 2.33,
-      "motionAtS": 3.248,
+      "wordAtS": 2.84,
+      "motionAtS": 3.753,
       "motionLenS": 1.5,
-      "durS": 6.748,
-      "startS": 128.645,
-      "startF": 3859,
-      "durF": 202,
-      "absStartF": 3859
+      "exitS": 0.55,
+      "durS": 7.153,
+      "startS": 152.926,
+      "startF": 4588,
+      "durF": 215,
+      "absStartF": 4586
     },
     {
       "kind": "letter",
@@ -632,24 +677,26 @@
       "text": "U is for an umbrella.",
       "object": "umbrella",
       "color": "#7E5C8C",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-U.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-U.wav",
         "dur": 2.24,
         "onset": 0,
         "offset": 2.094,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.444,
+      "wordAtS": 2.44,
+      "motionAtS": 3.294,
       "motionLenS": 1.5,
-      "durS": 6.944,
-      "startS": 134.493,
-      "startF": 4035,
-      "durF": 208,
-      "absStartF": 4034
+      "exitS": 0.55,
+      "durS": 6.694,
+      "startS": 160.079,
+      "startF": 4802,
+      "durF": 201,
+      "absStartF": 4801
     },
     {
       "kind": "letter",
@@ -659,24 +706,26 @@
       "text": "V is for a vase.",
       "object": "vase",
       "color": "#3E7F7C",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-V.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-V.wav",
         "dur": 2.24,
         "onset": 0,
         "offset": 2.1,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.45,
+      "wordAtS": 2.44,
+      "motionAtS": 3.3,
       "motionLenS": 1.5,
-      "durS": 6.95,
-      "startS": 140.537,
-      "startF": 4216,
-      "durF": 209,
-      "absStartF": 4215
+      "exitS": 0.55,
+      "durS": 6.7,
+      "startS": 166.773,
+      "startF": 5003,
+      "durF": 201,
+      "absStartF": 5002
     },
     {
       "kind": "letter",
@@ -686,24 +735,26 @@
       "text": "W is for a wagon.",
       "object": "wagon",
       "color": "#B4473A",
-      "wordStart": 1.52,
       "sfx": null,
+      "wordStart": 1.52,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-W.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-W.wav",
         "dur": 2.32,
         "onset": 0,
         "offset": 2.124,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.49,
-      "motionAtS": 3.474,
+      "wordAtS": 2.44,
+      "motionAtS": 3.324,
       "motionLenS": 1.5,
-      "durS": 6.974,
-      "startS": 146.587,
-      "startF": 4398,
-      "durF": 209,
-      "absStartF": 4397
+      "exitS": 0.55,
+      "durS": 6.724,
+      "startS": 173.473,
+      "startF": 5204,
+      "durF": 202,
+      "absStartF": 5203
     },
     {
       "kind": "letter",
@@ -713,27 +764,29 @@
       "text": "X is for a xylophone.",
       "object": "xylophone",
       "color": "#4C7896",
-      "wordStart": 1.36,
       "sfx": {
         "name": "xylophone",
-        "atS": 3.644
+        "atS": 3.544
       },
+      "wordStart": 1.36,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-X.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-X.wav",
         "dur": 2.32,
         "onset": 0,
         "offset": 2.094,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.33,
-      "motionAtS": 3.444,
+      "wordAtS": 2.28,
+      "motionAtS": 3.294,
       "motionLenS": 2,
-      "durS": 7.444,
-      "startS": 152.661,
-      "startF": 4580,
-      "durF": 223,
-      "absStartF": 4579
+      "exitS": 0.55,
+      "durS": 7.194,
+      "startS": 180.197,
+      "startF": 5406,
+      "durF": 216,
+      "absStartF": 5405
     },
     {
       "kind": "letter",
@@ -743,24 +796,26 @@
       "text": "Y is for yarn.",
       "object": "yarn",
       "color": "#B9503C",
-      "wordStart": 1.2,
       "sfx": null,
+      "wordStart": 1.2,
+      "trimStart": 0,
       "take": "assets/voice-takes/LL01-AZ-Y.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-Y.wav",
         "dur": 1.92,
         "onset": 0,
         "offset": 1.713,
-        "atS": 1.05
+        "atS": 1
       },
-      "wordAtS": 2.17,
-      "motionAtS": 3.063,
+      "wordAtS": 2.12,
+      "motionAtS": 2.913,
       "motionLenS": 1.5,
-      "durS": 6.563,
-      "startS": 159.205,
-      "startF": 4776,
-      "durF": 197,
-      "absStartF": 4775
+      "exitS": 0.55,
+      "durS": 6.313,
+      "startS": 187.391,
+      "startF": 5622,
+      "durF": 189,
+      "absStartF": 5621
     },
     {
       "kind": "letter",
@@ -770,24 +825,26 @@
       "text": "Z is for a zipper.",
       "object": "zipper",
       "color": "#3E7F7C",
-      "wordStart": 1.44,
       "sfx": null,
-      "take": "assets/voice-takes/LL01-AZ-Z.mp3",
+      "wordStart": 1.76,
+      "trimStart": 1.2,
+      "take": "assets/voice-takes-v3/LL01-AZ-Z.mp3",
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-Z.wav",
-        "dur": 2.08,
-        "onset": 0,
-        "offset": 1.898,
-        "atS": 1.05
+        "dur": 2.4,
+        "onset": 0.097,
+        "offset": 2.235,
+        "atS": 1
       },
-      "wordAtS": 2.41,
-      "motionAtS": 3.248,
+      "wordAtS": 2.68,
+      "motionAtS": 3.435,
       "motionLenS": 1.5,
-      "durS": 6.748,
-      "startS": 164.868,
-      "startF": 4946,
-      "durF": 202,
-      "absStartF": 4945
+      "exitS": 0.55,
+      "durS": 6.835,
+      "startS": 193.704,
+      "startF": 5811,
+      "durF": 205,
+      "absStartF": 5810
     },
     {
       "kind": "end",
@@ -798,206 +855,207 @@
         "dur": 2.72,
         "onset": 0,
         "offset": 2.538,
-        "atS": 1.4
+        "atS": 1.6
       },
-      "durS": 7.72,
-      "startS": 170.716,
-      "startF": 5121,
-      "durF": 232,
-      "absStartF": 5120
+      "exitS": 0,
+      "durS": 8.12,
+      "startS": 200.539,
+      "startF": 6016,
+      "durF": 244,
+      "absStartF": 6015
     }
   ],
   "captions": [
     {
       "id": "LL01-TITLE",
-      "start": 1.311,
-      "end": 4.707,
+      "start": 1.711,
+      "end": 5.107,
       "text": "Little Lessons. Letters, A to Z."
     },
     {
       "id": "LL01-AB-01",
-      "start": 6.933,
-      "end": 8.823,
+      "start": 8.567,
+      "end": 11.257,
       "text": "A is for apple."
     },
     {
       "id": "LL01-AB-02",
-      "start": 12.433,
-      "end": 14.618,
+      "start": 15.5,
+      "end": 17.685,
       "text": "A is for alligator."
     },
     {
       "id": "LL01-AB-02-sfx",
-      "start": 15.1,
-      "end": 16.2,
+      "start": 18.3,
+      "end": 19.4,
       "text": "[soft snap]"
     },
     {
       "id": "LL01-AB-03",
-      "start": 18.233,
-      "end": 20.195,
+      "start": 21.933,
+      "end": 23.895,
       "text": "B is for boy."
     },
     {
       "id": "LL01-AB-04",
-      "start": 23.8,
-      "end": 25.943,
+      "start": 28.133,
+      "end": 30.276,
       "text": "B is for banana."
     },
     {
       "id": "LL01-AB-04-sfx",
-      "start": 26.467,
-      "end": 27.567,
+      "start": 30.833,
+      "end": 31.933,
       "text": "[soft pretend bite]"
     },
     {
       "id": "LL01-AZ-C",
-      "start": 29.533,
-      "end": 31.576,
+      "start": 34.72,
+      "end": 37.425,
       "text": "C is for a cat."
     },
     {
       "id": "LL01-AZ-D",
-      "start": 35.167,
-      "end": 37.565,
+      "start": 41.667,
+      "end": 44.065,
       "text": "D is for a drum."
     },
     {
       "id": "LL01-AZ-E",
-      "start": 41.167,
-      "end": 43.423,
+      "start": 48.564,
+      "end": 51.394,
       "text": "E is for an egg."
     },
     {
       "id": "LL01-AZ-F",
-      "start": 47.033,
-      "end": 49.277,
+      "start": 55.633,
+      "end": 57.877,
       "text": "F is for a feather."
     },
     {
       "id": "LL01-AZ-G",
-      "start": 52.867,
-      "end": 55.232,
+      "start": 62.133,
+      "end": 64.498,
       "text": "G is for a gift."
     },
     {
       "id": "LL01-AZ-H",
-      "start": 58.833,
-      "end": 60.998,
+      "start": 68.84,
+      "end": 71.716,
       "text": "H is for a hat."
     },
     {
       "id": "LL01-AZ-I",
-      "start": 64.692,
-      "end": 66.995,
+      "start": 76.225,
+      "end": 79.321,
       "text": "I is for an igloo."
     },
     {
       "id": "LL01-AZ-J",
-      "start": 70.6,
-      "end": 73.077,
+      "start": 83.567,
+      "end": 86.044,
       "text": "J is for a jar."
     },
     {
       "id": "LL01-AZ-K",
-      "start": 76.667,
-      "end": 78.958,
+      "start": 90.44,
+      "end": 93.189,
       "text": "K is for a kite."
     },
     {
       "id": "LL01-AZ-L",
-      "start": 82.567,
-      "end": 84.87,
+      "start": 97.602,
+      "end": 100.477,
       "text": "L is for a leaf."
     },
     {
       "id": "LL01-AZ-M",
-      "start": 88.467,
-      "end": 90.732,
+      "start": 104.965,
+      "end": 107.797,
       "text": "M is for a moon."
     },
     {
       "id": "LL01-AZ-N",
-      "start": 94.333,
-      "end": 96.547,
+      "start": 112.296,
+      "end": 114.969,
       "text": "N is for a nest."
     },
     {
       "id": "LL01-AZ-O",
-      "start": 100.133,
-      "end": 102.573,
+      "start": 119.233,
+      "end": 121.673,
       "text": "O is for an orange."
     },
     {
       "id": "LL01-AZ-P",
-      "start": 106.167,
-      "end": 108.406,
+      "start": 126.099,
+      "end": 128.962,
       "text": "P is for a pear."
     },
     {
       "id": "LL01-AZ-Q",
-      "start": 112,
-      "end": 114.465,
+      "start": 133.2,
+      "end": 135.665,
       "text": "Q is for a quilt."
     },
     {
       "id": "LL01-AZ-R",
-      "start": 118.067,
-      "end": 120.544,
+      "start": 139.9,
+      "end": 142.377,
       "text": "R is for a rocket."
     },
     {
       "id": "LL01-AZ-S",
-      "start": 124.133,
-      "end": 126.101,
+      "start": 146.901,
+      "end": 149.601,
       "text": "S is for a star."
     },
     {
       "id": "LL01-AZ-T",
-      "start": 129.7,
-      "end": 131.948,
+      "start": 154.003,
+      "end": 156.77,
       "text": "T is for a train."
     },
     {
       "id": "LL01-AZ-U",
-      "start": 135.533,
-      "end": 137.977,
+      "start": 161.033,
+      "end": 163.477,
       "text": "U is for an umbrella."
     },
     {
       "id": "LL01-AZ-V",
-      "start": 141.567,
-      "end": 144.017,
+      "start": 167.733,
+      "end": 170.183,
       "text": "V is for a vase."
     },
     {
       "id": "LL01-AZ-W",
-      "start": 147.633,
-      "end": 150.107,
+      "start": 174.433,
+      "end": 176.907,
       "text": "W is for a wagon."
     },
     {
       "id": "LL01-AZ-X",
-      "start": 153.7,
-      "end": 156.144,
+      "start": 181.167,
+      "end": 183.611,
       "text": "X is for a xylophone."
     },
     {
       "id": "LL01-AZ-Y",
-      "start": 160.233,
-      "end": 162.296,
+      "start": 188.367,
+      "end": 190.43,
       "text": "Y is for yarn."
     },
     {
       "id": "LL01-AZ-Z",
-      "start": 165.9,
-      "end": 168.148,
+      "start": 194.764,
+      "end": 197.252,
       "text": "Z is for a zipper."
     },
     {
       "id": "LL01-END",
-      "start": 172.067,
-      "end": 174.955,
+      "start": 202.1,
+      "end": 204.988,
       "text": "From A to Z. The end."
     }
   ]

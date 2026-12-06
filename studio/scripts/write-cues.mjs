@@ -32,9 +32,23 @@ const rows = [
   ['LL01-AZ-Y', 'Y', 'yarn', 'Y is for yarn.', 'yarn', '#B9503C', 1.2],
   ['LL01-AZ-Z', 'Z', 'zipper', 'Z is for a zipper.', 'zipper', '#3E7F7C', 1.44],
 ];
-const cues = rows.map(([id, letter, word, text, object, color, wordStart, sfx]) => ({ id, letter, word, text, object, color, wordStart, sfx: sfx ?? null, take: `assets/voice-takes/${id}.mp3` }));
+// v3: slower re-recorded takes for the rushed lines (same voice and model; prompt "[slowly] [warmly] X… is for …",
+// with IPA letter names for N and S after their first takes sounded the letter instead of naming it).
+// F keeps its v2 take: both v3 attempts said "fff" instead of "eff". wordStart values come from each take's alignment.
+const V3 = {
+  'LL01-AB-01': 2.08, 'LL01-AZ-C': 2.0, 'LL01-AZ-E': 2.32, 'LL01-AZ-H': 2.08, 'LL01-AZ-I': 2.52, 'LL01-AZ-K': 2.0,
+  'LL01-AZ-L': 2.08, 'LL01-AZ-M': 2.16, 'LL01-AZ-N': 2.08, 'LL01-AZ-P': 2.08, 'LL01-AZ-S': 2.0, 'LL01-AZ-T': 1.92, 'LL01-AZ-Z': 2.96,
+};
+// Local trims (seconds cut from the start of a take): the v3 Z take opens with a soft sigh before the letter.
+const TRIM = { 'LL01-AZ-Z': 1.2 };
+const cues = rows.map(([id, letter, word, text, object, color, wordStart, sfx]) => ({
+  id, letter, word, text, object, color, sfx: sfx ?? null,
+  wordStart: +((V3[id] ?? wordStart) - (TRIM[id] ?? 0)).toFixed(3),
+  trimStart: TRIM[id] ?? 0,
+  take: V3[id] !== undefined ? `assets/voice-takes-v3/${id}.mp3` : `assets/voice-takes/${id}.mp3`,
+}));
 const doc = {
-  episode: 'LL01', title: 'Letters A–Z', version: 'v2',
+  episode: 'LL01', title: 'Letters A–Z', version: 'v3',
   voice: { provider: 'ElevenLabs', name: 'Gabriella - Warm Narrator', voice_id: 'vYcEaGsdNl4URUaHv1FH', model: 'eleven_v4', flow_id: 'Pai39O2670zOhSNuEN5R' },
   title_card: { id: 'LL01-TITLE', text: 'Little Lessons. Letters, A to Z.', take: 'assets/voice-takes/LL01-TITLE.mp3' },
   end_card: { id: 'LL01-END', text: 'From A to Z. The end.', take: 'assets/voice-takes/LL01-END.mp3' },

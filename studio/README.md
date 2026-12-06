@@ -46,3 +46,24 @@ The light tokens reproduce the first published v2 cut pixel for pixel.
 - **Other episodes:** reuse `Paper`, `Letters3D`, `Word`, `Mark`, `Cards` and the timeline/mix scripts with a new cue map.
 
 Audio stems (full-length WAVs) are too large for the repo and live in the episode's Drive "Versions" folder.
+
+## v3 (Dec 6, after the first review)
+
+- Scenes play back to back (`Series`), each with its own entrance and exit; the paper is drawn once for the
+  whole episode, so two letters are never on screen together.
+- Letters: deeper extrusion and bevel, tilt down onto the page as they land, slow turn and camera pan
+  (`CameraRig` in `Letter3D.tsx` moves the camera every frame).
+- Real 3D objects in `src/objects/Objects3D.tsx` (apple, egg, orange, pear, star, moon, yarn); the rest stay SVG
+  with stronger gestures (`gesture()` / `pulse()` in `anim.ts`: anticipation, action, soft settle) and entrances
+  (`entrance` in the `OBJECTS` registry).
+- Narration: 13 slower takes in `assets/voice-takes-v3/` (see `scripts/write-cues.mjs` for which, and the Z trim).
+- Stereo mix: voice centred, sound effects panned toward the picture (`SFX_PAN` in `scripts/mix.mjs`).
+- The v2 source is tagged `ll01-v2` in git.
+
+```sh
+node scripts/write-cues.mjs && node scripts/build-timeline.mjs && node scripts/mix.mjs
+npx remotion render src/index.ts LL01 out/ll01-v3-light-picture.mp4 --muted --gl=angle --crf=16 --props='{"withAudio":false,"theme":"light"}'
+npx remotion render src/index.ts LL01 out/ll01-v3-dark-picture.mp4 --muted --gl=angle --crf=16 --props='{"withAudio":false,"theme":"dark"}'
+node scripts/mix.mjs --mux-only out/ll01-v3-light-picture.mp4 light
+node scripts/mix.mjs --mux-only out/ll01-v3-dark-picture.mp4 dark
+```

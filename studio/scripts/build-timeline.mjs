@@ -11,46 +11,54 @@ const T = (s) => Math.round(s * FPS);
 const doc = JSON.parse(readFileSync(`${root}/src/data/cues.json`, 'utf8'));
 mkdirSync(`${root}/public/audio/voice`, { recursive: true });
 
-function prepTake(id, take) {
+function prepTake(id, take, trimStart = 0) {
   const wav = `public/audio/voice/${id}.wav`;
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${root}/${take}`, '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s16le', `${root}/${wav}`]);
+  // optional trim with a 30 ms fade-in so the cut is silent
+  const trim = trimStart > 0 ? ['-ss', String(trimStart)] : [];
+  execFileSync('ffmpeg', ['-v', 'error', '-y', ...trim, '-i', `${root}/${take}`, ...(trimStart > 0 ? ['-af', 'afade=t=in:d=0.03'] : []), '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s16le', `${root}/${wav}`]);
   const dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', `${root}/${wav}`]).toString().trim();
   // Speech onset/offset: silencedetect at -45 dB, 80 ms minimum.
   const err = execFileSync('sh', ['-c', `ffmpeg -hide_banner -i "${root}/${wav}" -af silencedetect=noise=-45dB:d=0.08 -f null - 2>&1`]).toString();
   const starts = [...err.matchAll(/silence_start: ([\d.]+)/g)].map((m) => +m[1]);
   const ends = [...err.matchAll(/silence_end: ([\d.]+)/g)].map((m) => +m[1]);
   let onset = 0, offset = dur;
-  if (starts.length && starts[0] <= 0.01 && ends.length) onset = ends[0];
+  // onset = start of the first sustained sound (>= 150 ms), so a breath or click before the line doesn't count
+  if (starts.length && starts[0] <= 0.01 && ends.length) {
+    onset = ends[0];
+    for (let i = 0; i < ends.length; i++) { const nextStart = starts[i + 1] ?? dur; if (nextStart - ends[i] >= 0.15) { onset = ends[i]; break; } }
+  }
   const lastStart = starts[starts.length - 1];
   if (lastStart !== undefined && lastStart > onset + 0.2 && (ends.length < starts.length || ends[ends.length - 1] >= dur - 0.02)) offset = lastStart;
   return { wav, dur: +dur.toFixed(3), onset: +onset.toFixed(3), offset: +offset.toFixed(3) };
 }
 
-// Pacing (seconds)
-const XF = 0.9;          // cross-dissolve between scenes
-const VOICE_AT = 1.05;   // voice starts after the letter has settled
-const MOTION_GAP = 0.3;  // pause between the spoken word and the signature motion
-const MOTION_LEN = 1.5;  // signature motion
-const HOLD = 2.0;        // calm hold for the child to say the word
+// Pacing (seconds). v3: scenes never overlap. Each scene owns its entrance and its exit,
+// so two letters are never on screen together (the paper stays put underneath).
+const XF = 0;            // no cross-dissolve
+const VOICE_AT = 1.0;    // the letter has landed and the object has arrived before the voice starts
+const MOTION_GAP = 0.2;  // the signature gesture starts just after the spoken word
+const MOTION_LEN = 1.5;  // one clear gesture with anticipation and a soft settle
+const HOLD = 1.35;       // calm, silent hold so a child can repeat the word
+const EXIT = 0.55;       // letter and object lift away and fade before the next scene
 
 const scenes = [];
 let cursor = 0; // absolute start (s) of the next scene
 const push = (scene) => { scene.startS = +cursor.toFixed(3); scenes.push(scene); cursor += scene.durS - XF; };
 
 const t = prepTake(doc.title_card.id, doc.title_card.take);
-push({ kind: 'title', id: doc.title_card.id, text: doc.title_card.text, voice: { ...t, atS: 1.2 }, durS: +(1.2 + t.dur + 2.2).toFixed(3) });
+push({ kind: 'title', id: doc.title_card.id, text: doc.title_card.text, voice: { ...t, atS: 1.6 }, exitS: EXIT, durS: +(1.6 + t.dur + 1.8 + EXIT).toFixed(3) });
 
 for (const c of doc.cues) {
-  const v = prepTake(c.id, c.take);
+  const v = prepTake(c.id, c.take, c.trimStart ?? 0);
   const motionAt = VOICE_AT + v.offset + MOTION_GAP;
   const extra = c.sfx === 'xylophone' ? 0.5 : 0;
-  const durS = +(motionAt + MOTION_LEN + extra + HOLD).toFixed(3);
-  const sfxAt = { snap: 0.55, bite: 0.6, drum: 0.45, xylophone: 0.2 }[c.sfx];
-  push({ kind: 'letter', ...c, voice: { ...v, atS: VOICE_AT }, wordAtS: +(VOICE_AT + c.wordStart - 0.08).toFixed(3), motionAtS: +motionAt.toFixed(3), motionLenS: MOTION_LEN + extra, sfx: c.sfx ? { name: c.sfx, atS: +(motionAt + sfxAt).toFixed(3) } : null, durS });
+  const durS = +(motionAt + MOTION_LEN + extra + HOLD + EXIT).toFixed(3);
+  const sfxAt = { snap: 0.75, bite: 0.7, drum: 0.6, xylophone: 0.25 }[c.sfx];
+  push({ kind: 'letter', ...c, voice: { ...v, atS: VOICE_AT }, wordAtS: +(VOICE_AT + c.wordStart - 0.08).toFixed(3), motionAtS: +motionAt.toFixed(3), motionLenS: MOTION_LEN + extra, exitS: EXIT, sfx: c.sfx ? { name: c.sfx, atS: +(motionAt + sfxAt).toFixed(3) } : null, durS });
 }
 
 const e = prepTake(doc.end_card.id, doc.end_card.take);
-push({ kind: 'end', id: doc.end_card.id, text: doc.end_card.text, voice: { ...e, atS: 1.4 }, durS: +(1.4 + e.dur + 3.6).toFixed(3) });
+push({ kind: 'end', id: doc.end_card.id, text: doc.end_card.text, voice: { ...e, atS: 1.6 }, exitS: 0, durS: +(1.6 + e.dur + 3.8).toFixed(3) });
 
 const totalS = +(cursor + XF).toFixed(3);
 for (const s of scenes) { s.startF = T(s.startS); s.durF = T(s.durS); }
@@ -72,6 +80,6 @@ scenes.forEach((s, i) => {
 });
 const vtt = 'WEBVTT\n\n' + captions.map((c) => `${fmt(c.start)} --> ${fmt(c.end)}\n${c.text}\n`).join('\n');
 mkdirSync(`${root}/out`, { recursive: true });
-writeFileSync(`${root}/out/letters-a-z-v2.en.vtt`, vtt);
+writeFileSync(`${root}/out/letters-a-z-${doc.version}.en.vtt`, vtt);
 writeFileSync(`${root}/src/data/timeline.json`, JSON.stringify({ fps: FPS, xfadeF: T(XF), totalF, totalS: +(totalF / FPS).toFixed(3), scenes: scenes.map((s, i) => ({ ...s, absStartF: sceneStartF[i] })), captions }, null, 2) + '\n');
 console.log('scenes', scenes.length, 'total', (totalF / FPS).toFixed(2), 's', `(${Math.floor(totalF / FPS / 60)}:${String(Math.round(totalF / FPS % 60)).padStart(2, '0')})`, 'captions', captions.length);
