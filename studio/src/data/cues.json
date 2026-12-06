@@ -1,7 +1,7 @@
 {
   "episode": "LL01",
   "title": "Letters A–Z",
-  "version": "v3",
+  "version": "v4",
   "voice": {
     "provider": "ElevenLabs",
     "name": "Gabriella - Warm Narrator",
@@ -33,18 +33,6 @@
       "take": "assets/voice-takes-v3/LL01-AB-01.mp3"
     },
     {
-      "id": "LL01-AB-02",
-      "letter": "A",
-      "word": "alligator",
-      "text": "A is for alligator.",
-      "object": "alligator",
-      "color": "#5E8A52",
-      "sfx": "snap",
-      "wordStart": 1.12,
-      "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AB-02.mp3"
-    },
-    {
       "id": "LL01-AB-03",
       "letter": "B",
       "word": "boy",
@@ -55,18 +43,6 @@
       "wordStart": 1.12,
       "trimStart": 0,
       "take": "assets/voice-takes/LL01-AB-03.mp3"
-    },
-    {
-      "id": "LL01-AB-04",
-      "letter": "B",
-      "word": "banana",
-      "text": "B is for banana.",
-      "object": "banana",
-      "color": "#B98322",
-      "sfx": "bite",
-      "wordStart": 1.2,
-      "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AB-04.mp3"
     },
     {
       "id": "LL01-AZ-C",

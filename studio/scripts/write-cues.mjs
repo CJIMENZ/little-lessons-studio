@@ -1,12 +1,12 @@
 // Authoring source for LL01 v2. Text and order follow the v1 captions exactly.
 // wordStart = start (s) of the object word inside its ElevenLabs take (from the take's alignment data).
 import { writeFileSync } from 'node:fs';
+// v4 (Dec 6, owner): exactly one scene and one narrated cue per letter, A–Z in order.
+// The second A (alligator) and second B (banana) scenes from v1–v3 are removed with their snap/bite sounds.
 const rows = [
   // id, letter, word, text, object, color, wordStart, sfx
   ['LL01-AB-01', 'A', 'apple', 'A is for apple.', 'apple', '#B9503C', 1.04],
-  ['LL01-AB-02', 'A', 'alligator', 'A is for alligator.', 'alligator', '#5E8A52', 1.12, 'snap'],
   ['LL01-AB-03', 'B', 'boy', 'B is for boy.', 'boy', '#3E7F7C', 1.12],
-  ['LL01-AB-04', 'B', 'banana', 'B is for banana.', 'banana', '#B98322', 1.2, 'bite'],
   ['LL01-AZ-C', 'C', 'cat', 'C is for a cat.', 'cat', '#C0702E', 1.2],
   ['LL01-AZ-D', 'D', 'drum', 'D is for a drum.', 'drum', '#B4473A', 1.52, 'drum'],
   ['LL01-AZ-E', 'E', 'egg', 'E is for an egg.', 'egg', '#8C6A4A', 1.52],
@@ -48,7 +48,7 @@ const cues = rows.map(([id, letter, word, text, object, color, wordStart, sfx]) 
   take: V3[id] !== undefined ? `assets/voice-takes-v3/${id}.mp3` : `assets/voice-takes/${id}.mp3`,
 }));
 const doc = {
-  episode: 'LL01', title: 'Letters A–Z', version: 'v3',
+  episode: 'LL01', title: 'Letters A–Z', version: 'v4',
   voice: { provider: 'ElevenLabs', name: 'Gabriella - Warm Narrator', voice_id: 'vYcEaGsdNl4URUaHv1FH', model: 'eleven_v4', flow_id: 'Pai39O2670zOhSNuEN5R' },
   title_card: { id: 'LL01-TITLE', text: 'Little Lessons. Letters, A to Z.', take: 'assets/voice-takes/LL01-TITLE.mp3' },
   end_card: { id: 'LL01-END', text: 'From A to Z. The end.', take: 'assets/voice-takes/LL01-END.mp3' },
