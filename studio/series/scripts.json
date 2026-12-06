@@ -1,0 +1,364 @@
+{
+  "note": "Canonical scripts for the LL03–LL20 remakes, taken verbatim from each published v1 caption file (order preserved). LL10, LL15, LL17, LL19 and LL20 have no published captions; their scripts must come from the Drive episode folders before remaking.",
+  "episodes": [
+    {
+      "code": "LL03",
+      "slug": "red-yellow-blue-cloths",
+      "title": "Red, Yellow, Blue Cloths",
+      "cues": [
+        "Here is a little cloth.",
+        "This cloth is red.",
+        "Here is the same shape.",
+        "This cloth is yellow.",
+        "And here is blue.",
+        "A blue cloth.",
+        "Red, yellow, blue.",
+        "Three little cloths.",
+        "The yellow one was in the middle.",
+        "There they are again.",
+        "You can choose a color."
+      ],
+      "unique_lines": [
+        "Here is a little cloth.",
+        "This cloth is red.",
+        "Here is the same shape.",
+        "This cloth is yellow.",
+        "And here is blue.",
+        "A blue cloth.",
+        "Red, yellow, blue.",
+        "Three little cloths.",
+        "The yellow one was in the middle.",
+        "There they are again.",
+        "You can choose a color."
+      ]
+    },
+    {
+      "code": "LL04",
+      "slug": "butterfly-visits-a-flower",
+      "title": "A Butterfly Visits a Flower",
+      "cues": [
+        "A butterfly.",
+        "A flower.",
+        "The butterfly floats a little closer.",
+        "Across the quiet space it goes.",
+        "Now it is above the flower.",
+        "Down it comes.",
+        "It rests on a petal.",
+        "A butterfly on a flower."
+      ],
+      "unique_lines": [
+        "A butterfly.",
+        "A flower.",
+        "The butterfly floats a little closer.",
+        "Across the quiet space it goes.",
+        "Now it is above the flower.",
+        "Down it comes.",
+        "It rests on a petal.",
+        "A butterfly on a flower."
+      ]
+    },
+    {
+      "code": "LL05",
+      "slug": "circle-square-triangle",
+      "title": "Circle, Square, Triangle",
+      "cues": [
+        "A circle.",
+        "Its edge goes round and round.",
+        "A square.",
+        "Four straight sides.",
+        "A triangle.",
+        "Three straight sides.",
+        "Four sides on the square.",
+        "Three on the triangle.",
+        "The circle has no corners.",
+        "Circle, square, triangle.",
+        "Which outline would you like to trace?"
+      ],
+      "unique_lines": [
+        "A circle.",
+        "Its edge goes round and round.",
+        "A square.",
+        "Four straight sides.",
+        "A triangle.",
+        "Three straight sides.",
+        "Four sides on the square.",
+        "Three on the triangle.",
+        "The circle has no corners.",
+        "Circle, square, triangle.",
+        "Which outline would you like to trace?"
+      ]
+    },
+    {
+      "code": "LL06",
+      "slug": "two-socks-make-a-pair",
+      "title": "Two Socks Make a Pair",
+      "cues": [
+        "One blue sock.",
+        "Another blue sock.",
+        "Two blue socks.",
+        "These two go together.",
+        "One pair.",
+        "Two red socks.",
+        "Another pair.",
+        "A blue pair.",
+        "A red pair.",
+        "Four socks altogether.",
+        "Two pairs."
+      ],
+      "unique_lines": [
+        "One blue sock.",
+        "Another blue sock.",
+        "Two blue socks.",
+        "These two go together.",
+        "One pair.",
+        "Two red socks.",
+        "Another pair.",
+        "A blue pair.",
+        "A red pair.",
+        "Four socks altogether.",
+        "Two pairs."
+      ]
+    },
+    {
+      "code": "LL07",
+      "slug": "cup-bowl-spoon",
+      "title": "Cup, Bowl, Spoon",
+      "cues": [
+        "A cup.",
+        "There is its handle.",
+        "A bowl.",
+        "It has a wide, open top.",
+        "A spoon.",
+        "A long handle and a little scoop.",
+        "A bowl and a spoon.",
+        "Which one has this handle?",
+        "The cup.",
+        "Cup, bowl, spoon.",
+        "Our place is set."
+      ],
+      "unique_lines": [
+        "A cup.",
+        "There is its handle.",
+        "A bowl.",
+        "It has a wide, open top.",
+        "A spoon.",
+        "A long handle and a little scoop.",
+        "A bowl and a spoon.",
+        "Which one has this handle?",
+        "The cup.",
+        "Cup, bowl, spoon.",
+        "Our place is set."
+      ]
+    },
+    {
+      "code": "LL08",
+      "slug": "cloud-crosses-the-hill",
+      "title": "A Cloud Crosses the Hill",
+      "cues": [
+        "A little cloud.",
+        "A green hill.",
+        "The cloud drifts closer to the hill.",
+        "Now it is over the top.",
+        "On it goes.",
+        "The cloud moves on.",
+        "The hill is still here."
+      ],
+      "unique_lines": [
+        "A little cloud.",
+        "A green hill.",
+        "The cloud drifts closer to the hill.",
+        "Now it is over the top.",
+        "On it goes.",
+        "The cloud moves on.",
+        "The hill is still here."
+      ]
+    },
+    {
+      "code": "LL09",
+      "slug": "in-beside-above",
+      "title": "In, Beside, Above",
+      "cues": [
+        "A block in a tray.",
+        "In.",
+        "Now the block is beside the tray.",
+        "Beside.",
+        "The block is above the tray.",
+        "Above.",
+        "Back in the tray.",
+        "Beside it again.",
+        "On this side.",
+        "And above it.",
+        "There is our block."
+      ],
+      "unique_lines": [
+        "A block in a tray.",
+        "In.",
+        "Now the block is beside the tray.",
+        "Beside.",
+        "The block is above the tray.",
+        "Above.",
+        "Back in the tray.",
+        "Beside it again.",
+        "On this side.",
+        "And above it.",
+        "There is our block."
+      ]
+    },
+    {
+      "code": "LL11",
+      "slug": "tall-and-short-towers",
+      "title": "Tall and Short Towers",
+      "cues": [
+        "Here is a short tower.",
+        "Here is a tall tower.",
+        "Short on this side.",
+        "Tall on this side.",
+        "They start down here together.",
+        "This top reaches higher.",
+        "Where is the tall one now?",
+        "Tall on the left.",
+        "Short on the right."
+      ],
+      "unique_lines": [
+        "Here is a short tower.",
+        "Here is a tall tower.",
+        "Short on this side.",
+        "Tall on this side.",
+        "They start down here together.",
+        "This top reaches higher.",
+        "Where is the tall one now?",
+        "Tall on the left.",
+        "Short on the right."
+      ]
+    },
+    {
+      "code": "LL12",
+      "slug": "a-line-through-a-leaf",
+      "title": "A Line Through a Leaf",
+      "cues": [
+        "One green leaf.",
+        "A little stem at this end.",
+        "A line runs up the middle.",
+        "Smaller lines meet the long one.",
+        "From the stem to the tip.",
+        "One green leaf."
+      ],
+      "unique_lines": [
+        "One green leaf.",
+        "A little stem at this end.",
+        "A line runs up the middle.",
+        "Smaller lines meet the long one.",
+        "From the stem to the tip."
+      ]
+    },
+    {
+      "code": "LL13",
+      "slug": "chair-table-rug",
+      "title": "Chair, Table, Rug",
+      "cues": [
+        "A chair.",
+        "Here is the seat.",
+        "A table.",
+        "Here is its flat top.",
+        "A rug.",
+        "A little fringe along the edge.",
+        "A chair beside a table.",
+        "A rug on the floor.",
+        "Chair, table, rug.",
+        "A quiet little room."
+      ],
+      "unique_lines": [
+        "A chair.",
+        "Here is the seat.",
+        "A table.",
+        "Here is its flat top.",
+        "A rug.",
+        "A little fringe along the edge.",
+        "A chair beside a table.",
+        "A rug on the floor.",
+        "Chair, table, rug.",
+        "A quiet little room."
+      ]
+    },
+    {
+      "code": "LL14",
+      "slug": "a-raindrop-makes-a-ring",
+      "title": "A Raindrop Makes a Ring",
+      "cues": [
+        "A puddle.",
+        "Its surface is still.",
+        "A raindrop comes down.",
+        "Where it landed, a little ring.",
+        "The ring spreads wider.",
+        "The ring is gone.",
+        "The puddle is still again."
+      ],
+      "unique_lines": [
+        "A puddle.",
+        "Its surface is still.",
+        "A raindrop comes down.",
+        "Where it landed, a little ring.",
+        "The ring spreads wider.",
+        "The ring is gone.",
+        "The puddle is still again."
+      ]
+    },
+    {
+      "code": "LL16",
+      "slug": "the-stone-and-its-shadow",
+      "title": "The Stone and Its Shadow",
+      "cues": [
+        "One stone in the light.",
+        "A shadow rests beside it.",
+        "The sun is on this side.",
+        "The shadow reaches the other way.",
+        "Across our picture goes the sun.",
+        "Now the shadow is close to the stone.",
+        "The light moves on.",
+        "Look where the shadow goes.",
+        "A shadow on the other side.",
+        "The same stone."
+      ],
+      "unique_lines": [
+        "One stone in the light.",
+        "A shadow rests beside it.",
+        "The sun is on this side.",
+        "The shadow reaches the other way.",
+        "Across our picture goes the sun.",
+        "Now the shadow is close to the stone.",
+        "The light moves on.",
+        "Look where the shadow goes.",
+        "A shadow on the other side.",
+        "The same stone."
+      ]
+    },
+    {
+      "code": "LL18",
+      "slug": "a-feather-drifts-down",
+      "title": "A Feather Drifts Down",
+      "cues": [
+        "A feather in the air.",
+        "It drifts this way.",
+        "Then a little the other way.",
+        "Down by the stone.",
+        "The feather settles.",
+        "Now it is still."
+      ],
+      "unique_lines": [
+        "A feather in the air.",
+        "It drifts this way.",
+        "Then a little the other way.",
+        "Down by the stone.",
+        "The feather settles.",
+        "Now it is still."
+      ]
+    }
+  ],
+  "pending_scripts": [
+    "LL10",
+    "LL15 Hat, Scarf, Mitten",
+    "LL17 Stripe, Dot, Stripe, Dot",
+    "LL19 Two Halves of One Page",
+    "LL20 A Moon in the Window"
+  ]
+}
