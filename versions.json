@@ -5,7 +5,7 @@
       "id": "ll01",
       "code": "LL01",
       "title": "Letters A–Z",
-      "note": "The main lesson page keeps v1 until v2 is approved.",
+      "note": "The main lesson page keeps v1 until v2 is approved. v2 comes in two theme variants of the same cut, light and dark, to compare.",
       "versions": [
         {
           "id": "v1",
@@ -26,7 +26,7 @@
           "date": "2026-12-06",
           "runtime": "2:58",
           "status": "Awaiting CJ’s notes",
-          "summary": "Remade in code with Remotion and Three.js: soft-lit 3D letters set down on paper, one gentle motion per picture, and a warm ElevenLabs narrator.",
+          "summary": "Remade in code with Remotion and Three.js: soft-lit 3D letters set down on cream paper, one gentle motion per picture, and a warm ElevenLabs narrator. Light theme.",
           "changes": [
             "Each letter is a real 3D shape with a soft shadow; it settles onto the page and lifts slightly when it is named",
             "Every picture does one calm thing: the leaf wobbles, the alligator snaps once, the banana gets one pretend bite, the feather drifts down",
@@ -34,9 +34,31 @@
             "Short title and “The end” cards, slow cross-fades, captions timed to the new voice",
             "1920×1080 at 30 fps (720p copy too), about −19 LUFS"
           ],
-          "video": "media/versions/ll01/v2/letters-a-z-v2-1080p.mp4",
+          "video": "media/versions/ll01/v2/letters-a-z-v2-light-1080p.mp4",
           "captions": "media/versions/ll01/v2/letters-a-z-v2.en.vtt",
-          "poster": "media/versions/ll01/v2/letters-a-z-v2-poster.jpg",
+          "poster": "media/versions/ll01/v2/letters-a-z-v2-light-poster.jpg",
+          "drive": "https://drive.google.com/drive/folders/1e7vgodDESG59Douq-syWr2PDA7ppd8gs",
+          "theme": "light",
+          "variantOf": "v2",
+          "contactSheet": "media/versions/ll01/v2/ll01-v2-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v2",
+          "theme": "dark",
+          "variantOf": "v2",
+          "date": "2026-12-06",
+          "runtime": "2:58",
+          "status": "Awaiting CJ’s notes",
+          "summary": "The same v2 cut on a warm near-black page: letters lifted toward cream with a soft rim light, a faint glow under each picture instead of shadows, warm off-white text. Dark theme.",
+          "changes": [
+            "Theme variant of v2: same composition, timing, narration, sound effects and captions as v2 · light (audio is byte-identical)",
+            "Only the theme tokens change: page, grain, lights, letter colours, object glow and palette, title and end cards",
+            "Dark browns lifted so the hat, nest and hair stay visible; moon and star halos softened"
+          ],
+          "video": "media/versions/ll01/v2/letters-a-z-v2-dark-1080p.mp4",
+          "captions": "media/versions/ll01/v2/letters-a-z-v2.en.vtt",
+          "poster": "media/versions/ll01/v2/letters-a-z-v2-dark-poster.jpg",
+          "contactSheet": "media/versions/ll01/v2/ll01-v2-dark-contact-sheet.jpg",
           "drive": "https://drive.google.com/drive/folders/1e7vgodDESG59Douq-syWr2PDA7ppd8gs"
         }
       ]

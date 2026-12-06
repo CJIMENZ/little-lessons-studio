@@ -182,3 +182,4 @@ a { color: var(--green); }
 .version-changes li { margin: .2rem 0; }
 .version-links { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: baseline; }
 .site-versions { margin-top: 1rem; color: var(--secondary); }
+.version .version-variant { margin: 0 .15rem .5rem; color: var(--secondary); font-size: .92rem; font-style: italic; }

@@ -4,6 +4,8 @@
 const root = document.querySelector("#episodes");
 const status = document.querySelector("#versions-status");
 const mediaPath = /^media\/[A-Za-z0-9._\/-]+\.(mp4|vtt|webp|jpg|png)$/;
+const themeOrder = { light: 0, dark: 1 };
+const label = (v) => (typeof v.theme === "string" ? `${v.id} · ${v.theme}` : v.id);
 const driveUrl = /^https:\/\/drive\.google\.com\/(file\/d|drive\/folders)\/[A-Za-z0-9_-]{20,}(\/view)?$/;
 const ok = (value, pattern) => typeof value === "string" && pattern.exec(value)?.[0] === value;
 
@@ -19,13 +21,14 @@ function el(tag, props = {}, ...children) {
 }
 
 function versionCard(episode, version) {
-  const titleId = `${episode.id}-${version.id}`;
+  const titleId = `${episode.id}-${version.id}${typeof version.theme === "string" ? `-${version.theme}` : ""}`;
   const card = el("article", { class: "lesson version", "aria-labelledby": titleId });
   const header = el("header", {},
-    el("h3", { id: titleId, text: `${version.id} · ${version.date}` }),
+    el("h3", { id: titleId, text: `${label(version)} · ${version.date}` }),
     version.runtime ? el("span", { class: "runtime", text: version.runtime }) : null);
   card.append(header);
   if (version.status) card.append(el("p", { class: "version-status", text: version.status }));
+  if (typeof version.variantOf === "string") card.append(el("p", { class: "version-variant", text: `Theme variant of ${version.variantOf}: same timing, narration, sounds and captions.` }));
   card.append(el("p", { class: "version-summary", text: version.summary }));
 
   if (ok(version.video, mediaPath)) {
@@ -47,6 +50,7 @@ function versionCard(episode, version) {
 
   const links = el("p", { class: "version-links" });
   if (ok(version.video, mediaPath)) links.append(el("a", { href: version.video, text: "Open MP4" }));
+  if (ok(version.contactSheet, mediaPath)) links.append(el("a", { href: version.contactSheet, text: "Contact sheet" }));
   if (ok(version.drive, driveUrl)) links.append(el("a", { href: version.drive, text: "Drive folder" }), el("small", { text: " (Drive access required)" }));
   card.append(links);
   return card;
@@ -62,7 +66,7 @@ async function load() {
         el("h2", { id: `${episode.id}-title`, text: `${episode.code} · ${episode.title}` }));
       if (episode.note) section.append(el("p", { class: "episode-note", text: episode.note }));
       const grid = el("div", { class: "library" });
-      const versions = [...(episode.versions ?? [])].sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.id).localeCompare(String(a.id)));
+      const versions = [...(episode.versions ?? [])].sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.id).localeCompare(String(a.id)) || (themeOrder[a.theme] ?? 9) - (themeOrder[b.theme] ?? 9));
       for (const version of versions) grid.append(versionCard(episode, version));
       section.append(grid);
       root.append(section);
