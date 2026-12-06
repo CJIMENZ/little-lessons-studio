@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-06",
+  "episodes": [
+    {
+      "id": "ll01",
+      "code": "LL01",
+      "title": "Letters A–Z",
+      "note": "The main lesson page keeps v1 until v2 is approved.",
+      "versions": [
+        {
+          "id": "v1",
+          "date": "2026-12-04",
+          "runtime": "2:48",
+          "summary": "First release: static illustrated plates on cream paper with a synthetic stock voice (CMU Flite).",
+          "changes": [
+            "One still picture per line, no motion",
+            "1280×720 at 24 fps, 168 seconds"
+          ],
+          "video": "media/letters-a-z.mp4",
+          "captions": "media/letters-a-z.en.vtt",
+          "poster": "media/letters-a-z.webp",
+          "drive": "https://drive.google.com/drive/folders/1uZxVESy5wKmHiPW7cg1S46qTKzwjnN1c"
+        },
+        {
+          "id": "v2",
+          "date": "2026-12-06",
+          "runtime": "2:58",
+          "status": "Awaiting CJ’s notes",
+          "summary": "Remade in code with Remotion and Three.js: soft-lit 3D letters set down on paper, one gentle motion per picture, and a warm ElevenLabs narrator.",
+          "changes": [
+            "Each letter is a real 3D shape with a soft shadow; it settles onto the page and lifts slightly when it is named",
+            "Every picture does one calm thing: the leaf wobbles, the alligator snaps once, the banana gets one pretend bite, the feather drifts down",
+            "New narration (ElevenLabs, Gabriella), one take per line; quiet synthesised sounds for the snap, bite, drum and xylophone",
+            "Short title and “The end” cards, slow cross-fades, captions timed to the new voice",
+            "1920×1080 at 30 fps (720p copy too), about −19 LUFS"
+          ],
+          "video": "media/versions/ll01/v2/letters-a-z-v2-1080p.mp4",
+          "captions": "media/versions/ll01/v2/letters-a-z-v2.en.vtt",
+          "poster": "media/versions/ll01/v2/letters-a-z-v2-poster.jpg",
+          "drive": "https://drive.google.com/drive/folders/1e7vgodDESG59Douq-syWr2PDA7ppd8gs"
+        }
+      ]
+    }
+  ]
+}

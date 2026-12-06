@@ -167,3 +167,18 @@ a { color: var(--green); }
 }
 
 .player-status { color: var(--clay); }
+
+/* Versions page */
+.versions-hero { grid-template-columns: 1fr !important; }
+.versions-hero h1 { font-size: clamp(2.6rem, 9vw, 5rem); }
+.back { margin-top: .6rem !important; }
+.episode-versions { margin-top: 1.4rem; }
+.episode-versions > h2 { font-size: clamp(1.5rem, 5vw, 2.2rem); margin: 0 .15rem .35rem; }
+.episode-note { color: var(--secondary); margin: 0 .15rem .8rem !important; }
+.version h3 { margin: 0; font-family: Georgia, serif; font-weight: 400; font-size: clamp(1.25rem, 4.5vw, 1.6rem); }
+.version .version-status { display: inline-block; margin: 0 .15rem .6rem; padding: .15rem .55rem; border-radius: 1rem; background: #e8ecdd; color: var(--green); font-size: .88rem; font-weight: 600; }
+.version .version-summary { margin: 0 .15rem .7rem; color: var(--ink); }
+.version-changes { margin: .75rem .15rem 0; padding-left: 1.2rem; color: var(--secondary); }
+.version-changes li { margin: .2rem 0; }
+.version-links { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: baseline; }
+.site-versions { margin-top: 1rem; color: var(--secondary); }
