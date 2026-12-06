@@ -1,0 +1,332 @@
+{
+  "episode": "LL01",
+  "title": "Letters A–Z",
+  "version": "v2",
+  "voice": {
+    "provider": "ElevenLabs",
+    "name": "Gabriella - Warm Narrator",
+    "voice_id": "vYcEaGsdNl4URUaHv1FH",
+    "model": "eleven_v4",
+    "flow_id": "Pai39O2670zOhSNuEN5R"
+  },
+  "title_card": {
+    "id": "LL01-TITLE",
+    "text": "Little Lessons. Letters, A to Z.",
+    "take": "assets/voice-takes/LL01-TITLE.mp3"
+  },
+  "end_card": {
+    "id": "LL01-END",
+    "text": "From A to Z. The end.",
+    "take": "assets/voice-takes/LL01-END.mp3"
+  },
+  "cues": [
+    {
+      "id": "LL01-AB-01",
+      "letter": "A",
+      "word": "apple",
+      "text": "A is for apple.",
+      "object": "apple",
+      "color": "#B9503C",
+      "wordStart": 1.04,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AB-01.mp3"
+    },
+    {
+      "id": "LL01-AB-02",
+      "letter": "A",
+      "word": "alligator",
+      "text": "A is for alligator.",
+      "object": "alligator",
+      "color": "#5E8A52",
+      "wordStart": 1.12,
+      "sfx": "snap",
+      "take": "assets/voice-takes/LL01-AB-02.mp3"
+    },
+    {
+      "id": "LL01-AB-03",
+      "letter": "B",
+      "word": "boy",
+      "text": "B is for boy.",
+      "object": "boy",
+      "color": "#3E7F7C",
+      "wordStart": 1.12,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AB-03.mp3"
+    },
+    {
+      "id": "LL01-AB-04",
+      "letter": "B",
+      "word": "banana",
+      "text": "B is for banana.",
+      "object": "banana",
+      "color": "#B98322",
+      "wordStart": 1.2,
+      "sfx": "bite",
+      "take": "assets/voice-takes/LL01-AB-04.mp3"
+    },
+    {
+      "id": "LL01-AZ-C",
+      "letter": "C",
+      "word": "cat",
+      "text": "C is for a cat.",
+      "object": "cat",
+      "color": "#C0702E",
+      "wordStart": 1.2,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-C.mp3"
+    },
+    {
+      "id": "LL01-AZ-D",
+      "letter": "D",
+      "word": "drum",
+      "text": "D is for a drum.",
+      "object": "drum",
+      "color": "#B4473A",
+      "wordStart": 1.52,
+      "sfx": "drum",
+      "take": "assets/voice-takes/LL01-AZ-D.mp3"
+    },
+    {
+      "id": "LL01-AZ-E",
+      "letter": "E",
+      "word": "egg",
+      "text": "E is for an egg.",
+      "object": "egg",
+      "color": "#8C6A4A",
+      "wordStart": 1.52,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-E.mp3"
+    },
+    {
+      "id": "LL01-AZ-F",
+      "letter": "F",
+      "word": "feather",
+      "text": "F is for a feather.",
+      "object": "feather",
+      "color": "#3E7F7C",
+      "wordStart": 1.44,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-F.mp3"
+    },
+    {
+      "id": "LL01-AZ-G",
+      "letter": "G",
+      "word": "gift",
+      "text": "G is for a gift.",
+      "object": "gift",
+      "color": "#B4473A",
+      "wordStart": 1.52,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-G.mp3"
+    },
+    {
+      "id": "LL01-AZ-H",
+      "letter": "H",
+      "word": "hat",
+      "text": "H is for a hat.",
+      "object": "hat",
+      "color": "#3E6F8C",
+      "wordStart": 1.36,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-H.mp3"
+    },
+    {
+      "id": "LL01-AZ-I",
+      "letter": "I",
+      "word": "igloo",
+      "text": "I is for an igloo.",
+      "object": "igloo",
+      "color": "#4C7896",
+      "wordStart": 1.52,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-I.mp3"
+    },
+    {
+      "id": "LL01-AZ-J",
+      "letter": "J",
+      "word": "jar",
+      "text": "J is for a jar.",
+      "object": "jar",
+      "color": "#3E7F7C",
+      "wordStart": 1.6,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-J.mp3"
+    },
+    {
+      "id": "LL01-AZ-K",
+      "letter": "K",
+      "word": "kite",
+      "text": "K is for a kite.",
+      "object": "kite",
+      "color": "#B4473A",
+      "wordStart": 1.44,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-K.mp3"
+    },
+    {
+      "id": "LL01-AZ-L",
+      "letter": "L",
+      "word": "leaf",
+      "text": "L is for a leaf.",
+      "object": "leaf",
+      "color": "#5E8A52",
+      "wordStart": 1.44,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-L.mp3"
+    },
+    {
+      "id": "LL01-AZ-M",
+      "letter": "M",
+      "word": "moon",
+      "text": "M is for a moon.",
+      "object": "moon",
+      "color": "#9A7624",
+      "wordStart": 1.44,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-M.mp3"
+    },
+    {
+      "id": "LL01-AZ-N",
+      "letter": "N",
+      "word": "nest",
+      "text": "N is for a nest.",
+      "object": "nest",
+      "color": "#7B5442",
+      "wordStart": 1.36,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-N.mp3"
+    },
+    {
+      "id": "LL01-AZ-O",
+      "letter": "O",
+      "word": "orange",
+      "text": "O is for an orange.",
+      "object": "orange",
+      "color": "#C0702E",
+      "wordStart": 1.52,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-O.mp3"
+    },
+    {
+      "id": "LL01-AZ-P",
+      "letter": "P",
+      "word": "pear",
+      "text": "P is for a pear.",
+      "object": "pear",
+      "color": "#6E8A3E",
+      "wordStart": 1.36,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-P.mp3"
+    },
+    {
+      "id": "LL01-AZ-Q",
+      "letter": "Q",
+      "word": "quilt",
+      "text": "Q is for a quilt.",
+      "object": "quilt",
+      "color": "#8A5E8C",
+      "wordStart": 1.6,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-Q.mp3"
+    },
+    {
+      "id": "LL01-AZ-R",
+      "letter": "R",
+      "word": "rocket",
+      "text": "R is for a rocket.",
+      "object": "rocket",
+      "color": "#B4473A",
+      "wordStart": 1.52,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-R.mp3"
+    },
+    {
+      "id": "LL01-AZ-S",
+      "letter": "S",
+      "word": "star",
+      "text": "S is for a star.",
+      "object": "star",
+      "color": "#A9781E",
+      "wordStart": 1.12,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-S.mp3"
+    },
+    {
+      "id": "LL01-AZ-T",
+      "letter": "T",
+      "word": "train",
+      "text": "T is for a train.",
+      "object": "train",
+      "color": "#3E7F7C",
+      "wordStart": 1.36,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-T.mp3"
+    },
+    {
+      "id": "LL01-AZ-U",
+      "letter": "U",
+      "word": "umbrella",
+      "text": "U is for an umbrella.",
+      "object": "umbrella",
+      "color": "#7E5C8C",
+      "wordStart": 1.52,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-U.mp3"
+    },
+    {
+      "id": "LL01-AZ-V",
+      "letter": "V",
+      "word": "vase",
+      "text": "V is for a vase.",
+      "object": "vase",
+      "color": "#3E7F7C",
+      "wordStart": 1.52,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-V.mp3"
+    },
+    {
+      "id": "LL01-AZ-W",
+      "letter": "W",
+      "word": "wagon",
+      "text": "W is for a wagon.",
+      "object": "wagon",
+      "color": "#B4473A",
+      "wordStart": 1.52,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-W.mp3"
+    },
+    {
+      "id": "LL01-AZ-X",
+      "letter": "X",
+      "word": "xylophone",
+      "text": "X is for a xylophone.",
+      "object": "xylophone",
+      "color": "#4C7896",
+      "wordStart": 1.36,
+      "sfx": "xylophone",
+      "take": "assets/voice-takes/LL01-AZ-X.mp3"
+    },
+    {
+      "id": "LL01-AZ-Y",
+      "letter": "Y",
+      "word": "yarn",
+      "text": "Y is for yarn.",
+      "object": "yarn",
+      "color": "#B9503C",
+      "wordStart": 1.2,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-Y.mp3"
+    },
+    {
+      "id": "LL01-AZ-Z",
+      "letter": "Z",
+      "word": "zipper",
+      "text": "Z is for a zipper.",
+      "object": "zipper",
+      "color": "#3E7F7C",
+      "wordStart": 1.44,
+      "sfx": null,
+      "take": "assets/voice-takes/LL01-AZ-Z.mp3"
+    }
+  ]
+}

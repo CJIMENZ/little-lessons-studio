@@ -1,0 +1,31 @@
+{
+  "name": "little-lessons-studio-motion",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Code-built Remotion source for Little Lessons episodes (LL01 Letters A–Z v2 first).",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "timeline": "node scripts/build-timeline.mjs",
+    "render": "remotion render src/index.ts LL01 out/ll01-v2-picture.mp4 --muted --gl=angle",
+    "mix": "node scripts/mix.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource/fraunces": "^5.3.1",
+    "@types/react": "19.2.2",
+    "@types/three": "0.187.0",
+    "opentype.js": "^1.3.4",
+    "typescript": "5.9.3"
+  }
+}

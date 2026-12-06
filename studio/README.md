@@ -1,0 +1,37 @@
+# Little Lessons · motion studio
+
+Code-built source for Little Lessons episodes. **LL01 Letters A–Z, v2** is the first episode made here.
+Everything on screen is drawn in code: no AI images or video, no stock footage, fictional characters only.
+
+## What it uses
+
+- **Remotion 4** is the timeline and deterministic renderer (React, one frame = one pure function of time).
+- **Three.js** via `@remotion/three` (react-three-fiber) for the big letter: real Fraunces glyph outlines
+  (`scripts/extract-glyphs.mjs`, SIL OFL font) extruded with a soft bevel, lit from the upper left,
+  casting a real soft shadow onto the paper. The letter is set down onto the page and lifts slightly when its name is spoken.
+- **SVG** for the 28 objects (`src/objects/Objects.tsx`), each with one calm signature motion, and a "clay"
+  lighting filter so they share the letter's light direction.
+- **ElevenLabs** narration: one take per cue in `assets/voice-takes/` (voice and model recorded in `src/data/cues.json`).
+- Sound effects are synthesised locally by `scripts/synth-sfx.mjs` (snap, bite, drum tap, three xylophone notes).
+
+## Rebuild
+
+```sh
+npm install
+node scripts/build-timeline.mjs      # measures every take, lays out scenes, writes timeline.json + captions
+node scripts/synth-sfx.mjs           # only if the sound effects change
+npx remotion studio src/index.ts     # preview with audio
+npx remotion render src/index.ts LL01 out/ll01-v2-picture.mp4 --muted --gl=angle --crf=16 --props='{"withAudio":false}'
+node scripts/mix.mjs out/ll01-v2-picture.mp4   # voice + sfx stems, -19 LUFS master, final 1080p and 720p MP4s
+```
+
+## Changing things for v3
+
+- **Replace one line of narration:** drop a new `assets/voice-takes/<cue id>.mp3`, update `wordStart`
+  in `scripts/write-cues.mjs` (start of the object word in the take), run `node scripts/write-cues.mjs`
+  then the rebuild steps. Scene length and captions follow the new take automatically.
+- **Pacing:** the constants at the top of `scripts/build-timeline.mjs` (cross-fade, pause, motion, hold).
+- **Look:** `src/components/LetterScene.tsx` (layout), `Letter3D.tsx` (light, material), `Paper.tsx` (paper).
+- **Other episodes:** reuse `Paper`, `Letters3D`, `Word`, `Mark`, `Cards` and the timeline/mix scripts with a new cue map.
+
+Audio stems (full-length WAVs) are too large for the repo and live in the episode's Drive "Versions" folder.

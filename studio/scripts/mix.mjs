@@ -1,0 +1,57 @@
+// Builds the audio from src/data/timeline.json: a voice stem and an SFX stem (separate files),
+// then a master mix at about -19 LUFS integrated with true peak under -2 dBTP.
+// Usage: node scripts/mix.mjs [picture.mp4]   (with a picture, also muxes the final MP4s)
+import { execFileSync } from 'node:child_process';
+import { readFileSync, mkdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('..', import.meta.url));
+const tl = JSON.parse(readFileSync(`${root}/src/data/timeline.json`, 'utf8'));
+const out = `${root}/out/audio`; mkdirSync(out, { recursive: true });
+const total = tl.totalF / tl.fps;
+const SFX_GAIN_DB = -9; // sound effects sit well under the voice
+const sh = (args) => execFileSync('ffmpeg', ['-hide_banner', '-v', 'error', '-y', ...args], { stdio: ['ignore', 'pipe', 'pipe'] });
+
+function stem(name, items) {
+  const inputs = items.flatMap((it) => ['-i', `${root}/${it.file}`]);
+  const chains = items.map((it, i) => `[${i}]aresample=48000,pan=mono|c0=c0,volume=${it.gainDb}dB,adelay=${Math.round(it.at * 1000)}:all=1[a${i}]`);
+  const graph = `${chains.join(';')};${items.map((_, i) => `[a${i}]`).join('')}amix=inputs=${items.length}:normalize=0:dropout_transition=0,apad=whole_dur=${total.toFixed(3)},atrim=0:${total.toFixed(3)}[o]`;
+  sh([...inputs, '-filter_complex', graph, '-map', '[o]', '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s24le', `${out}/${name}-raw.wav`]);
+}
+const voice = [], sfx = [];
+for (const s of tl.scenes) {
+  const base = s.absStartF / tl.fps;
+  voice.push({ file: s.voice.wav, at: base + Math.round(s.voice.atS * tl.fps) / tl.fps, gainDb: 0 });
+  if (s.sfx) sfx.push({ file: `public/audio/sfx/${s.sfx.name}.wav`, at: base + Math.round(s.sfx.atS * tl.fps) / tl.fps, gainDb: SFX_GAIN_DB });
+}
+stem('voice', voice);
+stem('sfx', sfx);
+
+const loud = (file) => {
+  const log = execFileSync('sh', ['-c', `ffmpeg -hide_banner -nostats -i "${file}" -af ebur128=peak=true -f null - 2>&1`]).toString();
+  const sum = log.slice(log.lastIndexOf('Summary:'));
+  return { I: +sum.match(/I:\s+(-?[\d.]+) LUFS/)[1], TP: +sum.match(/Peak:\s+(-?[\d.]+) dBFS/)[1] };
+};
+// voice clean-up: gentle high-pass and a light, slow compressor so every take sits at the same level
+sh(['-i', `${out}/voice-raw.wav`, '-af', 'highpass=f=70,acompressor=threshold=-24dB:ratio=2:attack=15:release=250:makeup=2', '-c:a', 'pcm_s24le', `${out}/voice-proc.wav`]);
+sh(['-i', `${out}/voice-proc.wav`, '-i', `${out}/sfx-raw.wav`, '-filter_complex', '[0][1]amix=inputs=2:normalize=0', '-c:a', 'pcm_s24le', `${out}/premix.wav`]);
+const pre = loud(`${out}/premix.wav`);
+const gain = +(-19 - pre.I).toFixed(2);
+// same gain on both stems, so stems sum to the master
+for (const n of ['voice-proc', 'sfx-raw']) sh(['-i', `${out}/${n}.wav`, '-af', `volume=${gain}dB${n.startsWith('voice') ? ',alimiter=limit=0.70:attack=5:release=80:level=false' : ''}`, '-c:a', 'pcm_s24le', `${out}/${n.startsWith('voice') ? 'll01-v2-voice-stem' : 'll01-v2-sfx-stem'}.wav`]);
+sh(['-i', `${out}/ll01-v2-voice-stem.wav`, '-i', `${out}/ll01-v2-sfx-stem.wav`, '-filter_complex', '[0][1]amix=inputs=2:normalize=0,alimiter=limit=0.70:attack=5:release=80:level=false', '-c:a', 'pcm_s24le', `${out}/ll01-v2-mix.wav`]);
+const fin = loud(`${out}/ll01-v2-mix.wav`);
+console.log(JSON.stringify({ premix: pre, gainDb: gain, master: fin, voiceStem: loud(`${out}/ll01-v2-voice-stem.wav`), sfxStem: loud(`${out}/ll01-v2-sfx-stem.wav`) }));
+
+const pic = process.argv[2];
+if (pic) {
+  const fin1080 = `${root}/out/letters-a-z-v2-1080p.mp4`, fin720 = `${root}/out/letters-a-z-v2-720p.mp4`;
+  const enc = (scale, kbps, file) => {
+    const v = ['-i', pic, '-i', `${out}/ll01-v2-mix.wav`, '-map', '0:v', '-map', '1:a', ...(scale ? ['-vf', `scale=${scale}:flags=lanczos`] : []), '-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-b:v', `${kbps}k`, '-maxrate', `${Math.round(kbps * 1.8)}k`, '-bufsize', `${kbps * 4}k`, '-g', '60', '-movflags', '+faststart'];
+    sh([...v, '-pass', '1', '-passlogfile', `${out}/x264`, '-an', '-f', 'mp4', '/dev/null']);
+    sh([...v, '-pass', '2', '-passlogfile', `${out}/x264`, '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-shortest', file]);
+  };
+  enc(null, 950, fin1080);
+  enc('1280:720', 600, fin720);
+  console.log('muxed', fin1080, fin720);
+}
