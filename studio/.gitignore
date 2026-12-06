@@ -4,3 +4,4 @@ out/
 public/audio/voice/
 *.log
 .DS_Store
+public/audio/ll02/
