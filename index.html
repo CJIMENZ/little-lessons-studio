@@ -50,19 +50,25 @@
       <article class="lesson">
         <header>
           <h2 id="counting">Count up and back</h2>
-          <span class="runtime">3:46</span>
+          <span class="runtime">3:33</span>
         </header>
         <div class="player">
           <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/count-up-and-back.webp" aria-labelledby="counting">
-            <source src="media/count-up-and-back.mp4" type="video/mp4">
-            <track src="media/count-up-and-back.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/count-up-and-back.mp4">Open Count up and back</a>.
+            poster="media/versions/ll02/v2/count-up-and-back-v2-light-poster.jpg" aria-labelledby="counting"
+            data-light-src="media/versions/ll02/v2/count-up-and-back-v2-light-720p.mp4" data-light-poster="media/versions/ll02/v2/count-up-and-back-v2-light-poster.jpg"
+            data-dark-src="media/versions/ll02/v2/count-up-and-back-v2-dark-720p.mp4" data-dark-poster="media/versions/ll02/v2/count-up-and-back-v2-dark-poster.jpg">
+            <source src="media/versions/ll02/v2/count-up-and-back-v2-light-720p.mp4" type="video/mp4">
+            <track src="media/versions/ll02/v2/count-up-and-back-v2.en.vtt" kind="captions" srclang="en" label="English" default>
+            Your browser does not support embedded video. <a href="media/versions/ll02/v2/count-up-and-back-v2-light-720p.mp4">Open Count up and back</a>.
           </video>
           <button class="play" type="button" aria-label="Play Count up and back" hidden>
             <span aria-hidden="true"></span> Play
           </button>
         </div>
+        <p class="theme-choice" role="group" aria-label="Screen for Count up and back">
+          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
+          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
+        </p>
         <p class="player-status" role="status" hidden></p>
         <p>Count to ten and back to one. Point to each picture as you count.</p>
       </article>
