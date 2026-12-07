@@ -45,13 +45,13 @@ export const LL09Stage: React.FC<StageProps> = ({ t, b, op }) => {
   const z = 45 + TD * 0.5;
   return (
     <>
-      <At x={TX} y={TY + 260 * (1 - trayIn)} z={45} rx={0.42}>
-        <mesh geometry={trayGeo()} castShadow receiveShadow><Clay color={WOOD} op={op * clamp01(trayIn * 3)} rough={0.75} side={THREE.DoubleSide} /></mesh>
-      </At>
+      {trayIn > 0.001 && <At x={TX} y={TY + 560 * (1 - trayIn)} z={45} rx={0.42}>
+        <mesh geometry={trayGeo()} castShadow receiveShadow><Clay color={WOOD} op={op} rough={0.75} side={THREE.DoubleSide} /></mesh>
+      </At>}
       {drop > 0.001 && (
-        <At x={bx} y={by - 420 * (1 - drop) - hop - 22 * say} z={z + 20 * say} rx={0.42} ry={0.35 * Math.sin(spin * Math.PI)}>
+        <At x={bx} y={by - 760 * (1 - drop) - hop - 22 * say} z={z + 20 * say} rx={0.42} ry={0.35 * Math.sin(spin * Math.PI)}>
           <Off x={0} y={0} z={0}>
-            <mesh geometry={blockGeo()} position={[-0, 0, u(-(BS - 20) / 2)]} castShadow receiveShadow><Clay color={RED} op={op * clamp01(drop * 3)} glow={0.4 * say + 0.4 * ours} /></mesh>
+            <mesh geometry={blockGeo()} position={[-0, 0, u(-(BS - 20) / 2)]} castShadow receiveShadow><Clay color={RED} op={op} glow={0.4 * say + 0.4 * ours} /></mesh>
           </Off>
         </At>
       )}
