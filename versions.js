@@ -65,6 +65,10 @@ async function load() {
       const section = el("section", { class: "episode-versions", "aria-labelledby": `${episode.id}-title` },
         el("h2", { id: `${episode.id}-title`, text: `${episode.code} · ${episode.title}` }));
       if (episode.note) section.append(el("p", { class: "episode-note", text: episode.note }));
+      if (ok(episode.originalArchive, driveUrl)) {
+        section.append(el("p", { class: "version-links" },
+          el("a", { href: episode.originalArchive, text: "Original editable archive on Drive" })));
+      }
       const grid = el("div", { class: "library" });
       const versions = [...(episode.versions ?? [])].sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.id).localeCompare(String(a.id)) || (themeOrder[a.theme] ?? 9) - (themeOrder[b.theme] ?? 9));
       for (const version of versions) grid.append(versionCard(episode, version));
