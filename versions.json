@@ -1243,14 +1243,50 @@
       "id": "ll10",
       "code": "LL10",
       "title": "A Snail Passes a Leaf",
-      "note": "The main lesson page plays v2 (light screen, with a dark-screen choice).",
+      "note": "The main lesson page plays v3 (light screen, with a dark-screen choice). Every earlier cut stays here to compare.",
       "versions": [
+        {
+          "id": "v3",
+          "variantOf": "v3",
+          "date": "2026-12-07",
+          "runtime": "0:56",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1RP3UsVf2bXg9S7pgLj6enYIUqKK_q13I",
+          "theme": "light",
+          "summary": "Clean narration: the same lesson with the stray chuckles and laughs taken out of the narrator's lines. Light screen.",
+          "changes": [
+            "Owner correction (Dec 7): removed a short incidental chuckle/laugh before 4 line(s): LL10-END, LL10-L03, LL10-L04, LL10-L06",
+            "Only the extra sounds are silenced (short fades); every word, the picture, the timing and the repeat pauses are unchanged; captions start on the first word",
+            "One cleaned sound master for both screens"
+          ],
+          "video": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-720p.mp4",
+          "poster": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-poster.jpg",
+          "contactSheet": "media/versions/ll10/v3/ll10-v3-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v3",
+          "variantOf": "v3",
+          "date": "2026-12-07",
+          "runtime": "0:56",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1RP3UsVf2bXg9S7pgLj6enYIUqKK_q13I",
+          "theme": "dark",
+          "summary": "The same v3 on the warm dark screen.",
+          "changes": [
+            "Theme variant of v3: identical timing, audio and captions"
+          ],
+          "video": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3-dark-720p.mp4",
+          "poster": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3-dark-poster.jpg",
+          "contactSheet": "media/versions/ll10/v3/ll10-v3-dark-contact-sheet.jpg"
+        },
         {
           "id": "v2",
           "variantOf": "v2",
           "date": "2026-12-07",
           "runtime": "0:56",
-          "status": "Current: plays on the main lesson page",
+          "status": "Earlier cut, kept to compare",
           "captions": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2.en.vtt",
           "drive": "https://drive.google.com/drive/folders/13t-V0_ZvZw4fXglBbj40yOcUag_SqxnB",
           "theme": "light",
@@ -1260,7 +1296,8 @@
             "Code-built 3D stage: the curl on the shell is drawn bead by bead; the snail creeps in steps beside and past the leaf, which stays put",
             "New teaching narrator delivery (ElevenLabs, Gabriella): warm, clear, medium pace, one recording per line",
             "Light and dark screens with identical timing, sound and captions",
-            "Corrected Dec 7: a short laugh before \"A snail\" removed; words and picture unchanged"
+            "Corrected Dec 7: a short laugh before \"A snail\" removed; words and picture unchanged",
+            "Known issue: the narrator has a stray chuckle before some lines; fixed in v3"
           ],
           "video": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2-light-720p.mp4",
           "poster": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2-light-poster.jpg",
@@ -1271,14 +1308,15 @@
           "variantOf": "v2",
           "date": "2026-12-07",
           "runtime": "0:56",
-          "status": "Current: plays on the main lesson page",
+          "status": "Earlier cut, kept to compare",
           "captions": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2.en.vtt",
           "drive": "https://drive.google.com/drive/folders/13t-V0_ZvZw4fXglBbj40yOcUag_SqxnB",
           "theme": "dark",
           "summary": "The same v2 on the warm dark screen.",
           "changes": [
             "Theme variant of v2: identical timing, audio and captions",
-            "Corrected Dec 7: a short laugh before \"A snail\" removed; words and picture unchanged"
+            "Corrected Dec 7: a short laugh before \"A snail\" removed; words and picture unchanged",
+            "Known issue: the narrator has a stray chuckle before some lines; fixed in v3"
           ],
           "video": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2-dark-720p.mp4",
           "poster": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2-dark-poster.jpg",
