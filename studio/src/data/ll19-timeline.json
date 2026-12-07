@@ -1,0 +1,313 @@
+{
+  "episode": "LL19",
+  "slug": "two-halves-of-one-page",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1630,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL19-TITLE",
+      "text": "Little Lessons. Two halves of one page.",
+      "chars": [
+        "H"
+      ],
+      "colors": [
+        "#7799AA"
+      ],
+      "title": "Two halves of one page",
+      "voice": {
+        "wav": "public/audio/ll19/LL19-TITLE.wav",
+        "dur": 3.68,
+        "onset": 0.205,
+        "offset": 3.553,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 7.23,
+      "durF": 217,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL19-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL19-L01",
+          "text": "One whole sheet.",
+          "word": {
+            "text": "whole",
+            "color": "#7799AA"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 3.257,
+          "endS": 4.957,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L01.wav",
+            "dur": 2.08,
+            "onset": 0.241,
+            "offset": 1.898,
+            "atS": 1.359
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL19-L02",
+          "text": "A line down the middle.",
+          "word": {
+            "text": "middle",
+            "color": "#7799AA"
+          },
+          "startS": 4.957,
+          "speakS": 5.557,
+          "doneS": 6.969,
+          "endS": 8.669,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L02.wav",
+            "dur": 1.92,
+            "onset": 0.166,
+            "offset": 1.578,
+            "atS": 5.391
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL19-L03",
+          "text": "The two pieces move apart.",
+          "word": null,
+          "startS": 8.669,
+          "speakS": 9.269,
+          "doneS": 11.075,
+          "endS": 13.275,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L03.wav",
+            "dur": 2.16,
+            "onset": 0.092,
+            "offset": 1.898,
+            "atS": 9.177
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL19-L04",
+          "text": "One half here.",
+          "word": {
+            "text": "half",
+            "color": "#7799AA"
+          },
+          "startS": 13.275,
+          "speakS": 13.875,
+          "doneS": 15.16,
+          "endS": 16.86,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L04.wav",
+            "dur": 1.76,
+            "onset": 0.192,
+            "offset": 1.477,
+            "atS": 13.683
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL19-L05",
+          "text": "One half there.",
+          "word": null,
+          "startS": 16.86,
+          "speakS": 17.46,
+          "doneS": 18.644,
+          "endS": 20.344,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L05.wav",
+            "dur": 1.6,
+            "onset": 0.203,
+            "offset": 1.387,
+            "atS": 17.257
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL19-L06",
+          "text": "These halves are the same size.",
+          "word": {
+            "text": "same size",
+            "color": "#7799AA"
+          },
+          "startS": 20.344,
+          "speakS": 20.944,
+          "doneS": 23.257,
+          "endS": 25.657,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L06.wav",
+            "dur": 2.48,
+            "onset": 0,
+            "offset": 2.313,
+            "atS": 20.944
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL19-L07",
+          "text": "Bring the halves together.",
+          "word": null,
+          "startS": 25.657,
+          "speakS": 26.257,
+          "doneS": 27.751,
+          "endS": 29.451,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L07.wav",
+            "dur": 1.76,
+            "onset": 0,
+            "offset": 1.494,
+            "atS": 26.257
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL19-L08",
+          "text": "Two halves.",
+          "word": null,
+          "startS": 29.451,
+          "speakS": 30.051,
+          "doneS": 31.124,
+          "endS": 32.824,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L08.wav",
+            "dur": 1.52,
+            "onset": 0.199,
+            "offset": 1.272,
+            "atS": 29.852
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL19-L09",
+          "text": "One whole sheet.",
+          "word": {
+            "text": "whole",
+            "color": "#7799AA"
+          },
+          "startS": 32.824,
+          "speakS": 33.424,
+          "doneS": 35.171,
+          "endS": 38.071,
+          "voice": {
+            "wav": "public/audio/ll19/LL19-L09.wav",
+            "dur": 2.08,
+            "onset": 0.17,
+            "offset": 1.917,
+            "atS": 33.254
+          }
+        }
+      ],
+      "sfxList": [],
+      "exitS": 0.55,
+      "durS": 40.021,
+      "durF": 1201,
+      "absStartF": 217
+    },
+    {
+      "kind": "end",
+      "id": "LL19-END",
+      "text": "The end.",
+      "chars": [
+        "H"
+      ],
+      "colors": [
+        "#7799AA"
+      ],
+      "voice": {
+        "wav": "public/audio/ll19/LL19-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1418
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL19-TITLE",
+      "start": 1.605,
+      "end": 5.353,
+      "text": "Little Lessons. Two halves of one page.",
+      "take": "LL19-TITLE"
+    },
+    {
+      "id": "LL19-L01",
+      "start": 8.841,
+      "end": 11.098,
+      "text": "One whole sheet.",
+      "take": "LL19-L01"
+    },
+    {
+      "id": "LL19-L02",
+      "start": 12.799,
+      "end": 14.811,
+      "text": "A line down the middle.",
+      "take": "LL19-L02"
+    },
+    {
+      "id": "LL19-L03",
+      "start": 16.492,
+      "end": 18.898,
+      "text": "The two pieces move apart.",
+      "take": "LL19-L03"
+    },
+    {
+      "id": "LL19-L04",
+      "start": 21.092,
+      "end": 22.977,
+      "text": "One half here.",
+      "take": "LL19-L04"
+    },
+    {
+      "id": "LL19-L05",
+      "start": 24.703,
+      "end": 26.487,
+      "text": "One half there.",
+      "take": "LL19-L05"
+    },
+    {
+      "id": "LL19-L06",
+      "start": 28.167,
+      "end": 31.08,
+      "text": "These halves are the same size.",
+      "take": "LL19-L06"
+    },
+    {
+      "id": "LL19-L07",
+      "start": 33.5,
+      "end": 35.594,
+      "text": "Bring the halves together.",
+      "take": "LL19-L07"
+    },
+    {
+      "id": "LL19-L08",
+      "start": 37.299,
+      "end": 38.972,
+      "text": "Two halves.",
+      "take": "LL19-L08"
+    },
+    {
+      "id": "LL19-L09",
+      "start": 40.67,
+      "end": 43.017,
+      "text": "One whole sheet.",
+      "take": "LL19-L09"
+    },
+    {
+      "id": "LL19-END",
+      "start": 48.667,
+      "end": 50.967,
+      "text": "The end.",
+      "take": "LL19-END"
+    }
+  ]
+}

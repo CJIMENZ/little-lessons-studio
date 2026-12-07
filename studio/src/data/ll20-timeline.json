@@ -1,0 +1,286 @@
+{
+  "episode": "LL20",
+  "slug": "a-moon-in-the-window",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1455,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL20-TITLE",
+      "text": "Little Lessons. A moon in the window.",
+      "chars": [
+        "M"
+      ],
+      "colors": [
+        "#D8AB68"
+      ],
+      "title": "A moon in the window",
+      "voice": {
+        "wav": "public/audio/ll20/LL20-TITLE.wav",
+        "dur": 3.2,
+        "onset": 0.183,
+        "offset": 3.054,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 6.75,
+      "durF": 203,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL20-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL20-L01",
+          "text": "An evening window.",
+          "word": {
+            "text": "window",
+            "color": "#D8AB68"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.833,
+          "endS": 4.533,
+          "voice": {
+            "wav": "public/audio/ll20/LL20-L01.wav",
+            "dur": 1.68,
+            "onset": 0.182,
+            "offset": 1.415,
+            "atS": 1.418
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL20-L02",
+          "text": "A little moon.",
+          "word": {
+            "text": "moon",
+            "color": "#D8AB68"
+          },
+          "startS": 4.533,
+          "speakS": 5.133,
+          "doneS": 6.237,
+          "endS": 7.937,
+          "voice": {
+            "wav": "public/audio/ll20/LL20-L02.wav",
+            "dur": 1.6,
+            "onset": 0.186,
+            "offset": 1.29,
+            "atS": 4.947
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL20-L03",
+          "text": "A thin, curved moon.",
+          "word": null,
+          "startS": 7.937,
+          "speakS": 8.537,
+          "doneS": 10.749,
+          "endS": 13.049,
+          "voice": {
+            "wav": "public/audio/ll20/LL20-L03.wav",
+            "dur": 2.64,
+            "onset": 0.087,
+            "offset": 2.299,
+            "atS": 8.45
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL20-L04",
+          "text": "One star beside the moon.",
+          "word": {
+            "text": "one star",
+            "color": "#D8AB68"
+          },
+          "startS": 13.049,
+          "speakS": 13.649,
+          "doneS": 15.441,
+          "endS": 17.141,
+          "voice": {
+            "wav": "public/audio/ll20/LL20-L04.wav",
+            "dur": 2.24,
+            "onset": 0.177,
+            "offset": 1.969,
+            "atS": 13.472
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL20-L05",
+          "text": "And one more.",
+          "word": null,
+          "startS": 17.141,
+          "speakS": 17.741,
+          "doneS": 18.657,
+          "endS": 20.357,
+          "voice": {
+            "wav": "public/audio/ll20/LL20-L05.wav",
+            "dur": 1.44,
+            "onset": 0.198,
+            "offset": 1.114,
+            "atS": 17.543
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL20-L06",
+          "text": "Two stars.",
+          "word": {
+            "text": "two stars",
+            "color": "#D8AB68"
+          },
+          "startS": 20.357,
+          "speakS": 20.957,
+          "doneS": 21.921,
+          "endS": 24.321,
+          "voice": {
+            "wav": "public/audio/ll20/LL20-L06.wav",
+            "dur": 1.28,
+            "onset": 0.118,
+            "offset": 1.082,
+            "atS": 20.839
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL20-L07",
+          "text": "Goodnight, little stars.",
+          "word": null,
+          "startS": 24.321,
+          "speakS": 24.921,
+          "doneS": 26.374,
+          "endS": 28.074,
+          "voice": {
+            "wav": "public/audio/ll20/LL20-L07.wav",
+            "dur": 1.84,
+            "onset": 0.166,
+            "offset": 1.619,
+            "atS": 24.755
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL20-L08",
+          "text": "Goodnight, moon.",
+          "word": null,
+          "startS": 28.074,
+          "speakS": 28.674,
+          "doneS": 29.715,
+          "endS": 32.715,
+          "voice": {
+            "wav": "public/audio/ll20/LL20-L08.wav",
+            "dur": 1.44,
+            "onset": 0.112,
+            "offset": 1.153,
+            "atS": 28.562
+          }
+        }
+      ],
+      "sfxList": [],
+      "exitS": 0.55,
+      "durS": 34.665,
+      "durF": 1040,
+      "absStartF": 203
+    },
+    {
+      "kind": "end",
+      "id": "LL20-END",
+      "text": "The end.",
+      "chars": [
+        "M"
+      ],
+      "colors": [
+        "#D8AB68"
+      ],
+      "voice": {
+        "wav": "public/audio/ll20/LL20-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1243
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL20-TITLE",
+      "start": 1.583,
+      "end": 4.854,
+      "text": "Little Lessons. A moon in the window.",
+      "take": "LL20-TITLE"
+    },
+    {
+      "id": "LL20-L01",
+      "start": 8.382,
+      "end": 10.215,
+      "text": "An evening window.",
+      "take": "LL20-L01"
+    },
+    {
+      "id": "LL20-L02",
+      "start": 11.886,
+      "end": 13.59,
+      "text": "A little moon.",
+      "take": "LL20-L02"
+    },
+    {
+      "id": "LL20-L03",
+      "start": 15.287,
+      "end": 18.099,
+      "text": "A thin, curved moon.",
+      "take": "LL20-L03"
+    },
+    {
+      "id": "LL20-L04",
+      "start": 20.41,
+      "end": 22.802,
+      "text": "One star beside the moon.",
+      "take": "LL20-L04"
+    },
+    {
+      "id": "LL20-L05",
+      "start": 24.498,
+      "end": 26.014,
+      "text": "And one more.",
+      "take": "LL20-L05"
+    },
+    {
+      "id": "LL20-L06",
+      "start": 27.718,
+      "end": 29.282,
+      "text": "Two stars.",
+      "take": "LL20-L06"
+    },
+    {
+      "id": "LL20-L07",
+      "start": 31.699,
+      "end": 33.752,
+      "text": "Goodnight, little stars.",
+      "take": "LL20-L07"
+    },
+    {
+      "id": "LL20-L08",
+      "start": 35.445,
+      "end": 37.086,
+      "text": "Goodnight, moon.",
+      "take": "LL20-L08"
+    },
+    {
+      "id": "LL20-END",
+      "start": 42.833,
+      "end": 45.133,
+      "text": "The end.",
+      "take": "LL20-END"
+    }
+  ]
+}

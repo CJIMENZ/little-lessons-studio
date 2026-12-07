@@ -112,4 +112,16 @@ export const LESSONS = {
     words: { 0: ['feather', '#B591AE'], 1: ['drifts', '#B591AE'], 3: ['stone', '#859399'], 5: ['still', '#B591AE'] },
     hold: { 1: 0.8, 2: 0.8, 5: 1.2 },
   },
+  LL19: {
+    title: 'Two halves of one page', titleChars: ['H'], titleColors: ['#7799AA'],
+    endChars: ['H'], endColors: ['#7799AA'],
+    words: { 0: ['whole', '#7799AA'], 1: ['middle', '#7799AA'], 3: ['half', '#7799AA'], 5: ['same size', '#7799AA'], 8: ['whole', '#7799AA'] },
+    hold: { 2: 0.5, 5: 0.7, 8: 1.2 },
+  },
+  LL20: {
+    title: 'A moon in the window', titleChars: ['M'], titleColors: ['#D8AB68'],
+    endChars: ['M'], endColors: ['#D8AB68'],
+    words: { 0: ['window', '#D8AB68'], 1: ['moon', '#D8AB68'], 3: ['one star', '#D8AB68'], 5: ['two stars', '#D8AB68'] },
+    hold: { 2: 0.6, 5: 0.7, 7: 1.3 },
+  },
 };
