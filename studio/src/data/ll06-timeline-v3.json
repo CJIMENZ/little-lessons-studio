@@ -1,0 +1,392 @@
+{
+  "episode": "LL06",
+  "slug": "two-socks-make-a-pair",
+  "version": "v3",
+  "fps": 30,
+  "totalF": 1907,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL06-TITLE",
+      "text": "Little Lessons. Two socks make a pair.",
+      "chars": [
+        "P",
+        "A",
+        "I",
+        "R"
+      ],
+      "colors": [
+        "#5B7FA6",
+        "#C8553D",
+        "#5B7FA6",
+        "#C8553D"
+      ],
+      "title": "Two socks make a pair",
+      "voice": {
+        "wav": "public/audio/ll06-teach/LL06-TITLE.wav",
+        "dur": 3.52,
+        "onset": 0.132,
+        "offset": 3.191,
+        "atS": 1.491
+      },
+      "exitS": 0.55,
+      "durS": 7.15,
+      "durF": 215,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL06-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL06-L01",
+          "text": "One blue sock.",
+          "word": {
+            "text": "blue",
+            "color": "#5B7FA6"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.992,
+          "endS": 5.199,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L01.wav",
+            "dur": 1.68,
+            "onset": 0.199,
+            "offset": 1.591,
+            "atS": 1.401
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL06-L02",
+          "text": "Another blue sock.",
+          "word": null,
+          "startS": 5.199,
+          "speakS": 5.799,
+          "doneS": 7.456,
+          "endS": 9.305,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L02.wav",
+            "dur": 1.92,
+            "onset": 0,
+            "offset": 1.657,
+            "atS": 5.799
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL06-L03",
+          "text": "Two blue socks.",
+          "word": null,
+          "startS": 9.305,
+          "speakS": 9.905,
+          "doneS": 11.376,
+          "endS": 13.53,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L03.wav",
+            "dur": 1.76,
+            "onset": 0.185,
+            "offset": 1.656,
+            "atS": 9.72
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL06-L04",
+          "text": "These two go together.",
+          "word": null,
+          "startS": 13.53,
+          "speakS": 14.13,
+          "doneS": 15.585,
+          "endS": 18.713,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L04.wav",
+            "dur": 1.84,
+            "onset": 0.124,
+            "offset": 1.579,
+            "atS": 14.006
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL06-L05",
+          "text": "One pair.",
+          "word": {
+            "text": "pair",
+            "color": "#5B7FA6"
+          },
+          "startS": 18.713,
+          "speakS": 19.313,
+          "doneS": 20.578,
+          "endS": 22.262,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L05.wav",
+            "dur": 1.76,
+            "onset": 0.195,
+            "offset": 1.46,
+            "atS": 19.118
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL06-L06",
+          "text": "Two red socks.",
+          "word": {
+            "text": "red",
+            "color": "#C8553D"
+          },
+          "startS": 22.262,
+          "speakS": 22.862,
+          "doneS": 24.169,
+          "endS": 26.466,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L06.wav",
+            "dur": 1.52,
+            "onset": 0.105,
+            "offset": 1.412,
+            "atS": 22.757
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL06-L07",
+          "text": "Another pair.",
+          "word": {
+            "text": "pair",
+            "color": "#C8553D"
+          },
+          "startS": 26.466,
+          "speakS": 27.066,
+          "doneS": 28.404,
+          "endS": 30.183,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L07.wav",
+            "dur": 1.68,
+            "onset": 0.085,
+            "offset": 1.423,
+            "atS": 26.981
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL06-L08",
+          "text": "A blue pair.",
+          "word": null,
+          "startS": 30.183,
+          "speakS": 30.783,
+          "doneS": 31.853,
+          "endS": 33.9,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L08.wav",
+            "dur": 1.44,
+            "onset": 0.116,
+            "offset": 1.186,
+            "atS": 30.667
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL06-L09",
+          "text": "A red pair.",
+          "word": null,
+          "startS": 33.9,
+          "speakS": 34.5,
+          "doneS": 35.915,
+          "endS": 37.655,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L09.wav",
+            "dur": 1.84,
+            "onset": 0.133,
+            "offset": 1.548,
+            "atS": 34.367
+          }
+        },
+        {
+          "i": 9,
+          "id": "LL06-L10",
+          "text": "Four socks altogether.",
+          "word": {
+            "text": "four",
+            "color": "#5B7FA6"
+          },
+          "startS": 37.655,
+          "speakS": 38.255,
+          "doneS": 39.925,
+          "endS": 42.841,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L10.wav",
+            "dur": 2.08,
+            "onset": 0.125,
+            "offset": 1.795,
+            "atS": 38.13
+          }
+        },
+        {
+          "i": 10,
+          "id": "LL06-L11",
+          "text": "Two pairs.",
+          "word": {
+            "text": "pairs",
+            "color": "#C8553D"
+          },
+          "startS": 42.841,
+          "speakS": 43.441,
+          "doneS": 44.403,
+          "endS": 48.026,
+          "voice": {
+            "wav": "public/audio/ll06-teach/LL06-L11.wav",
+            "dur": 1.36,
+            "onset": 0.106,
+            "offset": 1.068,
+            "atS": 43.335
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 1.6
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 5.799
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 22.862
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 49.976,
+      "durF": 1499,
+      "absStartF": 215
+    },
+    {
+      "kind": "end",
+      "id": "LL06-END",
+      "text": "The end.",
+      "chars": [
+        "P",
+        "A",
+        "I",
+        "R"
+      ],
+      "colors": [
+        "#5B7FA6",
+        "#C8553D",
+        "#5B7FA6",
+        "#C8553D"
+      ],
+      "voice": {
+        "wav": "public/audio/ll06-teach/LL06-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.666
+      },
+      "exitS": 0,
+      "durS": 6.44,
+      "durF": 193,
+      "absStartF": 1714
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL06-TITLE",
+      "start": 1.632,
+      "end": 5.091,
+      "text": "Little Lessons. Two socks make a pair.",
+      "take": "LL06-TITLE"
+    },
+    {
+      "id": "LL06-L01",
+      "start": 8.766,
+      "end": 10.758,
+      "text": "One blue sock.",
+      "take": "LL06-L01"
+    },
+    {
+      "id": "LL06-L02",
+      "start": 12.967,
+      "end": 15.224,
+      "text": "Another blue sock.",
+      "take": "LL06-L02"
+    },
+    {
+      "id": "LL06-L03",
+      "start": 17.085,
+      "end": 19.156,
+      "text": "Two blue socks.",
+      "take": "LL06-L03"
+    },
+    {
+      "id": "LL06-L04",
+      "start": 21.291,
+      "end": 23.346,
+      "text": "These two go together.",
+      "take": "LL06-L04"
+    },
+    {
+      "id": "LL06-L05",
+      "start": 26.495,
+      "end": 28.36,
+      "text": "One pair.",
+      "take": "LL06-L05"
+    },
+    {
+      "id": "LL06-L06",
+      "start": 30.038,
+      "end": 31.945,
+      "text": "Two red socks.",
+      "take": "LL06-L06"
+    },
+    {
+      "id": "LL06-L07",
+      "start": 34.218,
+      "end": 36.156,
+      "text": "Another pair.",
+      "take": "LL06-L07"
+    },
+    {
+      "id": "LL06-L08",
+      "start": 37.949,
+      "end": 39.619,
+      "text": "A blue pair.",
+      "take": "LL06-L08"
+    },
+    {
+      "id": "LL06-L09",
+      "start": 41.666,
+      "end": 43.681,
+      "text": "A red pair.",
+      "take": "LL06-L09"
+    },
+    {
+      "id": "LL06-L10",
+      "start": 45.425,
+      "end": 47.695,
+      "text": "Four socks altogether.",
+      "take": "LL06-L10"
+    },
+    {
+      "id": "LL06-L11",
+      "start": 50.606,
+      "end": 52.168,
+      "text": "Two pairs.",
+      "take": "LL06-L11"
+    },
+    {
+      "id": "LL06-END",
+      "start": 58.8,
+      "end": 61.1,
+      "text": "The end.",
+      "take": "LL06-END"
+    }
+  ],
+  "delivery": "teaching (audio-only revision of v2; picture unchanged)"
+}

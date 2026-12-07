@@ -5,6 +5,8 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
+// TEACH=1 (Dec 7): the teaching delivery, takes in assets/ll02-takes-teach/, written as v3
+const TEACH = process.env.TEACH === '1', VER = TEACH ? 'v3' : 'v2', TK = TEACH ? 'll02-takes-teach' : 'll02-takes';
 const FPS = 30, T = (s) => Math.round(s * FPS);
 const GROUPS = [
   [1, 'apple', 'One apple.', '#B9503C'], [2, 'cat', 'Two cats.', '#C0702E'], [3, 'car', 'Three cars.', '#3E7F7C'],
@@ -18,7 +20,7 @@ mkdirSync(`${root}/public/audio/ll02`, { recursive: true });
 
 function prep(id) {
   const wav = `public/audio/ll02/${id}.wav`;
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${root}/assets/ll02-takes/${id}.mp3`, '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s16le', `${root}/${wav}`]);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${root}/assets/${TK}/${id}.mp3`, '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s16le', `${root}/${wav}`]);
   const dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', `${root}/${wav}`]).toString().trim();
   const log = execFileSync('sh', ['-c', `ffmpeg -hide_banner -i "${root}/${wav}" -af silencedetect=noise=-45dB:d=0.08 -f null - 2>&1`]).toString();
   const starts = [...log.matchAll(/silence_start: ([\d.]+)/g)].map((m) => +m[1]);
@@ -71,6 +73,6 @@ for (const s of scenes) {
 }
 for (let i = 0; i < captions.length - 1; i++) if (captions[i].end > captions[i + 1].start - 0.02) captions[i].end = +(captions[i + 1].start - 0.02).toFixed(3);
 mkdirSync(`${root}/out`, { recursive: true });
-writeFileSync(`${root}/out/count-up-and-back-v2.en.vtt`, 'WEBVTT\n\n' + captions.map((c) => `${fmt(c.start)} --> ${fmt(c.end)}\n${c.text}\n`).join('\n'));
-writeFileSync(`${root}/src/data/ll02-timeline.json`, JSON.stringify({ episode: 'LL02', version: 'v2', fps: FPS, totalF, scenes, captions }, null, 2) + '\n');
+writeFileSync(`${root}/out/count-up-and-back-${VER}.en.vtt`, 'WEBVTT\n\n' + captions.map((c) => `${fmt(c.start)} --> ${fmt(c.end)}\n${c.text}\n`).join('\n'));
+writeFileSync(`${root}/src/data/ll02-timeline.json`, JSON.stringify({ episode: 'LL02', slug: 'count-up-and-back', version: VER, fps: FPS, totalF, scenes, captions }, null, 2) + '\n');
 console.log('LL02 scenes', scenes.length, 'cues', captions.length, 'total', (totalF / FPS).toFixed(1), 's');

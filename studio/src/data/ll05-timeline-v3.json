@@ -1,0 +1,382 @@
+{
+  "episode": "LL05",
+  "slug": "circle-square-triangle",
+  "version": "v3",
+  "fps": 30,
+  "totalF": 2241,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL05-TITLE",
+      "text": "Little Lessons. Circle, square, triangle.",
+      "chars": [
+        "C",
+        "S",
+        "T"
+      ],
+      "colors": [
+        "#C8553D",
+        "#4F8F8C",
+        "#D9A23A"
+      ],
+      "title": "Circle, square, triangle",
+      "voice": {
+        "wav": "public/audio/ll05-teach/LL05-TITLE.wav",
+        "dur": 4.72,
+        "onset": 0.193,
+        "offset": 4.549,
+        "atS": 1.425
+      },
+      "exitS": 0.55,
+      "durS": 7.95,
+      "durF": 239,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL05-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL05-L01",
+          "text": "A circle.",
+          "word": {
+            "text": "circle",
+            "color": "#C8553D"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.386,
+          "endS": 4.383,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L01.wav",
+            "dur": 1.2,
+            "onset": 0.131,
+            "offset": 0.917,
+            "atS": 1.469
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL05-L02",
+          "text": "Its edge goes round and round.",
+          "word": null,
+          "startS": 4.383,
+          "speakS": 4.983,
+          "doneS": 7.107,
+          "endS": 10.704,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L02.wav",
+            "dur": 2.4,
+            "onset": 0.117,
+            "offset": 2.241,
+            "atS": 4.866
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL05-L03",
+          "text": "A square.",
+          "word": {
+            "text": "square",
+            "color": "#4F8F8C"
+          },
+          "startS": 10.704,
+          "speakS": 11.304,
+          "doneS": 12.086,
+          "endS": 14.17,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L03.wav",
+            "dur": 1.2,
+            "onset": 0.132,
+            "offset": 0.914,
+            "atS": 11.172
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL05-L04",
+          "text": "Four straight sides.",
+          "word": null,
+          "startS": 14.17,
+          "speakS": 14.77,
+          "doneS": 16.358,
+          "endS": 20.099,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L04.wav",
+            "dur": 1.84,
+            "onset": 0,
+            "offset": 1.588,
+            "atS": 14.77
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL05-L05",
+          "text": "A triangle.",
+          "word": {
+            "text": "triangle",
+            "color": "#D9A23A"
+          },
+          "startS": 20.099,
+          "speakS": 20.699,
+          "doneS": 21.768,
+          "endS": 23.672,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L05.wav",
+            "dur": 1.52,
+            "onset": 0.213,
+            "offset": 1.282,
+            "atS": 20.486
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL05-L06",
+          "text": "Three straight sides.",
+          "word": null,
+          "startS": 23.672,
+          "speakS": 24.272,
+          "doneS": 25.932,
+          "endS": 29.381,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L06.wav",
+            "dur": 1.92,
+            "onset": 0,
+            "offset": 1.66,
+            "atS": 24.272
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL05-L07",
+          "text": "Four sides on the square.",
+          "word": null,
+          "startS": 29.381,
+          "speakS": 29.981,
+          "doneS": 31.532,
+          "endS": 34.554,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L07.wav",
+            "dur": 1.92,
+            "onset": 0.094,
+            "offset": 1.645,
+            "atS": 29.887
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL05-L08",
+          "text": "Three on the triangle.",
+          "word": null,
+          "startS": 34.554,
+          "speakS": 35.154,
+          "doneS": 36.644,
+          "endS": 39.273,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L08.wav",
+            "dur": 1.76,
+            "onset": 0,
+            "offset": 1.49,
+            "atS": 35.154
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL05-L09",
+          "text": "The circle has no corners.",
+          "word": {
+            "text": "corners",
+            "color": "#C8553D"
+          },
+          "startS": 39.273,
+          "speakS": 39.873,
+          "doneS": 42.006,
+          "endS": 44.979,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L09.wav",
+            "dur": 2.4,
+            "onset": 0.116,
+            "offset": 2.249,
+            "atS": 39.757
+          }
+        },
+        {
+          "i": 9,
+          "id": "LL05-L10",
+          "text": "Circle, square, triangle.",
+          "word": null,
+          "startS": 44.979,
+          "speakS": 45.579,
+          "doneS": 48.011,
+          "endS": 51.349,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L10.wav",
+            "dur": 2.72,
+            "onset": 0.122,
+            "offset": 2.554,
+            "atS": 45.457
+          }
+        },
+        {
+          "i": 10,
+          "id": "LL05-L11",
+          "text": "Which outline would you like to trace?",
+          "word": null,
+          "startS": 51.349,
+          "speakS": 51.949,
+          "doneS": 53.97,
+          "endS": 58.363,
+          "voice": {
+            "wav": "public/audio/ll05-teach/LL05-L11.wav",
+            "dur": 2.24,
+            "onset": 0.103,
+            "offset": 2.124,
+            "atS": 51.846
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 1.6
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 11.304
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 20.699
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 60.313,
+      "durF": 1809,
+      "absStartF": 239
+    },
+    {
+      "kind": "end",
+      "id": "LL05-END",
+      "text": "The end.",
+      "chars": [
+        "C",
+        "S",
+        "T"
+      ],
+      "colors": [
+        "#C8553D",
+        "#4F8F8C",
+        "#D9A23A"
+      ],
+      "voice": {
+        "wav": "public/audio/ll05-teach/LL05-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.666
+      },
+      "exitS": 0,
+      "durS": 6.44,
+      "durF": 193,
+      "absStartF": 2048
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL05-TITLE",
+      "start": 1.626,
+      "end": 6.382,
+      "text": "Little Lessons. Circle, square, triangle.",
+      "take": "LL05-TITLE"
+    },
+    {
+      "id": "LL05-L01",
+      "start": 9.564,
+      "end": 10.95,
+      "text": "A circle.",
+      "take": "LL05-L01"
+    },
+    {
+      "id": "LL05-L02",
+      "start": 12.95,
+      "end": 15.674,
+      "text": "Its edge goes round and round.",
+      "take": "LL05-L02"
+    },
+    {
+      "id": "LL05-L03",
+      "start": 19.265,
+      "end": 20.647,
+      "text": "A square.",
+      "take": "LL05-L03"
+    },
+    {
+      "id": "LL05-L04",
+      "start": 22.733,
+      "end": 24.921,
+      "text": "Four straight sides.",
+      "take": "LL05-L04"
+    },
+    {
+      "id": "LL05-L05",
+      "start": 28.68,
+      "end": 30.349,
+      "text": "A triangle.",
+      "take": "LL05-L05"
+    },
+    {
+      "id": "LL05-L06",
+      "start": 32.233,
+      "end": 34.493,
+      "text": "Three straight sides.",
+      "take": "LL05-L06"
+    },
+    {
+      "id": "LL05-L07",
+      "start": 37.961,
+      "end": 40.112,
+      "text": "Four sides on the square.",
+      "take": "LL05-L07"
+    },
+    {
+      "id": "LL05-L08",
+      "start": 43.133,
+      "end": 45.223,
+      "text": "Three on the triangle.",
+      "take": "LL05-L08"
+    },
+    {
+      "id": "LL05-L09",
+      "start": 47.849,
+      "end": 50.582,
+      "text": "The circle has no corners.",
+      "take": "LL05-L09"
+    },
+    {
+      "id": "LL05-L10",
+      "start": 53.555,
+      "end": 56.587,
+      "text": "Circle, square, triangle.",
+      "take": "LL05-L10"
+    },
+    {
+      "id": "LL05-L11",
+      "start": 59.903,
+      "end": 62.524,
+      "text": "Which outline would you like to trace?",
+      "take": "LL05-L11"
+    },
+    {
+      "id": "LL05-END",
+      "start": 69.933,
+      "end": 72.233,
+      "text": "The end.",
+      "take": "LL05-END"
+    }
+  ],
+  "delivery": "teaching (audio-only revision of v2; picture unchanged)"
+}

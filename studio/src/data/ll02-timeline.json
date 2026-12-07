@@ -1,8 +1,9 @@
 {
   "episode": "LL02",
-  "version": "v2",
+  "slug": "count-up-and-back",
+  "version": "v3",
   "fps": 30,
-  "totalF": 6375,
+  "totalF": 6000,
   "scenes": [
     {
       "kind": "title",
@@ -10,14 +11,14 @@
       "text": "Little Lessons. Count up and back.",
       "voice": {
         "wav": "public/audio/ll02/LL02-TITLE.wav",
-        "dur": 3.52,
-        "onset": 0.219,
-        "offset": 3.34,
+        "dur": 3.2,
+        "onset": 0.132,
+        "offset": 3.06,
         "atS": 1.4
       },
       "exitS": 0.55,
-      "durS": 7.07,
-      "durF": 212,
+      "durS": 6.75,
+      "durF": 203,
       "absStartF": 0
     },
     {
@@ -30,9 +31,9 @@
       "word": "one apple",
       "voice": {
         "wav": "public/audio/ll02/LL02-G01.wav",
-        "dur": 2,
-        "onset": 0.257,
-        "offset": 1.615,
+        "dur": 1.52,
+        "onset": 0.251,
+        "offset": 1.212,
         "atS": 1.1
       },
       "counts": [
@@ -42,18 +43,18 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.887
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.522
           },
-          "hitS": 3.265
+          "hitS": 2.862
         }
       ],
       "exitS": 0.55,
-      "durS": 5.764,
-      "durF": 173,
-      "absStartF": 212
+      "durS": 5.318,
+      "durF": 160,
+      "absStartF": 203
     },
     {
       "kind": "count",
@@ -65,9 +66,9 @@
       "word": "two cats",
       "voice": {
         "wav": "public/audio/ll02/LL02-G02.wav",
-        "dur": 1.68,
-        "onset": 0.16,
-        "offset": 1.459,
+        "dur": 1.28,
+        "onset": 0.122,
+        "offset": 1.024,
         "atS": 1.1
       },
       "counts": [
@@ -77,12 +78,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.731
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.334
           },
-          "hitS": 3.109
+          "hitS": 2.674
         },
         {
           "k": 2,
@@ -90,18 +91,18 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 3.793
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.323
           },
-          "hitS": 4.078
+          "hitS": 3.6
         }
       ],
       "exitS": 0.55,
-      "durS": 6.512,
-      "durF": 195,
-      "absStartF": 385
+      "durS": 5.985,
+      "durF": 180,
+      "absStartF": 363
     },
     {
       "kind": "count",
@@ -113,9 +114,9 @@
       "word": "three cars",
       "voice": {
         "wav": "public/audio/ll02/LL02-G03.wav",
-        "dur": 1.92,
-        "onset": 0.089,
-        "offset": 1.563,
+        "dur": 1.36,
+        "onset": 0.108,
+        "offset": 1.096,
         "atS": 1.1
       },
       "counts": [
@@ -125,12 +126,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.835
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.406
           },
-          "hitS": 3.213
+          "hitS": 2.746
         },
         {
           "k": 2,
@@ -138,12 +139,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 3.897
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.395
           },
-          "hitS": 4.182
+          "hitS": 3.672
         },
         {
           "k": 3,
@@ -151,18 +152,18 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 4.917
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.309
           },
-          "hitS": 5.086
+          "hitS": 4.527
         }
       ],
       "exitS": 0.55,
-      "durS": 7.655,
-      "durF": 230,
-      "absStartF": 580
+      "durS": 6.983,
+      "durF": 209,
+      "absStartF": 543
     },
     {
       "kind": "count",
@@ -174,9 +175,9 @@
       "word": "four puppies",
       "voice": {
         "wav": "public/audio/ll02/LL02-G04.wav",
-        "dur": 2.16,
-        "onset": 0.097,
-        "offset": 1.905,
+        "dur": 1.68,
+        "onset": 0.209,
+        "offset": 1.412,
         "atS": 1.1
       },
       "counts": [
@@ -186,12 +187,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.177
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.722
           },
-          "hitS": 3.555
+          "hitS": 3.062
         },
         {
           "k": 2,
@@ -199,12 +200,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.239
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.711
           },
-          "hitS": 4.524
+          "hitS": 3.988
         },
         {
           "k": 3,
@@ -212,12 +213,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.259
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.625
           },
-          "hitS": 5.428
+          "hitS": 4.843
         },
         {
           "k": 4,
@@ -226,17 +227,17 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.354
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.56
           },
-          "hitS": 6.467
+          "hitS": 5.769
         }
       ],
       "exitS": 0.55,
-      "durS": 9.078,
-      "durF": 272,
-      "absStartF": 810
+      "durS": 8.323,
+      "durF": 250,
+      "absStartF": 752
     },
     {
       "kind": "count",
@@ -248,9 +249,9 @@
       "word": "five stars",
       "voice": {
         "wav": "public/audio/ll02/LL02-G05.wav",
-        "dur": 2.08,
-        "onset": 0.169,
-        "offset": 1.796,
+        "dur": 2.32,
+        "onset": 0.192,
+        "offset": 2.193,
         "atS": 1.1
       },
       "counts": [
@@ -260,12 +261,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.068
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 3.503
           },
-          "hitS": 3.446
+          "hitS": 3.843
         },
         {
           "k": 2,
@@ -273,12 +274,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.13
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 4.492
           },
-          "hitS": 4.415
+          "hitS": 4.769
         },
         {
           "k": 3,
@@ -286,12 +287,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.15
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 5.406
           },
-          "hitS": 5.319
+          "hitS": 5.624
         },
         {
           "k": 4,
@@ -300,11 +301,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.245
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 6.341
           },
-          "hitS": 6.358
+          "hitS": 6.55
         },
         {
           "k": 5,
@@ -312,18 +313,18 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.16
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 7.373
           },
-          "hitS": 7.439
+          "hitS": 7.574
         }
       ],
       "exitS": 0.55,
-      "durS": 10.117,
+      "durS": 10.149,
       "durF": 304,
-      "absStartF": 1082
+      "absStartF": 1002
     },
     {
       "kind": "count",
@@ -335,9 +336,9 @@
       "word": "six pears",
       "voice": {
         "wav": "public/audio/ll02/LL02-G06.wav",
-        "dur": 2.16,
-        "onset": 0.281,
-        "offset": 1.826,
+        "dur": 1.76,
+        "onset": 0.285,
+        "offset": 1.5,
         "atS": 1.1
       },
       "counts": [
@@ -347,12 +348,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.098
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.81
           },
-          "hitS": 3.476
+          "hitS": 3.15
         },
         {
           "k": 2,
@@ -360,12 +361,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.16
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.799
           },
-          "hitS": 4.445
+          "hitS": 4.076
         },
         {
           "k": 3,
@@ -373,12 +374,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.18
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.713
           },
-          "hitS": 5.349
+          "hitS": 4.931
         },
         {
           "k": 4,
@@ -387,11 +388,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.275
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.648
           },
-          "hitS": 6.388
+          "hitS": 5.857
         },
         {
           "k": 5,
@@ -399,12 +400,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.19
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 6.68
           },
-          "hitS": 7.469
+          "hitS": 6.881
         },
         {
           "k": 6,
@@ -413,17 +414,17 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.431
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 7.651
           },
-          "hitS": 8.617
+          "hitS": 7.926
         }
       ],
       "exitS": 0.55,
-      "durS": 11.383,
-      "durF": 341,
-      "absStartF": 1386
+      "durS": 10.578,
+      "durF": 317,
+      "absStartF": 1306
     },
     {
       "kind": "count",
@@ -435,9 +436,9 @@
       "word": "seven leaves",
       "voice": {
         "wav": "public/audio/ll02/LL02-G07.wav",
-        "dur": 2.08,
-        "onset": 0.188,
-        "offset": 1.802,
+        "dur": 2.16,
+        "onset": 0.215,
+        "offset": 2.002,
         "atS": 1.1
       },
       "counts": [
@@ -447,12 +448,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.074
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 3.312
           },
-          "hitS": 3.452
+          "hitS": 3.652
         },
         {
           "k": 2,
@@ -460,12 +461,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.136
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 4.301
           },
-          "hitS": 4.421
+          "hitS": 4.578
         },
         {
           "k": 3,
@@ -473,12 +474,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.156
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 5.215
           },
-          "hitS": 5.325
+          "hitS": 5.433
         },
         {
           "k": 4,
@@ -487,11 +488,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.251
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 6.15
           },
-          "hitS": 6.364
+          "hitS": 6.359
         },
         {
           "k": 5,
@@ -499,12 +500,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.166
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 7.182
           },
-          "hitS": 7.445
+          "hitS": 7.383
         },
         {
           "k": 6,
@@ -513,11 +514,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.407
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 8.153
           },
-          "hitS": 8.593
+          "hitS": 8.428
         },
         {
           "k": 7,
@@ -525,18 +526,18 @@
           "id": "LL02-N07",
           "voice": {
             "wav": "public/audio/ll02/LL02-N07.wav",
-            "dur": 1.36,
-            "onset": 0.251,
-            "offset": 1.036,
-            "atS": 9.578
+            "dur": 1.2,
+            "onset": 0.193,
+            "offset": 0.861,
+            "atS": 9.357
           },
-          "hitS": 9.829
+          "hitS": 9.55
         }
       ],
       "exitS": 0.55,
-      "durS": 12.464,
-      "durF": 374,
-      "absStartF": 1727
+      "durS": 12.068,
+      "durF": 362,
+      "absStartF": 1623
     },
     {
       "kind": "count",
@@ -548,9 +549,9 @@
       "word": "eight oranges",
       "voice": {
         "wav": "public/audio/ll02/LL02-G08.wav",
-        "dur": 2,
-        "onset": 0.214,
-        "offset": 1.724,
+        "dur": 1.6,
+        "onset": 0.115,
+        "offset": 1.319,
         "atS": 1.1
       },
       "counts": [
@@ -560,12 +561,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.996
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.629
           },
-          "hitS": 3.374
+          "hitS": 2.969
         },
         {
           "k": 2,
@@ -573,12 +574,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.058
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.618
           },
-          "hitS": 4.343
+          "hitS": 3.895
         },
         {
           "k": 3,
@@ -586,12 +587,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.078
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.532
           },
-          "hitS": 5.247
+          "hitS": 4.75
         },
         {
           "k": 4,
@@ -600,11 +601,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.173
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.467
           },
-          "hitS": 6.286
+          "hitS": 5.676
         },
         {
           "k": 5,
@@ -612,12 +613,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.088
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 6.499
           },
-          "hitS": 7.367
+          "hitS": 6.7
         },
         {
           "k": 6,
@@ -626,11 +627,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.329
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 7.47
           },
-          "hitS": 8.515
+          "hitS": 7.745
         },
         {
           "k": 7,
@@ -638,12 +639,12 @@
           "id": "LL02-N07",
           "voice": {
             "wav": "public/audio/ll02/LL02-N07.wav",
-            "dur": 1.36,
-            "onset": 0.251,
-            "offset": 1.036,
-            "atS": 9.5
+            "dur": 1.2,
+            "onset": 0.193,
+            "offset": 0.861,
+            "atS": 8.674
           },
-          "hitS": 9.751
+          "hitS": 8.867
         },
         {
           "k": 8,
@@ -651,18 +652,18 @@
           "id": "LL02-N08",
           "voice": {
             "wav": "public/audio/ll02/LL02-N08.wav",
-            "dur": 1.2,
-            "onset": 0.249,
-            "offset": 0.857,
-            "atS": 10.607
+            "dur": 0.88,
+            "onset": 0.187,
+            "offset": 0.742,
+            "atS": 9.668
           },
-          "hitS": 10.856
+          "hitS": 9.855
         }
       ],
       "exitS": 0.55,
-      "durS": 13.314,
-      "durF": 399,
-      "absStartF": 2101
+      "durS": 12.26,
+      "durF": 368,
+      "absStartF": 1985
     },
     {
       "kind": "count",
@@ -674,9 +675,9 @@
       "word": "nine eggs",
       "voice": {
         "wav": "public/audio/ll02/LL02-G09.wav",
-        "dur": 2.08,
-        "onset": 0.192,
-        "offset": 1.84,
+        "dur": 2,
+        "onset": 0.198,
+        "offset": 1.688,
         "atS": 1.1
       },
       "counts": [
@@ -686,12 +687,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.112
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.998
           },
-          "hitS": 3.49
+          "hitS": 3.338
         },
         {
           "k": 2,
@@ -699,12 +700,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.174
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.987
           },
-          "hitS": 4.459
+          "hitS": 4.264
         },
         {
           "k": 3,
@@ -712,12 +713,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.194
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.901
           },
-          "hitS": 5.363
+          "hitS": 5.119
         },
         {
           "k": 4,
@@ -726,11 +727,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.289
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.836
           },
-          "hitS": 6.402
+          "hitS": 6.045
         },
         {
           "k": 5,
@@ -738,12 +739,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.204
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 6.868
           },
-          "hitS": 7.483
+          "hitS": 7.069
         },
         {
           "k": 6,
@@ -752,11 +753,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.445
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 7.839
           },
-          "hitS": 8.631
+          "hitS": 8.114
         },
         {
           "k": 7,
@@ -764,12 +765,12 @@
           "id": "LL02-N07",
           "voice": {
             "wav": "public/audio/ll02/LL02-N07.wav",
-            "dur": 1.36,
-            "onset": 0.251,
-            "offset": 1.036,
-            "atS": 9.616
+            "dur": 1.2,
+            "onset": 0.193,
+            "offset": 0.861,
+            "atS": 9.043
           },
-          "hitS": 9.867
+          "hitS": 9.236
         },
         {
           "k": 8,
@@ -777,12 +778,12 @@
           "id": "LL02-N08",
           "voice": {
             "wav": "public/audio/ll02/LL02-N08.wav",
-            "dur": 1.2,
-            "onset": 0.249,
-            "offset": 0.857,
-            "atS": 10.723
+            "dur": 0.88,
+            "onset": 0.187,
+            "offset": 0.742,
+            "atS": 10.037
           },
-          "hitS": 10.972
+          "hitS": 10.224
         },
         {
           "k": 9,
@@ -791,17 +792,17 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N09.wav",
             "dur": 1.28,
-            "onset": 0.223,
-            "offset": 0.972,
-            "atS": 11.677
+            "onset": 0.286,
+            "offset": 0.956,
+            "atS": 10.813
           },
-          "hitS": 11.9
+          "hitS": 11.099
         }
       ],
       "exitS": 0.55,
-      "durS": 14.499,
-      "durF": 435,
-      "absStartF": 2500
+      "durS": 13.619,
+      "durF": 409,
+      "absStartF": 2353
     },
     {
       "kind": "count",
@@ -813,9 +814,9 @@
       "word": "ten moons",
       "voice": {
         "wav": "public/audio/ll02/LL02-G10.wav",
-        "dur": 1.84,
-        "onset": 0.229,
-        "offset": 1.546,
+        "dur": 1.36,
+        "onset": 0.102,
+        "offset": 1.06,
         "atS": 1.1
       },
       "counts": [
@@ -825,12 +826,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.818
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.37
           },
-          "hitS": 3.196
+          "hitS": 2.71
         },
         {
           "k": 2,
@@ -838,12 +839,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 3.88
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.359
           },
-          "hitS": 4.165
+          "hitS": 3.636
         },
         {
           "k": 3,
@@ -851,12 +852,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 4.9
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.273
           },
-          "hitS": 5.069
+          "hitS": 4.491
         },
         {
           "k": 4,
@@ -865,11 +866,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 5.995
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.208
           },
-          "hitS": 6.108
+          "hitS": 5.417
         },
         {
           "k": 5,
@@ -877,12 +878,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 6.91
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 6.24
           },
-          "hitS": 7.189
+          "hitS": 6.441
         },
         {
           "k": 6,
@@ -891,11 +892,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.151
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 7.211
           },
-          "hitS": 8.337
+          "hitS": 7.486
         },
         {
           "k": 7,
@@ -903,12 +904,12 @@
           "id": "LL02-N07",
           "voice": {
             "wav": "public/audio/ll02/LL02-N07.wav",
-            "dur": 1.36,
-            "onset": 0.251,
-            "offset": 1.036,
-            "atS": 9.322
+            "dur": 1.2,
+            "onset": 0.193,
+            "offset": 0.861,
+            "atS": 8.415
           },
-          "hitS": 9.573
+          "hitS": 8.608
         },
         {
           "k": 8,
@@ -916,12 +917,12 @@
           "id": "LL02-N08",
           "voice": {
             "wav": "public/audio/ll02/LL02-N08.wav",
-            "dur": 1.2,
-            "onset": 0.249,
-            "offset": 0.857,
-            "atS": 10.429
+            "dur": 0.88,
+            "onset": 0.187,
+            "offset": 0.742,
+            "atS": 9.409
           },
-          "hitS": 10.678
+          "hitS": 9.596
         },
         {
           "k": 9,
@@ -930,11 +931,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N09.wav",
             "dur": 1.28,
-            "onset": 0.223,
-            "offset": 0.972,
-            "atS": 11.383
+            "onset": 0.286,
+            "offset": 0.956,
+            "atS": 10.185
           },
-          "hitS": 11.606
+          "hitS": 10.471
         },
         {
           "k": 10,
@@ -943,17 +944,17 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N10.wav",
             "dur": 1.12,
-            "onset": 0.183,
-            "offset": 0.785,
-            "atS": 12.492
+            "onset": 0.219,
+            "offset": 0.775,
+            "atS": 11.242
           },
-          "hitS": 12.675
+          "hitS": 11.461
         }
       ],
       "exitS": 0.55,
-      "durS": 15.127,
-      "durF": 454,
-      "absStartF": 2935
+      "durS": 13.867,
+      "durF": 416,
+      "absStartF": 2762
     },
     {
       "kind": "count",
@@ -965,9 +966,9 @@
       "word": "nine eggs",
       "voice": {
         "wav": "public/audio/ll02/LL02-G09.wav",
-        "dur": 2.08,
-        "onset": 0.192,
-        "offset": 1.84,
+        "dur": 2,
+        "onset": 0.198,
+        "offset": 1.688,
         "atS": 1.1
       },
       "counts": [
@@ -977,12 +978,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.112
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.998
           },
-          "hitS": 3.49
+          "hitS": 3.338
         },
         {
           "k": 2,
@@ -990,12 +991,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.174
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.987
           },
-          "hitS": 4.459
+          "hitS": 4.264
         },
         {
           "k": 3,
@@ -1003,12 +1004,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.194
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.901
           },
-          "hitS": 5.363
+          "hitS": 5.119
         },
         {
           "k": 4,
@@ -1017,11 +1018,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.289
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.836
           },
-          "hitS": 6.402
+          "hitS": 6.045
         },
         {
           "k": 5,
@@ -1029,12 +1030,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.204
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 6.868
           },
-          "hitS": 7.483
+          "hitS": 7.069
         },
         {
           "k": 6,
@@ -1043,11 +1044,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.445
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 7.839
           },
-          "hitS": 8.631
+          "hitS": 8.114
         },
         {
           "k": 7,
@@ -1055,12 +1056,12 @@
           "id": "LL02-N07",
           "voice": {
             "wav": "public/audio/ll02/LL02-N07.wav",
-            "dur": 1.36,
-            "onset": 0.251,
-            "offset": 1.036,
-            "atS": 9.616
+            "dur": 1.2,
+            "onset": 0.193,
+            "offset": 0.861,
+            "atS": 9.043
           },
-          "hitS": 9.867
+          "hitS": 9.236
         },
         {
           "k": 8,
@@ -1068,12 +1069,12 @@
           "id": "LL02-N08",
           "voice": {
             "wav": "public/audio/ll02/LL02-N08.wav",
-            "dur": 1.2,
-            "onset": 0.249,
-            "offset": 0.857,
-            "atS": 10.723
+            "dur": 0.88,
+            "onset": 0.187,
+            "offset": 0.742,
+            "atS": 10.037
           },
-          "hitS": 10.972
+          "hitS": 10.224
         },
         {
           "k": 9,
@@ -1082,17 +1083,17 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N09.wav",
             "dur": 1.28,
-            "onset": 0.223,
-            "offset": 0.972,
-            "atS": 11.677
+            "onset": 0.286,
+            "offset": 0.956,
+            "atS": 10.813
           },
-          "hitS": 11.9
+          "hitS": 11.099
         }
       ],
       "exitS": 0.55,
-      "durS": 14.499,
-      "durF": 435,
-      "absStartF": 3389
+      "durS": 13.619,
+      "durF": 409,
+      "absStartF": 3178
     },
     {
       "kind": "count",
@@ -1104,9 +1105,9 @@
       "word": "eight oranges",
       "voice": {
         "wav": "public/audio/ll02/LL02-G08.wav",
-        "dur": 2,
-        "onset": 0.214,
-        "offset": 1.724,
+        "dur": 1.6,
+        "onset": 0.115,
+        "offset": 1.319,
         "atS": 1.1
       },
       "counts": [
@@ -1116,12 +1117,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.996
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.629
           },
-          "hitS": 3.374
+          "hitS": 2.969
         },
         {
           "k": 2,
@@ -1129,12 +1130,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.058
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.618
           },
-          "hitS": 4.343
+          "hitS": 3.895
         },
         {
           "k": 3,
@@ -1142,12 +1143,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.078
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.532
           },
-          "hitS": 5.247
+          "hitS": 4.75
         },
         {
           "k": 4,
@@ -1156,11 +1157,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.173
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.467
           },
-          "hitS": 6.286
+          "hitS": 5.676
         },
         {
           "k": 5,
@@ -1168,12 +1169,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.088
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 6.499
           },
-          "hitS": 7.367
+          "hitS": 6.7
         },
         {
           "k": 6,
@@ -1182,11 +1183,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.329
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 7.47
           },
-          "hitS": 8.515
+          "hitS": 7.745
         },
         {
           "k": 7,
@@ -1194,12 +1195,12 @@
           "id": "LL02-N07",
           "voice": {
             "wav": "public/audio/ll02/LL02-N07.wav",
-            "dur": 1.36,
-            "onset": 0.251,
-            "offset": 1.036,
-            "atS": 9.5
+            "dur": 1.2,
+            "onset": 0.193,
+            "offset": 0.861,
+            "atS": 8.674
           },
-          "hitS": 9.751
+          "hitS": 8.867
         },
         {
           "k": 8,
@@ -1207,18 +1208,18 @@
           "id": "LL02-N08",
           "voice": {
             "wav": "public/audio/ll02/LL02-N08.wav",
-            "dur": 1.2,
-            "onset": 0.249,
-            "offset": 0.857,
-            "atS": 10.607
+            "dur": 0.88,
+            "onset": 0.187,
+            "offset": 0.742,
+            "atS": 9.668
           },
-          "hitS": 10.856
+          "hitS": 9.855
         }
       ],
       "exitS": 0.55,
-      "durS": 13.314,
-      "durF": 399,
-      "absStartF": 3824
+      "durS": 12.26,
+      "durF": 368,
+      "absStartF": 3587
     },
     {
       "kind": "count",
@@ -1230,9 +1231,9 @@
       "word": "seven leaves",
       "voice": {
         "wav": "public/audio/ll02/LL02-G07.wav",
-        "dur": 2.08,
-        "onset": 0.188,
-        "offset": 1.802,
+        "dur": 2.16,
+        "onset": 0.215,
+        "offset": 2.002,
         "atS": 1.1
       },
       "counts": [
@@ -1242,12 +1243,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.074
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 3.312
           },
-          "hitS": 3.452
+          "hitS": 3.652
         },
         {
           "k": 2,
@@ -1255,12 +1256,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.136
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 4.301
           },
-          "hitS": 4.421
+          "hitS": 4.578
         },
         {
           "k": 3,
@@ -1268,12 +1269,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.156
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 5.215
           },
-          "hitS": 5.325
+          "hitS": 5.433
         },
         {
           "k": 4,
@@ -1282,11 +1283,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.251
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 6.15
           },
-          "hitS": 6.364
+          "hitS": 6.359
         },
         {
           "k": 5,
@@ -1294,12 +1295,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.166
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 7.182
           },
-          "hitS": 7.445
+          "hitS": 7.383
         },
         {
           "k": 6,
@@ -1308,11 +1309,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.407
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 8.153
           },
-          "hitS": 8.593
+          "hitS": 8.428
         },
         {
           "k": 7,
@@ -1320,18 +1321,18 @@
           "id": "LL02-N07",
           "voice": {
             "wav": "public/audio/ll02/LL02-N07.wav",
-            "dur": 1.36,
-            "onset": 0.251,
-            "offset": 1.036,
-            "atS": 9.578
+            "dur": 1.2,
+            "onset": 0.193,
+            "offset": 0.861,
+            "atS": 9.357
           },
-          "hitS": 9.829
+          "hitS": 9.55
         }
       ],
       "exitS": 0.55,
-      "durS": 12.464,
-      "durF": 374,
-      "absStartF": 4223
+      "durS": 12.068,
+      "durF": 362,
+      "absStartF": 3955
     },
     {
       "kind": "count",
@@ -1343,9 +1344,9 @@
       "word": "six pears",
       "voice": {
         "wav": "public/audio/ll02/LL02-G06.wav",
-        "dur": 2.16,
-        "onset": 0.281,
-        "offset": 1.826,
+        "dur": 1.76,
+        "onset": 0.285,
+        "offset": 1.5,
         "atS": 1.1
       },
       "counts": [
@@ -1355,12 +1356,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.098
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.81
           },
-          "hitS": 3.476
+          "hitS": 3.15
         },
         {
           "k": 2,
@@ -1368,12 +1369,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.16
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.799
           },
-          "hitS": 4.445
+          "hitS": 4.076
         },
         {
           "k": 3,
@@ -1381,12 +1382,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.18
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.713
           },
-          "hitS": 5.349
+          "hitS": 4.931
         },
         {
           "k": 4,
@@ -1395,11 +1396,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.275
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.648
           },
-          "hitS": 6.388
+          "hitS": 5.857
         },
         {
           "k": 5,
@@ -1407,12 +1408,12 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.19
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 6.68
           },
-          "hitS": 7.469
+          "hitS": 6.881
         },
         {
           "k": 6,
@@ -1421,17 +1422,17 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N06.wav",
             "dur": 1.36,
-            "onset": 0.186,
-            "offset": 1.102,
-            "atS": 8.431
+            "onset": 0.275,
+            "offset": 1.077,
+            "atS": 7.651
           },
-          "hitS": 8.617
+          "hitS": 7.926
         }
       ],
       "exitS": 0.55,
-      "durS": 11.383,
-      "durF": 341,
-      "absStartF": 4597
+      "durS": 10.578,
+      "durF": 317,
+      "absStartF": 4317
     },
     {
       "kind": "count",
@@ -1443,9 +1444,9 @@
       "word": "five stars",
       "voice": {
         "wav": "public/audio/ll02/LL02-G05.wav",
-        "dur": 2.08,
-        "onset": 0.169,
-        "offset": 1.796,
+        "dur": 2.32,
+        "onset": 0.192,
+        "offset": 2.193,
         "atS": 1.1
       },
       "counts": [
@@ -1455,12 +1456,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.068
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 3.503
           },
-          "hitS": 3.446
+          "hitS": 3.843
         },
         {
           "k": 2,
@@ -1468,12 +1469,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.13
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 4.492
           },
-          "hitS": 4.415
+          "hitS": 4.769
         },
         {
           "k": 3,
@@ -1481,12 +1482,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.15
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 5.406
           },
-          "hitS": 5.319
+          "hitS": 5.624
         },
         {
           "k": 4,
@@ -1495,11 +1496,11 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.245
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 6.341
           },
-          "hitS": 6.358
+          "hitS": 6.55
         },
         {
           "k": 5,
@@ -1507,18 +1508,18 @@
           "id": "LL02-N05",
           "voice": {
             "wav": "public/audio/ll02/LL02-N05.wav",
-            "dur": 1.36,
-            "onset": 0.279,
-            "offset": 1.107,
-            "atS": 7.16
+            "dur": 1.2,
+            "onset": 0.201,
+            "offset": 0.926,
+            "atS": 7.373
           },
-          "hitS": 7.439
+          "hitS": 7.574
         }
       ],
       "exitS": 0.55,
-      "durS": 10.117,
+      "durS": 10.149,
       "durF": 304,
-      "absStartF": 4938
+      "absStartF": 4634
     },
     {
       "kind": "count",
@@ -1530,9 +1531,9 @@
       "word": "four puppies",
       "voice": {
         "wav": "public/audio/ll02/LL02-G04.wav",
-        "dur": 2.16,
-        "onset": 0.097,
-        "offset": 1.905,
+        "dur": 1.68,
+        "onset": 0.209,
+        "offset": 1.412,
         "atS": 1.1
       },
       "counts": [
@@ -1542,12 +1543,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 3.177
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.722
           },
-          "hitS": 3.555
+          "hitS": 3.062
         },
         {
           "k": 2,
@@ -1555,12 +1556,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 4.239
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.711
           },
-          "hitS": 4.524
+          "hitS": 3.988
         },
         {
           "k": 3,
@@ -1568,12 +1569,12 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 5.259
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.625
           },
-          "hitS": 5.428
+          "hitS": 4.843
         },
         {
           "k": 4,
@@ -1582,17 +1583,17 @@
           "voice": {
             "wav": "public/audio/ll02/LL02-N04.wav",
             "dur": 1.2,
-            "onset": 0.113,
-            "offset": 0.874,
-            "atS": 6.354
+            "onset": 0.209,
+            "offset": 0.913,
+            "atS": 5.56
           },
-          "hitS": 6.467
+          "hitS": 5.769
         }
       ],
       "exitS": 0.55,
-      "durS": 9.078,
-      "durF": 272,
-      "absStartF": 5242
+      "durS": 8.323,
+      "durF": 250,
+      "absStartF": 4938
     },
     {
       "kind": "count",
@@ -1604,9 +1605,9 @@
       "word": "three cars",
       "voice": {
         "wav": "public/audio/ll02/LL02-G03.wav",
-        "dur": 1.92,
-        "onset": 0.089,
-        "offset": 1.563,
+        "dur": 1.36,
+        "onset": 0.108,
+        "offset": 1.096,
         "atS": 1.1
       },
       "counts": [
@@ -1616,12 +1617,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.835
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.406
           },
-          "hitS": 3.213
+          "hitS": 2.746
         },
         {
           "k": 2,
@@ -1629,12 +1630,12 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 3.897
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.395
           },
-          "hitS": 4.182
+          "hitS": 3.672
         },
         {
           "k": 3,
@@ -1642,18 +1643,18 @@
           "id": "LL02-N03",
           "voice": {
             "wav": "public/audio/ll02/LL02-N03.wav",
-            "dur": 1.2,
-            "onset": 0.169,
-            "offset": 0.888,
-            "atS": 4.917
+            "dur": 1.12,
+            "onset": 0.218,
+            "offset": 0.824,
+            "atS": 4.309
           },
-          "hitS": 5.086
+          "hitS": 4.527
         }
       ],
       "exitS": 0.55,
-      "durS": 7.655,
-      "durF": 230,
-      "absStartF": 5514
+      "durS": 6.983,
+      "durF": 209,
+      "absStartF": 5188
     },
     {
       "kind": "count",
@@ -1665,9 +1666,9 @@
       "word": "two cats",
       "voice": {
         "wav": "public/audio/ll02/LL02-G02.wav",
-        "dur": 1.68,
-        "onset": 0.16,
-        "offset": 1.459,
+        "dur": 1.28,
+        "onset": 0.122,
+        "offset": 1.024,
         "atS": 1.1
       },
       "counts": [
@@ -1677,12 +1678,12 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.731
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.334
           },
-          "hitS": 3.109
+          "hitS": 2.674
         },
         {
           "k": 2,
@@ -1690,18 +1691,18 @@
           "id": "LL02-N02",
           "voice": {
             "wav": "public/audio/ll02/LL02-N02.wav",
-            "dur": 1.2,
-            "onset": 0.285,
-            "offset": 0.869,
-            "atS": 3.793
+            "dur": 1.12,
+            "onset": 0.277,
+            "offset": 0.812,
+            "atS": 3.323
           },
-          "hitS": 4.078
+          "hitS": 3.6
         }
       ],
       "exitS": 0.55,
-      "durS": 6.512,
-      "durF": 195,
-      "absStartF": 5744
+      "durS": 5.985,
+      "durF": 180,
+      "absStartF": 5397
     },
     {
       "kind": "count",
@@ -1713,9 +1714,9 @@
       "word": "one apple",
       "voice": {
         "wav": "public/audio/ll02/LL02-G01.wav",
-        "dur": 2,
-        "onset": 0.257,
-        "offset": 1.615,
+        "dur": 1.52,
+        "onset": 0.251,
+        "offset": 1.212,
         "atS": 1.1
       },
       "counts": [
@@ -1725,18 +1726,18 @@
           "id": "LL02-N01",
           "voice": {
             "wav": "public/audio/ll02/LL02-N01.wav",
-            "dur": 1.36,
-            "onset": 0.378,
-            "offset": 1.027,
-            "atS": 2.887
+            "dur": 1.28,
+            "onset": 0.34,
+            "offset": 0.946,
+            "atS": 2.522
           },
-          "hitS": 3.265
+          "hitS": 2.862
         }
       ],
       "exitS": 0.55,
-      "durS": 5.764,
-      "durF": 173,
-      "absStartF": 5939
+      "durS": 5.318,
+      "durF": 160,
+      "absStartF": 5577
     },
     {
       "kind": "end",
@@ -1745,861 +1746,861 @@
       "voice": {
         "wav": "public/audio/ll02/LL02-END.wav",
         "dur": 3.76,
-        "onset": 0.091,
-        "offset": 3.524,
+        "onset": 0,
+        "offset": 3.606,
         "atS": 1.4
       },
       "exitS": 0,
       "durS": 8.76,
       "durF": 263,
-      "absStartF": 6112
+      "absStartF": 5737
     }
   ],
   "captions": [
     {
       "id": "LL02-TITLE",
-      "start": 1.619,
-      "end": 5.04,
+      "start": 1.532,
+      "end": 4.76,
       "text": "Little Lessons. Count up and back.",
       "take": "LL02-TITLE"
     },
     {
       "id": "LL02-UP-01",
-      "start": 8.424,
-      "end": 10.082,
+      "start": 8.118,
+      "end": 9.379,
       "text": "One apple.",
       "take": "LL02-G01"
     },
     {
       "id": "LL02-UP-01-1",
-      "start": 10.345,
-      "end": 11.144,
+      "start": 9.64,
+      "end": 10.396,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-02",
-      "start": 14.093,
-      "end": 15.692,
+      "start": 13.322,
+      "end": 14.524,
       "text": "Two cats.",
       "take": "LL02-G02"
     },
     {
       "id": "LL02-UP-02-1",
-      "start": 15.945,
-      "end": 16.744,
+      "start": 14.773,
+      "end": 15.529,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-02-2",
-      "start": 16.918,
-      "end": 17.652,
+      "start": 15.71,
+      "end": 16.395,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-03",
-      "start": 20.522,
-      "end": 22.296,
+      "start": 19.308,
+      "end": 20.596,
       "text": "Three cars.",
       "take": "LL02-G03"
     },
     {
       "id": "LL02-UP-03-1",
-      "start": 22.545,
-      "end": 23.344,
+      "start": 20.84,
+      "end": 21.596,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-03-2",
-      "start": 23.518,
-      "end": 24.252,
+      "start": 21.777,
+      "end": 22.462,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-03-3",
-      "start": 24.436,
-      "end": 25.305,
+      "start": 22.618,
+      "end": 23.374,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-UP-04",
-      "start": 28.197,
-      "end": 30.305,
+      "start": 26.376,
+      "end": 27.879,
       "text": "Four puppies.",
       "take": "LL02-G04"
     },
     {
       "id": "LL02-UP-04-1",
-      "start": 30.545,
-      "end": 31.344,
+      "start": 28.14,
+      "end": 28.896,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-04-2",
-      "start": 31.518,
-      "end": 32.252,
+      "start": 29.044,
+      "end": 29.729,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-04-3",
-      "start": 32.436,
-      "end": 33.305,
+      "start": 29.918,
+      "end": 30.674,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-UP-04-4",
-      "start": 33.48,
-      "end": 34.391,
+      "start": 30.842,
+      "end": 31.696,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-UP-05",
-      "start": 37.336,
-      "end": 39.263,
+      "start": 34.692,
+      "end": 36.993,
       "text": "Five stars.",
       "take": "LL02-G05"
     },
     {
       "id": "LL02-UP-05-1",
-      "start": 39.511,
-      "end": 40.31,
+      "start": 37.24,
+      "end": 37.996,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-05-2",
-      "start": 40.485,
-      "end": 41.219,
+      "start": 38.177,
+      "end": 38.862,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-05-3",
-      "start": 41.402,
-      "end": 42.271,
+      "start": 39.018,
+      "end": 39.774,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-UP-05-4",
-      "start": 42.413,
-      "end": 43.324,
+      "start": 39.942,
+      "end": 40.796,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-UP-05-5",
-      "start": 43.512,
-      "end": 44.49,
+      "start": 40.968,
+      "end": 41.843,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-UP-06",
-      "start": 47.581,
-      "end": 49.426,
+      "start": 44.918,
+      "end": 46.433,
       "text": "Six pears.",
       "take": "LL02-G06"
     },
     {
       "id": "LL02-UP-06-1",
-      "start": 49.678,
-      "end": 50.477,
+      "start": 46.673,
+      "end": 47.429,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-06-2",
-      "start": 50.652,
-      "end": 51.386,
+      "start": 47.61,
+      "end": 48.295,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-06-3",
-      "start": 51.536,
-      "end": 52.405,
+      "start": 48.451,
+      "end": 49.207,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-UP-06-4",
-      "start": 52.58,
-      "end": 53.491,
+      "start": 49.376,
+      "end": 50.23,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-UP-06-5",
-      "start": 53.679,
-      "end": 54.657,
+      "start": 50.401,
+      "end": 51.276,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-UP-06-6",
-      "start": 54.819,
-      "end": 55.885,
+      "start": 51.475,
+      "end": 52.427,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-UP-07",
-      "start": 58.855,
-      "end": 60.769,
+      "start": 55.415,
+      "end": 57.502,
       "text": "Seven leaves.",
       "take": "LL02-G07"
     },
     {
       "id": "LL02-UP-07-1",
-      "start": 61.011,
-      "end": 61.81,
+      "start": 57.74,
+      "end": 58.496,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-07-2",
-      "start": 61.985,
-      "end": 62.719,
+      "start": 58.677,
+      "end": 59.362,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-07-3",
-      "start": 62.902,
-      "end": 63.771,
+      "start": 59.518,
+      "end": 60.274,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-UP-07-4",
-      "start": 63.946,
-      "end": 64.857,
+      "start": 60.476,
+      "end": 61.33,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-UP-07-5",
-      "start": 65.012,
-      "end": 65.99,
+      "start": 61.468,
+      "end": 62.343,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-UP-07-6",
-      "start": 66.153,
-      "end": 67.219,
+      "start": 62.542,
+      "end": 63.494,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-UP-07-7",
-      "start": 67.384,
-      "end": 68.319,
+      "start": 63.66,
+      "end": 64.478,
       "text": "Seven.",
       "take": "LL02-N07"
     },
     {
       "id": "LL02-UP-08",
-      "start": 71.347,
-      "end": 73.157,
+      "start": 67.382,
+      "end": 68.886,
       "text": "Eight oranges.",
       "take": "LL02-G08"
     },
     {
       "id": "LL02-UP-08-1",
-      "start": 73.411,
-      "end": 74.21,
+      "start": 69.14,
+      "end": 69.896,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-08-2",
-      "start": 74.385,
-      "end": 75.119,
+      "start": 70.077,
+      "end": 70.762,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-08-3",
-      "start": 75.269,
-      "end": 76.138,
+      "start": 70.918,
+      "end": 71.674,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-UP-08-4",
-      "start": 76.313,
-      "end": 77.224,
+      "start": 71.842,
+      "end": 72.696,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-UP-08-5",
-      "start": 77.412,
-      "end": 78.39,
+      "start": 72.868,
+      "end": 73.743,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-UP-08-6",
-      "start": 78.553,
-      "end": 79.619,
+      "start": 73.908,
+      "end": 74.86,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-UP-08-7",
-      "start": 79.784,
-      "end": 80.719,
+      "start": 75.026,
+      "end": 75.844,
       "text": "Seven.",
       "take": "LL02-N07"
     },
     {
       "id": "LL02-UP-08-8",
-      "start": 80.882,
-      "end": 81.64,
+      "start": 76.02,
+      "end": 76.725,
       "text": "Eight.",
       "take": "LL02-N08"
     },
     {
       "id": "LL02-UP-09",
-      "start": 84.625,
-      "end": 86.573,
+      "start": 79.731,
+      "end": 81.521,
       "text": "Nine eggs.",
       "take": "LL02-G09"
     },
     {
       "id": "LL02-UP-09-1",
-      "start": 86.811,
-      "end": 87.61,
+      "start": 81.773,
+      "end": 82.529,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-09-2",
-      "start": 87.785,
-      "end": 88.519,
+      "start": 82.71,
+      "end": 83.395,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-09-3",
-      "start": 88.702,
-      "end": 89.571,
+      "start": 83.551,
+      "end": 84.307,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-UP-09-4",
-      "start": 89.746,
-      "end": 90.657,
+      "start": 84.476,
+      "end": 85.33,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-UP-09-5",
-      "start": 90.812,
-      "end": 91.79,
+      "start": 85.501,
+      "end": 86.376,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-UP-09-6",
-      "start": 91.953,
-      "end": 93.019,
+      "start": 86.542,
+      "end": 87.494,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-UP-09-7",
-      "start": 93.184,
-      "end": 94.119,
+      "start": 87.66,
+      "end": 88.478,
       "text": "Seven.",
       "take": "LL02-N07"
     },
     {
       "id": "LL02-UP-09-8",
-      "start": 94.316,
-      "end": 95.074,
+      "start": 88.654,
+      "end": 89.359,
       "text": "Eight.",
       "take": "LL02-N08"
     },
     {
       "id": "LL02-UP-09-9",
-      "start": 95.223,
-      "end": 96.122,
+      "start": 89.519,
+      "end": 90.339,
       "text": "Nine.",
       "take": "LL02-N09"
     },
     {
       "id": "LL02-UP-10",
-      "start": 99.162,
-      "end": 100.779,
+      "start": 93.269,
+      "end": 94.527,
       "text": "Ten moons.",
       "take": "LL02-G10"
     },
     {
       "id": "LL02-UP-10-1",
-      "start": 101.045,
-      "end": 101.844,
+      "start": 94.773,
+      "end": 95.529,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-UP-10-2",
-      "start": 101.985,
-      "end": 102.719,
+      "start": 95.71,
+      "end": 96.395,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-UP-10-3",
-      "start": 102.902,
-      "end": 103.771,
+      "start": 96.551,
+      "end": 97.307,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-UP-10-4",
-      "start": 103.946,
-      "end": 104.857,
+      "start": 97.476,
+      "end": 98.33,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-UP-10-5",
-      "start": 105.012,
-      "end": 105.99,
+      "start": 98.501,
+      "end": 99.376,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-UP-10-6",
-      "start": 106.186,
-      "end": 107.252,
+      "start": 99.542,
+      "end": 100.494,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-UP-10-7",
-      "start": 107.418,
-      "end": 108.353,
+      "start": 100.66,
+      "end": 101.478,
       "text": "Seven.",
       "take": "LL02-N07"
     },
     {
       "id": "LL02-UP-10-8",
-      "start": 108.516,
-      "end": 109.274,
+      "start": 101.654,
+      "end": 102.359,
       "text": "Eight.",
       "take": "LL02-N08"
     },
     {
       "id": "LL02-UP-10-9",
-      "start": 109.423,
-      "end": 110.322,
+      "start": 102.553,
+      "end": 103.373,
       "text": "Nine.",
       "take": "LL02-N09"
     },
     {
       "id": "LL02-UP-10-10",
-      "start": 110.516,
-      "end": 111.268,
+      "start": 103.519,
+      "end": 104.225,
       "text": "Ten.",
       "take": "LL02-N10"
     },
     {
       "id": "LL02-DOWN-09",
-      "start": 114.259,
-      "end": 116.207,
+      "start": 107.231,
+      "end": 109.021,
       "text": "Nine eggs.",
       "take": "LL02-G09"
     },
     {
       "id": "LL02-DOWN-09-1",
-      "start": 116.445,
-      "end": 117.244,
+      "start": 109.273,
+      "end": 110.029,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-DOWN-09-2",
-      "start": 117.418,
-      "end": 118.152,
+      "start": 110.21,
+      "end": 110.895,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-DOWN-09-3",
-      "start": 118.336,
-      "end": 119.205,
+      "start": 111.051,
+      "end": 111.807,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-DOWN-09-4",
-      "start": 119.38,
-      "end": 120.291,
+      "start": 111.976,
+      "end": 112.83,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-DOWN-09-5",
-      "start": 120.446,
-      "end": 121.424,
+      "start": 113.001,
+      "end": 113.876,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-DOWN-09-6",
-      "start": 121.586,
-      "end": 122.652,
+      "start": 114.042,
+      "end": 114.994,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-DOWN-09-7",
-      "start": 122.818,
-      "end": 123.753,
+      "start": 115.16,
+      "end": 115.978,
       "text": "Seven.",
       "take": "LL02-N07"
     },
     {
       "id": "LL02-DOWN-09-8",
-      "start": 123.949,
-      "end": 124.707,
+      "start": 116.154,
+      "end": 116.859,
       "text": "Eight.",
       "take": "LL02-N08"
     },
     {
       "id": "LL02-DOWN-09-9",
-      "start": 124.856,
-      "end": 125.755,
+      "start": 117.019,
+      "end": 117.839,
       "text": "Nine.",
       "take": "LL02-N09"
     },
     {
       "id": "LL02-DOWN-08",
-      "start": 128.781,
-      "end": 130.591,
+      "start": 120.782,
+      "end": 122.286,
       "text": "Eight oranges.",
       "take": "LL02-G08"
     },
     {
       "id": "LL02-DOWN-08-1",
-      "start": 130.845,
-      "end": 131.644,
+      "start": 122.54,
+      "end": 123.296,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-DOWN-08-2",
-      "start": 131.818,
-      "end": 132.552,
+      "start": 123.477,
+      "end": 124.162,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-DOWN-08-3",
-      "start": 132.702,
-      "end": 133.571,
+      "start": 124.318,
+      "end": 125.074,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-DOWN-08-4",
-      "start": 133.746,
-      "end": 134.657,
+      "start": 125.242,
+      "end": 126.096,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-DOWN-08-5",
-      "start": 134.846,
-      "end": 135.824,
+      "start": 126.268,
+      "end": 127.143,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-DOWN-08-6",
-      "start": 135.986,
-      "end": 137.052,
+      "start": 127.308,
+      "end": 128.26,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-DOWN-08-7",
-      "start": 137.218,
-      "end": 138.153,
+      "start": 128.426,
+      "end": 129.244,
       "text": "Seven.",
       "take": "LL02-N07"
     },
     {
       "id": "LL02-DOWN-08-8",
-      "start": 138.316,
-      "end": 139.074,
+      "start": 129.42,
+      "end": 130.125,
       "text": "Eight.",
       "take": "LL02-N08"
     },
     {
       "id": "LL02-DOWN-07",
-      "start": 142.055,
-      "end": 143.969,
+      "start": 133.148,
+      "end": 135.235,
       "text": "Seven leaves.",
       "take": "LL02-G07"
     },
     {
       "id": "LL02-DOWN-07-1",
-      "start": 144.211,
-      "end": 145.01,
+      "start": 135.473,
+      "end": 136.229,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-DOWN-07-2",
-      "start": 145.185,
-      "end": 145.919,
+      "start": 136.41,
+      "end": 137.095,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-DOWN-07-3",
-      "start": 146.102,
-      "end": 146.971,
+      "start": 137.251,
+      "end": 138.007,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-DOWN-07-4",
-      "start": 147.146,
-      "end": 148.057,
+      "start": 138.209,
+      "end": 139.063,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-DOWN-07-5",
-      "start": 148.212,
-      "end": 149.19,
+      "start": 139.201,
+      "end": 140.076,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-DOWN-07-6",
-      "start": 149.353,
-      "end": 150.419,
+      "start": 140.275,
+      "end": 141.227,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-DOWN-07-7",
-      "start": 150.584,
-      "end": 151.519,
+      "start": 141.393,
+      "end": 142.211,
       "text": "Seven.",
       "take": "LL02-N07"
     },
     {
       "id": "LL02-DOWN-06",
-      "start": 154.614,
-      "end": 156.459,
+      "start": 145.285,
+      "end": 146.8,
       "text": "Six pears.",
       "take": "LL02-G06"
     },
     {
       "id": "LL02-DOWN-06-1",
-      "start": 156.711,
-      "end": 157.51,
+      "start": 147.04,
+      "end": 147.796,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-DOWN-06-2",
-      "start": 157.685,
-      "end": 158.419,
+      "start": 147.977,
+      "end": 148.662,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-DOWN-06-3",
-      "start": 158.569,
-      "end": 159.438,
+      "start": 148.818,
+      "end": 149.574,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-DOWN-06-4",
-      "start": 159.613,
-      "end": 160.524,
+      "start": 149.742,
+      "end": 150.596,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-DOWN-06-5",
-      "start": 160.712,
-      "end": 161.69,
+      "start": 150.768,
+      "end": 151.643,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-DOWN-06-6",
-      "start": 161.853,
-      "end": 162.919,
+      "start": 151.842,
+      "end": 152.794,
       "text": "Six.",
       "take": "LL02-N06"
     },
     {
       "id": "LL02-DOWN-05",
-      "start": 165.869,
-      "end": 167.796,
+      "start": 155.759,
+      "end": 158.06,
       "text": "Five stars.",
       "take": "LL02-G05"
     },
     {
       "id": "LL02-DOWN-05-1",
-      "start": 168.045,
-      "end": 168.844,
+      "start": 158.307,
+      "end": 159.063,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-DOWN-05-2",
-      "start": 169.018,
-      "end": 169.752,
+      "start": 159.244,
+      "end": 159.929,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-DOWN-05-3",
-      "start": 169.936,
-      "end": 170.805,
+      "start": 160.085,
+      "end": 160.841,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-DOWN-05-4",
-      "start": 170.946,
-      "end": 171.857,
+      "start": 161.009,
+      "end": 161.863,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-DOWN-05-5",
-      "start": 172.046,
-      "end": 173.024,
+      "start": 162.034,
+      "end": 162.909,
       "text": "Five.",
       "take": "LL02-N05"
     },
     {
       "id": "LL02-DOWN-04",
-      "start": 175.93,
-      "end": 178.038,
+      "start": 165.909,
+      "end": 167.412,
       "text": "Four puppies.",
       "take": "LL02-G04"
     },
     {
       "id": "LL02-DOWN-04-1",
-      "start": 178.278,
-      "end": 179.077,
+      "start": 167.673,
+      "end": 168.429,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-DOWN-04-2",
-      "start": 179.252,
-      "end": 179.986,
+      "start": 168.577,
+      "end": 169.262,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-DOWN-04-3",
-      "start": 180.169,
-      "end": 181.038,
+      "start": 169.451,
+      "end": 170.207,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-DOWN-04-4",
-      "start": 181.213,
-      "end": 182.124,
+      "start": 170.376,
+      "end": 171.23,
       "text": "Four.",
       "take": "LL02-N04"
     },
     {
       "id": "LL02-DOWN-03",
-      "start": 184.989,
-      "end": 186.763,
+      "start": 174.141,
+      "end": 175.429,
       "text": "Three cars.",
       "take": "LL02-G03"
     },
     {
       "id": "LL02-DOWN-03-1",
-      "start": 187.011,
-      "end": 187.81,
+      "start": 175.673,
+      "end": 176.429,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-DOWN-03-2",
-      "start": 187.985,
-      "end": 188.719,
+      "start": 176.61,
+      "end": 177.295,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-DOWN-03-3",
-      "start": 188.902,
-      "end": 189.771,
+      "start": 177.451,
+      "end": 178.207,
       "text": "Three.",
       "take": "LL02-N03"
     },
     {
       "id": "LL02-DOWN-02",
-      "start": 192.727,
-      "end": 194.326,
+      "start": 181.122,
+      "end": 182.324,
       "text": "Two cats.",
       "take": "LL02-G02"
     },
     {
       "id": "LL02-DOWN-02-1",
-      "start": 194.578,
-      "end": 195.377,
+      "start": 182.573,
+      "end": 183.329,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-DOWN-02-2",
-      "start": 195.552,
-      "end": 196.286,
+      "start": 183.51,
+      "end": 184.195,
       "text": "Two.",
       "take": "LL02-N02"
     },
     {
       "id": "LL02-DOWN-01",
-      "start": 199.324,
-      "end": 200.982,
+      "start": 187.251,
+      "end": 188.512,
       "text": "One apple.",
       "take": "LL02-G01"
     },
     {
       "id": "LL02-DOWN-01-1",
-      "start": 201.245,
-      "end": 202.044,
+      "start": 188.773,
+      "end": 189.529,
       "text": "One.",
       "take": "LL02-N01"
     },
     {
       "id": "LL02-END",
-      "start": 205.224,
-      "end": 208.957,
+      "start": 192.633,
+      "end": 196.539,
       "text": "Up to ten, and back to one. The end.",
       "take": "LL02-END"
     }

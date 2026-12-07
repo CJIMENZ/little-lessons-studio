@@ -1,0 +1,397 @@
+{
+  "episode": "LL03",
+  "slug": "red-yellow-blue-cloths",
+  "version": "v3",
+  "fps": 30,
+  "totalF": 2016,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL03-TITLE",
+      "text": "Little Lessons. Red, yellow, blue cloths.",
+      "chars": [
+        "R",
+        "Y",
+        "B"
+      ],
+      "colors": [
+        "#C8553D",
+        "#D9A23A",
+        "#5B7FA6"
+      ],
+      "title": "Red, yellow, blue cloths",
+      "voice": {
+        "wav": "public/audio/ll03-teach/LL03-TITLE.wav",
+        "dur": 3.92,
+        "onset": 0.13,
+        "offset": 3.816,
+        "atS": 1.485
+      },
+      "exitS": 0.55,
+      "durS": 7.79,
+      "durF": 234,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL03-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL03-L01",
+          "text": "Here is a little cloth.",
+          "word": null,
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.956,
+          "endS": 5.187,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L01.wav",
+            "dur": 1.76,
+            "onset": 0.144,
+            "offset": 1.5,
+            "atS": 1.456
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL03-L02",
+          "text": "This cloth is red.",
+          "word": {
+            "text": "red",
+            "color": "#C8553D"
+          },
+          "startS": 5.187,
+          "speakS": 5.787,
+          "doneS": 7.335,
+          "endS": 9.462,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L02.wav",
+            "dur": 1.92,
+            "onset": 0.087,
+            "offset": 1.635,
+            "atS": 5.7
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL03-L03",
+          "text": "Here is the same shape.",
+          "word": null,
+          "startS": 9.462,
+          "speakS": 10.062,
+          "doneS": 11.646,
+          "endS": 13.981,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L03.wav",
+            "dur": 1.84,
+            "onset": 0.108,
+            "offset": 1.692,
+            "atS": 9.954
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL03-L04",
+          "text": "This cloth is yellow.",
+          "word": {
+            "text": "yellow",
+            "color": "#D9A23A"
+          },
+          "startS": 13.981,
+          "speakS": 14.581,
+          "doneS": 16.163,
+          "endS": 18.282,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L04.wav",
+            "dur": 2,
+            "onset": 0.096,
+            "offset": 1.678,
+            "atS": 14.485
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL03-L05",
+          "text": "And here is blue.",
+          "word": null,
+          "startS": 18.282,
+          "speakS": 18.882,
+          "doneS": 20.34,
+          "endS": 22.544,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L05.wav",
+            "dur": 1.84,
+            "onset": 0.119,
+            "offset": 1.577,
+            "atS": 18.763
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL03-L06",
+          "text": "A blue cloth.",
+          "word": {
+            "text": "blue",
+            "color": "#5B7FA6"
+          },
+          "startS": 22.544,
+          "speakS": 23.144,
+          "doneS": 24.176,
+          "endS": 26.467,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L06.wav",
+            "dur": 1.52,
+            "onset": 0.133,
+            "offset": 1.165,
+            "atS": 23.011
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL03-L07",
+          "text": "Red, yellow, blue.",
+          "word": null,
+          "startS": 26.467,
+          "speakS": 27.067,
+          "doneS": 29.162,
+          "endS": 32.726,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L07.wav",
+            "dur": 2.48,
+            "onset": 0.193,
+            "offset": 2.288,
+            "atS": 26.874
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL03-L08",
+          "text": "Three little cloths.",
+          "word": null,
+          "startS": 32.726,
+          "speakS": 33.326,
+          "doneS": 34.763,
+          "endS": 36.924,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L08.wav",
+            "dur": 1.84,
+            "onset": 0.18,
+            "offset": 1.617,
+            "atS": 33.146
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL03-L09",
+          "text": "The yellow one was in the middle.",
+          "word": {
+            "text": "middle",
+            "color": "#D9A23A"
+          },
+          "startS": 36.924,
+          "speakS": 37.524,
+          "doneS": 39.343,
+          "endS": 41.391,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L09.wav",
+            "dur": 2.16,
+            "onset": 0.089,
+            "offset": 1.908,
+            "atS": 37.435
+          }
+        },
+        {
+          "i": 9,
+          "id": "LL03-L10",
+          "text": "There they are again.",
+          "word": null,
+          "startS": 41.391,
+          "speakS": 41.991,
+          "doneS": 43.635,
+          "endS": 45.211,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L10.wav",
+            "dur": 1.84,
+            "onset": 0,
+            "offset": 1.644,
+            "atS": 41.991
+          }
+        },
+        {
+          "i": 10,
+          "id": "LL03-L11",
+          "text": "You can choose a color.",
+          "word": null,
+          "startS": 45.211,
+          "speakS": 45.811,
+          "doneS": 47.098,
+          "endS": 51.005,
+          "voice": {
+            "wav": "public/audio/ll03-teach/LL03-L11.wav",
+            "dur": 1.68,
+            "onset": 0.119,
+            "offset": 1.406,
+            "atS": 45.692
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 1.6
+        },
+        {
+          "name": "xylophone1",
+          "gainDb": -13,
+          "atS": 6.287
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 10.062
+        },
+        {
+          "name": "xylophone1",
+          "gainDb": -13,
+          "atS": 15.081
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 18.882
+        },
+        {
+          "name": "xylophone1",
+          "gainDb": -13,
+          "atS": 23.444
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 52.955,
+      "durF": 1589,
+      "absStartF": 234
+    },
+    {
+      "kind": "end",
+      "id": "LL03-END",
+      "text": "The end.",
+      "chars": [
+        "R",
+        "Y",
+        "B"
+      ],
+      "colors": [
+        "#C8553D",
+        "#D9A23A",
+        "#5B7FA6"
+      ],
+      "voice": {
+        "wav": "public/audio/ll03-teach/LL03-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.666
+      },
+      "exitS": 0,
+      "durS": 6.44,
+      "durF": 193,
+      "absStartF": 1823
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL03-TITLE",
+      "start": 1.63,
+      "end": 5.716,
+      "text": "Little Lessons. Red, yellow, blue cloths.",
+      "take": "LL03-TITLE"
+    },
+    {
+      "id": "LL03-L01",
+      "start": 9.411,
+      "end": 11.367,
+      "text": "Here is a little cloth.",
+      "take": "LL03-L01"
+    },
+    {
+      "id": "LL03-L02",
+      "start": 13.587,
+      "end": 15.735,
+      "text": "This cloth is red.",
+      "take": "LL03-L02"
+    },
+    {
+      "id": "LL03-L03",
+      "start": 17.875,
+      "end": 20.059,
+      "text": "Here is the same shape.",
+      "take": "LL03-L03"
+    },
+    {
+      "id": "LL03-L04",
+      "start": 22.396,
+      "end": 24.578,
+      "text": "This cloth is yellow.",
+      "take": "LL03-L04"
+    },
+    {
+      "id": "LL03-L05",
+      "start": 26.686,
+      "end": 28.744,
+      "text": "And here is blue.",
+      "take": "LL03-L05"
+    },
+    {
+      "id": "LL03-L06",
+      "start": 30.933,
+      "end": 32.565,
+      "text": "A blue cloth.",
+      "take": "LL03-L06"
+    },
+    {
+      "id": "LL03-L07",
+      "start": 34.86,
+      "end": 37.555,
+      "text": "Red, yellow, blue.",
+      "take": "LL03-L07"
+    },
+    {
+      "id": "LL03-L08",
+      "start": 41.113,
+      "end": 43.15,
+      "text": "Three little cloths.",
+      "take": "LL03-L08"
+    },
+    {
+      "id": "LL03-L09",
+      "start": 45.322,
+      "end": 47.741,
+      "text": "The yellow one was in the middle.",
+      "take": "LL03-L09"
+    },
+    {
+      "id": "LL03-L10",
+      "start": 49.8,
+      "end": 52.044,
+      "text": "There they are again.",
+      "take": "LL03-L10"
+    },
+    {
+      "id": "LL03-L11",
+      "start": 53.619,
+      "end": 55.506,
+      "text": "You can choose a color.",
+      "take": "LL03-L11"
+    },
+    {
+      "id": "LL03-END",
+      "start": 62.433,
+      "end": 64.733,
+      "text": "The end.",
+      "take": "LL03-END"
+    }
+  ],
+  "delivery": "teaching (audio-only revision of v2; picture unchanged)"
+}

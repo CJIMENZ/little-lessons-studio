@@ -21,14 +21,14 @@ const panGains = (p) => { const a = ((p + 1) * Math.PI) / 4; return [Math.cos(a)
 const sh = (args) => execFileSync('ffmpeg', ['-hide_banner', '-v', 'error', '-y', ...args], { stdio: ['ignore', 'pipe', 'pipe'] });
 
 function stem(name, items) {
-  if (!items.length) { sh(['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', total.toFixed(3), '-c:a', 'pcm_s24le', `${out}/${name}-raw.wav`]); return; }
+  if (!items.length) { sh(['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', total.toFixed(3), '-c:a', 'pcm_s24le', `${out}/${EPID}-${VER}-${name}-raw.wav`]); return; }
   const inputs = items.flatMap((it) => ['-i', `${root}/${it.file}`]);
   const chains = items.map((it, i) => {
     const [l, rr] = it.pan === undefined ? [Math.SQRT1_2, Math.SQRT1_2] : panGains(it.pan);
     return `[${i}]aresample=48000,pan=stereo|c0=${l.toFixed(4)}*c0|c1=${rr.toFixed(4)}*c0,volume=${it.gainDb}dB,adelay=${Math.round(it.at * 1000)}:all=1[a${i}]`;
   });
   const graph = `${chains.join(';')};${items.map((_, i) => `[a${i}]`).join('')}amix=inputs=${items.length}:normalize=0:dropout_transition=0,apad=whole_dur=${total.toFixed(3)},atrim=0:${total.toFixed(3)}[o]`;
-  sh([...inputs, '-filter_complex', graph, '-map', '[o]', '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s24le', `${out}/${name}-raw.wav`]);
+  sh([...inputs, '-filter_complex', graph, '-map', '[o]', '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s24le', `${out}/${EPID}-${VER}-${name}-raw.wav`]);
 }
 const muxOnly = process.argv[2] === '--mux-only';
 const voice = [], sfx = [];
@@ -44,16 +44,18 @@ if (!muxOnly) { stem('voice', voice); stem('sfx', sfx); }
 const loud = (file) => {
   const log = execFileSync('sh', ['-c', `ffmpeg -hide_banner -nostats -i "${file}" -af ebur128=peak=true -f null - 2>&1`]).toString();
   const sum = log.slice(log.lastIndexOf('Summary:'));
-  return { I: +sum.match(/I:\s+(-?[\d.]+) LUFS/)[1], TP: +sum.match(/Peak:\s+(-?[\d.]+) dBFS/)[1] };
+  // a silent stem (a lesson with no sound effects) measures -inf: report it as null instead of failing
+  const num = (re) => { const m = sum.match(re); return m && m[1] !== '-inf' ? +m[1] : null; };
+  return { I: num(/I:\s+(-?[\d.]+|-inf) LUFS/), TP: num(/Peak:\s+(-?[\d.]+|-inf) dBFS/) };
 };
 if (!muxOnly) {
 // voice clean-up: gentle high-pass and a light, slow compressor so every take sits at the same level
-sh(['-i', `${out}/voice-raw.wav`, '-af', 'highpass=f=70,acompressor=threshold=-24dB:ratio=2:attack=15:release=250:makeup=2', '-c:a', 'pcm_s24le', `${out}/voice-proc.wav`]);
-sh(['-i', `${out}/voice-proc.wav`, '-i', `${out}/sfx-raw.wav`, '-filter_complex', '[0][1]amix=inputs=2:normalize=0', '-c:a', 'pcm_s24le', `${out}/premix.wav`]);
-const pre = loud(`${out}/premix.wav`);
+sh(['-i', `${out}/${EPID}-${VER}-voice-raw.wav`, '-af', 'highpass=f=70,acompressor=threshold=-24dB:ratio=2:attack=15:release=250:makeup=2', '-c:a', 'pcm_s24le', `${out}/${EPID}-${VER}-voice-proc.wav`]);
+sh(['-i', `${out}/${EPID}-${VER}-voice-proc.wav`, '-i', `${out}/${EPID}-${VER}-sfx-raw.wav`, '-filter_complex', '[0][1]amix=inputs=2:normalize=0', '-c:a', 'pcm_s24le', `${out}/${EPID}-${VER}-premix.wav`]);
+const pre = loud(`${out}/${EPID}-${VER}-premix.wav`);
 const gain = +(-19 - pre.I).toFixed(2);
 // same gain on both stems, so stems sum to the master
-for (const n of ['voice-proc', 'sfx-raw']) sh(['-i', `${out}/${n}.wav`, '-af', `volume=${gain}dB${n.startsWith('voice') ? ',alimiter=limit=0.70:attack=5:release=80:level=false' : ''}`, '-c:a', 'pcm_s24le', `${out}/${n.startsWith('voice') ? `${EPID}-${VER}-voice-stem` : `${EPID}-${VER}-sfx-stem`}.wav`]);
+for (const n of ['voice-proc', 'sfx-raw']) sh(['-i', `${out}/${EPID}-${VER}-${n}.wav`, '-af', `volume=${gain}dB${n.startsWith('voice') ? ',alimiter=limit=0.70:attack=5:release=80:level=false' : ''}`, '-c:a', 'pcm_s24le', `${out}/${n.startsWith('voice') ? `${EPID}-${VER}-voice-stem` : `${EPID}-${VER}-sfx-stem`}.wav`]);
 sh(['-i', `${out}/${EPID}-${VER}-voice-stem.wav`, '-i', `${out}/${EPID}-${VER}-sfx-stem.wav`, '-filter_complex', '[0][1]amix=inputs=2:normalize=0,alimiter=limit=0.70:attack=5:release=80:level=false', '-c:a', 'pcm_s24le', `${out}/${EPID}-${VER}-mix.wav`]);
 const fin = loud(`${out}/${EPID}-${VER}-mix.wav`);
 console.log(JSON.stringify({ premix: pre, gainDb: gain, master: fin, voiceStem: loud(`${out}/${EPID}-${VER}-voice-stem.wav`), sfxStem: loud(`${out}/${EPID}-${VER}-sfx-stem.wav`) }));

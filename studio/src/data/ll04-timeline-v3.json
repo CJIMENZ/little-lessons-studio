@@ -1,0 +1,299 @@
+{
+  "episode": "LL04",
+  "slug": "butterfly-visits-a-flower",
+  "version": "v3",
+  "fps": 30,
+  "totalF": 1700,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL04-TITLE",
+      "text": "Little Lessons. A butterfly visits a flower.",
+      "chars": [
+        "B",
+        "F"
+      ],
+      "colors": [
+        "#9A7AA8",
+        "#D9787A"
+      ],
+      "title": "A butterfly visits a flower",
+      "voice": {
+        "wav": "public/audio/ll04-teach/LL04-TITLE.wav",
+        "dur": 3.68,
+        "onset": 0.133,
+        "offset": 3.507,
+        "atS": 1.48
+      },
+      "exitS": 0.55,
+      "durS": 7.55,
+      "durF": 227,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL04-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL04-L01",
+          "text": "A butterfly.",
+          "word": {
+            "text": "butterfly",
+            "color": "#9A7AA8"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.708,
+          "endS": 4.585,
+          "voice": {
+            "wav": "public/audio/ll04-teach/LL04-L01.wav",
+            "dur": 1.6,
+            "onset": 0.202,
+            "offset": 1.31,
+            "atS": 1.398
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL04-L02",
+          "text": "A flower.",
+          "word": {
+            "text": "flower",
+            "color": "#D9787A"
+          },
+          "startS": 4.585,
+          "speakS": 5.185,
+          "doneS": 6.039,
+          "endS": 8.099,
+          "voice": {
+            "wav": "public/audio/ll04-teach/LL04-L02.wav",
+            "dur": 1.28,
+            "onset": 0.109,
+            "offset": 0.963,
+            "atS": 5.076
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL04-L03",
+          "text": "The butterfly floats a little closer.",
+          "word": null,
+          "startS": 8.099,
+          "speakS": 8.699,
+          "doneS": 11.303,
+          "endS": 14.245,
+          "voice": {
+            "wav": "public/audio/ll04-teach/LL04-L03.wav",
+            "dur": 2.96,
+            "onset": 0.088,
+            "offset": 2.692,
+            "atS": 8.611
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL04-L04",
+          "text": "Across the quiet space it goes.",
+          "word": null,
+          "startS": 14.245,
+          "speakS": 14.845,
+          "doneS": 17.057,
+          "endS": 20.741,
+          "voice": {
+            "wav": "public/audio/ll04-teach/LL04-L04.wav",
+            "dur": 2.48,
+            "onset": 0.118,
+            "offset": 2.33,
+            "atS": 14.727
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL04-L05",
+          "text": "Now it is above the flower.",
+          "word": {
+            "text": "above",
+            "color": "#9A7AA8"
+          },
+          "startS": 20.741,
+          "speakS": 21.341,
+          "doneS": 23.531,
+          "endS": 25.371,
+          "voice": {
+            "wav": "public/audio/ll04-teach/LL04-L05.wav",
+            "dur": 2.56,
+            "onset": 0.1,
+            "offset": 2.29,
+            "atS": 21.241
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL04-L06",
+          "text": "Down it comes.",
+          "word": {
+            "text": "down",
+            "color": "#9A7AA8"
+          },
+          "startS": 25.371,
+          "speakS": 25.971,
+          "doneS": 27.19,
+          "endS": 30.119,
+          "voice": {
+            "wav": "public/audio/ll04-teach/LL04-L06.wav",
+            "dur": 1.52,
+            "onset": 0.083,
+            "offset": 1.302,
+            "atS": 25.888
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL04-L07",
+          "text": "It rests on a petal.",
+          "word": {
+            "text": "petal",
+            "color": "#D9787A"
+          },
+          "startS": 30.119,
+          "speakS": 30.719,
+          "doneS": 32.297,
+          "endS": 34.397,
+          "voice": {
+            "wav": "public/audio/ll04-teach/LL04-L07.wav",
+            "dur": 2,
+            "onset": 0.134,
+            "offset": 1.712,
+            "atS": 30.585
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL04-L08",
+          "text": "A butterfly on a flower.",
+          "word": null,
+          "startS": 34.397,
+          "speakS": 34.997,
+          "doneS": 37.76,
+          "endS": 40.712,
+          "voice": {
+            "wav": "public/audio/ll04-teach/LL04-L08.wav",
+            "dur": 3.12,
+            "onset": 0.198,
+            "offset": 2.961,
+            "atS": 34.799
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -18,
+          "atS": 31.319
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 42.662,
+      "durF": 1280,
+      "absStartF": 227
+    },
+    {
+      "kind": "end",
+      "id": "LL04-END",
+      "text": "The end.",
+      "chars": [
+        "B",
+        "F"
+      ],
+      "colors": [
+        "#9A7AA8",
+        "#D9787A"
+      ],
+      "voice": {
+        "wav": "public/audio/ll04-teach/LL04-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.666
+      },
+      "exitS": 0,
+      "durS": 6.44,
+      "durF": 193,
+      "absStartF": 1507
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL04-TITLE",
+      "start": 1.6,
+      "end": 5.374,
+      "text": "Little Lessons. A butterfly visits a flower.",
+      "take": "LL04-TITLE"
+    },
+    {
+      "id": "LL04-L01",
+      "start": 9.169,
+      "end": 10.877,
+      "text": "A butterfly.",
+      "take": "LL04-L01"
+    },
+    {
+      "id": "LL04-L02",
+      "start": 12.742,
+      "end": 14.196,
+      "text": "A flower.",
+      "take": "LL04-L02"
+    },
+    {
+      "id": "LL04-L03",
+      "start": 16.255,
+      "end": 19.459,
+      "text": "The butterfly floats a little closer.",
+      "take": "LL04-L03"
+    },
+    {
+      "id": "LL04-L04",
+      "start": 22.418,
+      "end": 25.23,
+      "text": "Across the quiet space it goes.",
+      "take": "LL04-L04"
+    },
+    {
+      "id": "LL04-L05",
+      "start": 28.9,
+      "end": 31.69,
+      "text": "Now it is above the flower.",
+      "take": "LL04-L05"
+    },
+    {
+      "id": "LL04-L06",
+      "start": 33.55,
+      "end": 35.369,
+      "text": "Down it comes.",
+      "take": "LL04-L06"
+    },
+    {
+      "id": "LL04-L07",
+      "start": 38.301,
+      "end": 40.479,
+      "text": "It rests on a petal.",
+      "take": "LL04-L07"
+    },
+    {
+      "id": "LL04-L08",
+      "start": 42.565,
+      "end": 45.928,
+      "text": "A butterfly on a flower.",
+      "take": "LL04-L08"
+    },
+    {
+      "id": "LL04-END",
+      "start": 51.9,
+      "end": 54.2,
+      "text": "The end.",
+      "take": "LL04-END"
+    }
+  ],
+  "delivery": "teaching (audio-only revision of v2; picture unchanged)"
+}

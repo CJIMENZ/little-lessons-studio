@@ -1,0 +1,385 @@
+{
+  "episode": "LL07",
+  "slug": "cup-bowl-spoon",
+  "version": "v3",
+  "fps": 30,
+  "totalF": 2036,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL07-TITLE",
+      "text": "Little Lessons. Cup, bowl, spoon.",
+      "chars": [
+        "C",
+        "B",
+        "S"
+      ],
+      "colors": [
+        "#4F8F8C",
+        "#D9A23A",
+        "#9A7AA8"
+      ],
+      "title": "Cup, bowl, spoon",
+      "voice": {
+        "wav": "public/audio/ll07-teach/LL07-TITLE.wav",
+        "dur": 3.92,
+        "onset": 0.201,
+        "offset": 3.795,
+        "atS": 1.424
+      },
+      "exitS": 0.55,
+      "durS": 7.87,
+      "durF": 236,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL07-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL07-L01",
+          "text": "A cup.",
+          "word": {
+            "text": "cup",
+            "color": "#4F8F8C"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.31,
+          "endS": 4.304,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L01.wav",
+            "dur": 1.2,
+            "onset": 0.212,
+            "offset": 0.922,
+            "atS": 1.388
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL07-L02",
+          "text": "There is its handle.",
+          "word": {
+            "text": "handle",
+            "color": "#4F8F8C"
+          },
+          "startS": 4.304,
+          "speakS": 4.904,
+          "doneS": 6.119,
+          "endS": 9.135,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L02.wav",
+            "dur": 1.6,
+            "onset": 0.112,
+            "offset": 1.327,
+            "atS": 4.792
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL07-L03",
+          "text": "A bowl.",
+          "word": {
+            "text": "bowl",
+            "color": "#D9A23A"
+          },
+          "startS": 9.135,
+          "speakS": 9.735,
+          "doneS": 10.547,
+          "endS": 12.523,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L03.wav",
+            "dur": 1.28,
+            "onset": 0.118,
+            "offset": 0.93,
+            "atS": 9.617
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL07-L04",
+          "text": "It has a wide, open top.",
+          "word": null,
+          "startS": 12.523,
+          "speakS": 13.123,
+          "doneS": 15.365,
+          "endS": 18.174,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L04.wav",
+            "dur": 2.64,
+            "onset": 0.121,
+            "offset": 2.363,
+            "atS": 13.002
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL07-L05",
+          "text": "A spoon.",
+          "word": {
+            "text": "spoon",
+            "color": "#9A7AA8"
+          },
+          "startS": 18.174,
+          "speakS": 18.774,
+          "doneS": 19.635,
+          "endS": 21.664,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L05.wav",
+            "dur": 1.28,
+            "onset": 0.097,
+            "offset": 0.958,
+            "atS": 18.677
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL07-L06",
+          "text": "A long handle and a little scoop.",
+          "word": null,
+          "startS": 21.664,
+          "speakS": 22.264,
+          "doneS": 24.437,
+          "endS": 27.917,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L06.wav",
+            "dur": 2.64,
+            "onset": 0.171,
+            "offset": 2.344,
+            "atS": 22.093
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL07-L07",
+          "text": "A bowl and a spoon.",
+          "word": null,
+          "startS": 27.917,
+          "speakS": 28.517,
+          "doneS": 30.482,
+          "endS": 32.385,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L07.wav",
+            "dur": 2.4,
+            "onset": 0.117,
+            "offset": 2.082,
+            "atS": 28.4
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL07-L08",
+          "text": "Which one has this handle?",
+          "word": null,
+          "startS": 32.385,
+          "speakS": 32.985,
+          "doneS": 34.587,
+          "endS": 36.626,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L08.wav",
+            "dur": 2.08,
+            "onset": 0.163,
+            "offset": 1.765,
+            "atS": 32.822
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL07-L09",
+          "text": "The cup.",
+          "word": {
+            "text": "cup",
+            "color": "#4F8F8C"
+          },
+          "startS": 36.626,
+          "speakS": 37.226,
+          "doneS": 38.056,
+          "endS": 40.055,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L09.wav",
+            "dur": 1.36,
+            "onset": 0.249,
+            "offset": 1.079,
+            "atS": 36.977
+          }
+        },
+        {
+          "i": 9,
+          "id": "LL07-L10",
+          "text": "Cup, bowl, spoon.",
+          "word": null,
+          "startS": 40.055,
+          "speakS": 40.655,
+          "doneS": 42.673,
+          "endS": 45.805,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L10.wav",
+            "dur": 2.32,
+            "onset": 0.118,
+            "offset": 2.136,
+            "atS": 40.537
+          }
+        },
+        {
+          "i": 10,
+          "id": "LL07-L11",
+          "text": "Our place is set.",
+          "word": null,
+          "startS": 45.805,
+          "speakS": 46.405,
+          "doneS": 47.955,
+          "endS": 51.61,
+          "voice": {
+            "wav": "public/audio/ll07-teach/LL07-L11.wav",
+            "dur": 1.76,
+            "onset": 0,
+            "offset": 1.55,
+            "atS": 46.405
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 1.6
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 9.735
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 18.774
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 53.56,
+      "durF": 1607,
+      "absStartF": 236
+    },
+    {
+      "kind": "end",
+      "id": "LL07-END",
+      "text": "The end.",
+      "chars": [
+        "C",
+        "B",
+        "S"
+      ],
+      "colors": [
+        "#4F8F8C",
+        "#D9A23A",
+        "#9A7AA8"
+      ],
+      "voice": {
+        "wav": "public/audio/ll07-teach/LL07-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.666
+      },
+      "exitS": 0,
+      "durS": 6.44,
+      "durF": 193,
+      "absStartF": 1843
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL07-TITLE",
+      "start": 1.634,
+      "end": 5.628,
+      "text": "Little Lessons. Cup, bowl, spoon.",
+      "take": "LL07-TITLE"
+    },
+    {
+      "id": "LL07-L01",
+      "start": 9.479,
+      "end": 10.789,
+      "text": "A cup.",
+      "take": "LL07-L01"
+    },
+    {
+      "id": "LL07-L02",
+      "start": 12.779,
+      "end": 14.594,
+      "text": "There is its handle.",
+      "take": "LL07-L02"
+    },
+    {
+      "id": "LL07-L03",
+      "start": 17.618,
+      "end": 19.03,
+      "text": "A bowl.",
+      "take": "LL07-L03"
+    },
+    {
+      "id": "LL07-L04",
+      "start": 20.988,
+      "end": 23.83,
+      "text": "It has a wide, open top.",
+      "take": "LL07-L04"
+    },
+    {
+      "id": "LL07-L05",
+      "start": 26.63,
+      "end": 28.091,
+      "text": "A spoon.",
+      "take": "LL07-L05"
+    },
+    {
+      "id": "LL07-L06",
+      "start": 30.138,
+      "end": 32.911,
+      "text": "A long handle and a little scoop.",
+      "take": "LL07-L06"
+    },
+    {
+      "id": "LL07-L07",
+      "start": 36.384,
+      "end": 38.949,
+      "text": "A bowl and a spoon.",
+      "take": "LL07-L07"
+    },
+    {
+      "id": "LL07-L08",
+      "start": 40.863,
+      "end": 43.065,
+      "text": "Which one has this handle?",
+      "take": "LL07-L08"
+    },
+    {
+      "id": "LL07-L09",
+      "start": 45.082,
+      "end": 46.512,
+      "text": "The cup.",
+      "take": "LL07-L09"
+    },
+    {
+      "id": "LL07-L10",
+      "start": 48.518,
+      "end": 51.136,
+      "text": "Cup, bowl, spoon.",
+      "take": "LL07-L10"
+    },
+    {
+      "id": "LL07-L11",
+      "start": 54.267,
+      "end": 56.417,
+      "text": "Our place is set.",
+      "take": "LL07-L11"
+    },
+    {
+      "id": "LL07-END",
+      "start": 63.1,
+      "end": 65.4,
+      "text": "The end.",
+      "take": "LL07-END"
+    }
+  ],
+  "delivery": "teaching (audio-only revision of v2; picture unchanged)"
+}
