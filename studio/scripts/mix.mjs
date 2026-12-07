@@ -21,6 +21,7 @@ const panGains = (p) => { const a = ((p + 1) * Math.PI) / 4; return [Math.cos(a)
 const sh = (args) => execFileSync('ffmpeg', ['-hide_banner', '-v', 'error', '-y', ...args], { stdio: ['ignore', 'pipe', 'pipe'] });
 
 function stem(name, items) {
+  if (!items.length) { sh(['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', total.toFixed(3), '-c:a', 'pcm_s24le', `${out}/${name}-raw.wav`]); return; }
   const inputs = items.flatMap((it) => ['-i', `${root}/${it.file}`]);
   const chains = items.map((it, i) => {
     const [l, rr] = it.pan === undefined ? [Math.SQRT1_2, Math.SQRT1_2] : panGains(it.pan);
@@ -33,8 +34,9 @@ const muxOnly = process.argv[2] === '--mux-only';
 const voice = [], sfx = [];
 for (const s of tl.scenes) {
   const base = s.absStartF / tl.fps;
-  for (const v of [s.voice, ...(s.counts ?? []).map((c) => c.voice)]) voice.push({ file: v.wav, at: base + Math.round(v.atS * tl.fps) / tl.fps, gainDb: 0 });
+  for (const v of [s.voice, ...(s.counts ?? []).map((c) => c.voice), ...(s.lines ?? []).map((l) => l.voice)].filter(Boolean)) voice.push({ file: v.wav, at: base + Math.round(v.atS * tl.fps) / tl.fps, gainDb: 0 });
   if (s.sfx) sfx.push({ file: `public/audio/sfx/${s.sfx.name}.wav`, at: base + Math.round(s.sfx.atS * tl.fps) / tl.fps, gainDb: SFX_GAIN_DB, pan: SFX_PAN });
+  for (const x of s.sfxList ?? []) sfx.push({ file: `public/audio/sfx/${x.name}.wav`, at: base + Math.round(x.atS * tl.fps) / tl.fps, gainDb: x.gainDb, pan: SFX_PAN });
   for (const c of s.counts ?? []) sfx.push({ file: 'public/audio/sfx/tick.wav', at: base + Math.round(c.hitS * tl.fps) / tl.fps, gainDb: -16, pan: SFX_PAN });
 }
 if (!muxOnly) { stem('voice', voice); stem('sfx', sfx); }

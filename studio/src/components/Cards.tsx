@@ -11,12 +11,12 @@ const tileAt = (ch: string, color: string, x: number, y: number, h: number, t: n
 };
 const fadeUp = (t: number, at: number, len = 0.9) => { const p = easeOut((t - at) / len); return { opacity: clamp01(p * 1.3), transform: `translateY(${(1 - p) * 20}px)` }; };
 
-export const TitleCard: React.FC<{ durS: number; exitS: number; chars?: string[]; title?: string }> = ({ durS, exitS, chars = ['A', 'B', 'C'], title = 'Letters A to Z' }) => {
+export const TitleCard: React.FC<{ durS: number; exitS: number; chars?: string[]; title?: string; colors?: string[] }> = ({ durS, exitS, chars = ['A', 'B', 'C'], title = 'Letters A to Z', colors }) => {
   const t = useCurrentFrame() / useVideoConfig().fps;
   const th = theme(); const T = th.cardTiles;
   const ex = easeInOut(clamp01((t - (durS - exitS)) / exitS));
-  const cols = [T.A, T.B, T.C];
-  const tiles = chars.map((ch, i) => tileAt(ch, cols[i % 3], 960 + (i - (chars.length - 1) / 2) * 320, 400, 240, t, 0.15 + 0.3 * i, ex));
+  const cols = colors ? colors.map(th.letterColor) : [T.A, T.B, T.C];
+  const tiles = chars.map((ch, i) => tileAt(ch, cols[i % cols.length], 960 + (i - (chars.length - 1) / 2) * 320, 400, 240, t, 0.15 + 0.3 * i, ex));
   return (
     <AbsoluteFill>
       <Letters3D tiles={tiles} camDrift={Math.sin(t * 0.3) * 0.3} shadowScale={1 - ex} />
@@ -26,17 +26,18 @@ export const TitleCard: React.FC<{ durS: number; exitS: number; chars?: string[]
   );
 };
 
-export const EndCard: React.FC<{ durS: number; left?: string; right?: string }> = ({ durS, left = 'A', right = 'Z' }) => {
+export const EndCard: React.FC<{ durS: number; left?: string; right?: string; chars?: string[]; colors?: string[] }> = ({ durS, left = 'A', right = 'Z', chars, colors }) => {
   const t = useCurrentFrame() / useVideoConfig().fps;
   const th = theme(); const T = th.cardTiles;
   const side = (word: string, cx: number, col: string, at: number) => word.split('').map((ch, i) => tileAt(ch, col, cx + (i - (word.length - 1) / 2) * 190, 420, 300, t, at));
-  const tiles = [...side(left, 720, T.A, 0.2), ...side(right, 1200, T.Z, 0.7)];
+  const row = chars && colors ? chars.map((ch, i) => tileAt(ch, th.letterColor(colors[i % colors.length]), 960 + (i - (chars.length - 1) / 2) * 290, 420, 280, t, 0.2 + 0.25 * i)) : null;
+  const tiles = row ?? [...side(left, 720, T.A, 0.2), ...side(right, 1200, T.Z, 0.7)];
   const out = 1 - clamp01((t - (durS - 1.6)) / 1.5) * 0.85; // gently quiets the picture, never to black
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{ opacity: out }}>
         <Letters3D tiles={tiles} camDrift={Math.sin(t * 0.3) * 0.3} />
-        <div style={{ position: 'absolute', top: 372, width: '100%', textAlign: 'center', fontFamily: SERIF, fontWeight: 400, fontSize: 64, color: th.muted, ...fadeUp(t, 1.1) }}>to</div>
+        {!row && <div style={{ position: 'absolute', top: 372, width: '100%', textAlign: 'center', fontFamily: SERIF, fontWeight: 400, fontSize: 64, color: th.muted, ...fadeUp(t, 1.1) }}>to</div>}
         <div style={{ position: 'absolute', top: 668, width: '100%', textAlign: 'center', fontFamily: SERIF, fontWeight: 600, fontSize: 120, color: th.ink, ...fadeUp(t, 2.9) }}>The end</div>
       </AbsoluteFill>
     </AbsoluteFill>

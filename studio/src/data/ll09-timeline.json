@@ -1,0 +1,386 @@
+{
+  "episode": "LL09",
+  "slug": "in-beside-above",
+  "version": "v2",
+  "fps": 30,
+  "totalF": 1896,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL09-TITLE",
+      "text": "Little Lessons. In, beside, above.",
+      "chars": [
+        "I",
+        "B",
+        "A"
+      ],
+      "colors": [
+        "#C8553D",
+        "#4F8F8C",
+        "#D9A23A"
+      ],
+      "title": "In, beside, above",
+      "voice": {
+        "wav": "public/audio/ll09/LL09-TITLE.wav",
+        "dur": 4.08,
+        "onset": 0.121,
+        "offset": 3.953,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 7.63,
+      "durF": 229,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL09-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL09-L01",
+          "text": "A block in a tray.",
+          "word": null,
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 3.459,
+          "endS": 5.159,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L01.wav",
+            "dur": 2.32,
+            "onset": 0.151,
+            "offset": 2.01,
+            "atS": 1.449
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL09-L02",
+          "text": "In.",
+          "word": {
+            "text": "in",
+            "color": "#C8553D"
+          },
+          "startS": 5.159,
+          "speakS": 5.759,
+          "doneS": 6.591,
+          "endS": 8.291,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L02.wav",
+            "dur": 1.6,
+            "onset": 0.357,
+            "offset": 1.189,
+            "atS": 5.402
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL09-L03",
+          "text": "Now the block is beside the tray.",
+          "word": null,
+          "startS": 8.291,
+          "speakS": 8.891,
+          "doneS": 11.462,
+          "endS": 13.762,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L03.wav",
+            "dur": 2.96,
+            "onset": 0.218,
+            "offset": 2.789,
+            "atS": 8.673
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL09-L04",
+          "text": "Beside.",
+          "word": {
+            "text": "beside",
+            "color": "#C8553D"
+          },
+          "startS": 13.762,
+          "speakS": 14.362,
+          "doneS": 15.432,
+          "endS": 17.132,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L04.wav",
+            "dur": 1.6,
+            "onset": 0.173,
+            "offset": 1.243,
+            "atS": 14.189
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL09-L05",
+          "text": "The block is above the tray.",
+          "word": null,
+          "startS": 17.132,
+          "speakS": 17.732,
+          "doneS": 20.255,
+          "endS": 22.555,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L05.wav",
+            "dur": 2.8,
+            "onset": 0,
+            "offset": 2.523,
+            "atS": 17.732
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL09-L06",
+          "text": "Above.",
+          "word": {
+            "text": "above",
+            "color": "#C8553D"
+          },
+          "startS": 22.555,
+          "speakS": 23.155,
+          "doneS": 24.116,
+          "endS": 25.816,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L06.wav",
+            "dur": 1.36,
+            "onset": 0.183,
+            "offset": 1.144,
+            "atS": 22.972
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL09-L07",
+          "text": "Back in the tray.",
+          "word": null,
+          "startS": 25.816,
+          "speakS": 26.416,
+          "doneS": 27.659,
+          "endS": 29.759,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L07.wav",
+            "dur": 1.84,
+            "onset": 0.408,
+            "offset": 1.651,
+            "atS": 26.008
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL09-L08",
+          "text": "Beside it again.",
+          "word": null,
+          "startS": 29.759,
+          "speakS": 30.359,
+          "doneS": 31.615,
+          "endS": 33.715,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L08.wav",
+            "dur": 1.76,
+            "onset": 0.183,
+            "offset": 1.439,
+            "atS": 30.176
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL09-L09",
+          "text": "On this side.",
+          "word": {
+            "text": "side",
+            "color": "#C8553D"
+          },
+          "startS": 33.715,
+          "speakS": 34.315,
+          "doneS": 35.536,
+          "endS": 37.636,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L09.wav",
+            "dur": 1.68,
+            "onset": 0.185,
+            "offset": 1.406,
+            "atS": 34.13
+          }
+        },
+        {
+          "i": 9,
+          "id": "LL09-L10",
+          "text": "And above it.",
+          "word": null,
+          "startS": 37.636,
+          "speakS": 38.236,
+          "doneS": 39.373,
+          "endS": 41.473,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L10.wav",
+            "dur": 1.44,
+            "onset": 0.218,
+            "offset": 1.355,
+            "atS": 38.018
+          }
+        },
+        {
+          "i": 10,
+          "id": "LL09-L11",
+          "text": "There is our block.",
+          "word": null,
+          "startS": 41.473,
+          "speakS": 42.073,
+          "doneS": 44.093,
+          "endS": 47.193,
+          "voice": {
+            "wav": "public/audio/ll09/LL09-L11.wav",
+            "dur": 2.48,
+            "onset": 0.193,
+            "offset": 2.213,
+            "atS": 41.88
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 8.991
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 26.516
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 30.459
+        },
+        {
+          "name": "tick",
+          "gainDb": -16,
+          "atS": 34.415
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 49.143,
+      "durF": 1474,
+      "absStartF": 229
+    },
+    {
+      "kind": "end",
+      "id": "LL09-END",
+      "text": "The end.",
+      "chars": [
+        "I",
+        "B",
+        "A"
+      ],
+      "colors": [
+        "#C8553D",
+        "#4F8F8C",
+        "#D9A23A"
+      ],
+      "voice": {
+        "wav": "public/audio/ll09/LL09-END.wav",
+        "dur": 1.44,
+        "onset": 0.266,
+        "offset": 1.267,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 6.44,
+      "durF": 193,
+      "absStartF": 1703
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL09-TITLE",
+      "start": 1.521,
+      "end": 5.753,
+      "text": "Little Lessons. In, beside, above.",
+      "take": "LL09-TITLE"
+    },
+    {
+      "id": "LL09-L01",
+      "start": 9.218,
+      "end": 11.677,
+      "text": "A block in a tray.",
+      "take": "LL09-L01"
+    },
+    {
+      "id": "LL09-L02",
+      "start": 13.39,
+      "end": 14.822,
+      "text": "In.",
+      "take": "LL09-L02"
+    },
+    {
+      "id": "LL09-L03",
+      "start": 16.518,
+      "end": 19.689,
+      "text": "Now the block is beside the tray.",
+      "take": "LL09-L03"
+    },
+    {
+      "id": "LL09-L04",
+      "start": 22.006,
+      "end": 23.676,
+      "text": "Beside.",
+      "take": "LL09-L04"
+    },
+    {
+      "id": "LL09-L05",
+      "start": 25.367,
+      "end": 28.49,
+      "text": "The block is above the tray.",
+      "take": "LL09-L05"
+    },
+    {
+      "id": "LL09-L06",
+      "start": 30.783,
+      "end": 32.344,
+      "text": "Above.",
+      "take": "LL09-L06"
+    },
+    {
+      "id": "LL09-L07",
+      "start": 34.041,
+      "end": 35.884,
+      "text": "Back in the tray.",
+      "take": "LL09-L07"
+    },
+    {
+      "id": "LL09-L08",
+      "start": 37.983,
+      "end": 39.839,
+      "text": "Beside it again.",
+      "take": "LL09-L08"
+    },
+    {
+      "id": "LL09-L09",
+      "start": 41.952,
+      "end": 43.773,
+      "text": "On this side.",
+      "take": "LL09-L09"
+    },
+    {
+      "id": "LL09-L10",
+      "start": 45.885,
+      "end": 47.622,
+      "text": "And above it.",
+      "take": "LL09-L10"
+    },
+    {
+      "id": "LL09-L11",
+      "start": 49.693,
+      "end": 52.313,
+      "text": "There is our block.",
+      "take": "LL09-L11"
+    },
+    {
+      "id": "LL09-END",
+      "start": 58.433,
+      "end": 59.834,
+      "text": "The end.",
+      "take": "LL09-END"
+    }
+  ]
+}

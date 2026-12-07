@@ -1,0 +1,268 @@
+{
+  "episode": "LL08",
+  "slug": "cloud-crosses-the-hill",
+  "version": "v2",
+  "fps": 30,
+  "totalF": 1631,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL08-TITLE",
+      "text": "Little Lessons. A cloud crosses the hill.",
+      "chars": [
+        "C",
+        "H"
+      ],
+      "colors": [
+        "#7F98B0",
+        "#6E9A5A"
+      ],
+      "title": "A cloud crosses the hill",
+      "voice": {
+        "wav": "public/audio/ll08/LL08-TITLE.wav",
+        "dur": 3.84,
+        "onset": 0.217,
+        "offset": 3.654,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 7.39,
+      "durF": 222,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL08-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL08-L01",
+          "text": "A little cloud.",
+          "word": {
+            "text": "cloud",
+            "color": "#7F98B0"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 3.253,
+          "endS": 4.953,
+          "voice": {
+            "wav": "public/audio/ll08/LL08-L01.wav",
+            "dur": 2.08,
+            "onset": 0.214,
+            "offset": 1.867,
+            "atS": 1.386
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL08-L02",
+          "text": "A green hill.",
+          "word": {
+            "text": "hill",
+            "color": "#6E9A5A"
+          },
+          "startS": 4.953,
+          "speakS": 5.553,
+          "doneS": 7.127,
+          "endS": 8.827,
+          "voice": {
+            "wav": "public/audio/ll08/LL08-L02.wav",
+            "dur": 2,
+            "onset": 0.152,
+            "offset": 1.726,
+            "atS": 5.401
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL08-L03",
+          "text": "The cloud drifts closer to the hill.",
+          "word": null,
+          "startS": 8.827,
+          "speakS": 9.427,
+          "doneS": 11.911,
+          "endS": 15.211,
+          "voice": {
+            "wav": "public/audio/ll08/LL08-L03.wav",
+            "dur": 2.96,
+            "onset": 0.131,
+            "offset": 2.615,
+            "atS": 9.296
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL08-L04",
+          "text": "Now it is over the top.",
+          "word": {
+            "text": "over",
+            "color": "#7F98B0"
+          },
+          "startS": 15.211,
+          "speakS": 15.811,
+          "doneS": 18.192,
+          "endS": 20.892,
+          "voice": {
+            "wav": "public/audio/ll08/LL08-L04.wav",
+            "dur": 2.64,
+            "onset": 0.177,
+            "offset": 2.558,
+            "atS": 15.634
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL08-L05",
+          "text": "On it goes.",
+          "word": null,
+          "startS": 20.892,
+          "speakS": 21.492,
+          "doneS": 22.681,
+          "endS": 25.981,
+          "voice": {
+            "wav": "public/audio/ll08/LL08-L05.wav",
+            "dur": 1.6,
+            "onset": 0.176,
+            "offset": 1.365,
+            "atS": 21.316
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL08-L06",
+          "text": "The cloud moves on.",
+          "word": null,
+          "startS": 25.981,
+          "speakS": 26.581,
+          "doneS": 28.201,
+          "endS": 31.901,
+          "voice": {
+            "wav": "public/audio/ll08/LL08-L06.wav",
+            "dur": 2.08,
+            "onset": 0.157,
+            "offset": 1.777,
+            "atS": 26.424
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL08-L07",
+          "text": "The hill is still here.",
+          "word": null,
+          "startS": 31.901,
+          "speakS": 32.501,
+          "doneS": 34.889,
+          "endS": 38.589,
+          "voice": {
+            "wav": "public/audio/ll08/LL08-L07.wav",
+            "dur": 2.64,
+            "onset": 0,
+            "offset": 2.388,
+            "atS": 32.501
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "xylophone1",
+          "gainDb": -15,
+          "atS": 32.901
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 40.539,
+      "durF": 1216,
+      "absStartF": 222
+    },
+    {
+      "kind": "end",
+      "id": "LL08-END",
+      "text": "The end.",
+      "chars": [
+        "C",
+        "H"
+      ],
+      "colors": [
+        "#7F98B0",
+        "#6E9A5A"
+      ],
+      "voice": {
+        "wav": "public/audio/ll08/LL08-END.wav",
+        "dur": 1.44,
+        "onset": 0.266,
+        "offset": 1.267,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 6.44,
+      "durF": 193,
+      "absStartF": 1438
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL08-TITLE",
+      "start": 1.617,
+      "end": 5.454,
+      "text": "Little Lessons. A cloud crosses the hill.",
+      "take": "LL08-TITLE"
+    },
+    {
+      "id": "LL08-L01",
+      "start": 9.014,
+      "end": 11.267,
+      "text": "A little cloud.",
+      "take": "LL08-L01"
+    },
+    {
+      "id": "LL08-L02",
+      "start": 12.952,
+      "end": 15.126,
+      "text": "A green hill.",
+      "take": "LL08-L02"
+    },
+    {
+      "id": "LL08-L03",
+      "start": 16.831,
+      "end": 19.915,
+      "text": "The cloud drifts closer to the hill.",
+      "take": "LL08-L03"
+    },
+    {
+      "id": "LL08-L04",
+      "start": 23.21,
+      "end": 26.191,
+      "text": "Now it is over the top.",
+      "take": "LL08-L04"
+    },
+    {
+      "id": "LL08-L05",
+      "start": 28.876,
+      "end": 30.665,
+      "text": "On it goes.",
+      "take": "LL08-L05"
+    },
+    {
+      "id": "LL08-L06",
+      "start": 33.99,
+      "end": 36.21,
+      "text": "The cloud moves on.",
+      "take": "LL08-L06"
+    },
+    {
+      "id": "LL08-L07",
+      "start": 39.9,
+      "end": 42.888,
+      "text": "The hill is still here.",
+      "take": "LL08-L07"
+    },
+    {
+      "id": "LL08-END",
+      "start": 49.599,
+      "end": 51,
+      "text": "The end.",
+      "take": "LL08-END"
+    }
+  ]
+}
