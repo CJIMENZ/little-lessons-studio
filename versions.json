@@ -850,7 +850,8 @@
           "changes": [
             "Owner change (Dec 7): less sleepy, more like teaching. Same Gabriella voice, every line re-recorded with a brighter, clearer delivery and the key word stressed",
             "Audio-only revision: the picture is exactly v2; each new line starts at the same moment as before, so the calm holds and motion are unchanged",
-            "Captions re-timed to the new recordings; one sound master for both screens"
+            "Captions re-timed to the new recordings; one sound master for both screens",
+            "Corrected Dec 7: a short laugh before \"Back in the tray\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll09/v3/in-beside-above-v3-light-720p.mp4",
           "poster": "media/versions/ll09/v3/in-beside-above-v3-light-poster.jpg",
@@ -867,7 +868,8 @@
           "theme": "dark",
           "summary": "The same v3 on the warm dark screen.",
           "changes": [
-            "Theme variant of v3: identical timing, audio and captions"
+            "Theme variant of v3: identical timing, audio and captions",
+            "Corrected Dec 7: a short laugh before \"Back in the tray\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll09/v3/in-beside-above-v3-dark-720p.mp4",
           "poster": "media/versions/ll09/v3/in-beside-above-v3-dark-poster.jpg",
@@ -945,7 +947,8 @@
             "Same lesson and wording as the original: all 8 lines, verbatim and in order",
             "Code-built 3D stage: the curl on the shell is drawn bead by bead; the snail creeps in steps beside and past the leaf, which stays put",
             "New teaching narrator delivery (ElevenLabs, Gabriella): warm, clear, medium pace, one recording per line",
-            "Light and dark screens with identical timing, sound and captions"
+            "Light and dark screens with identical timing, sound and captions",
+            "Corrected Dec 7: a short laugh before \"A snail\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2-light-720p.mp4",
           "poster": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2-light-poster.jpg",
@@ -962,7 +965,8 @@
           "theme": "dark",
           "summary": "The same v2 on the warm dark screen.",
           "changes": [
-            "Theme variant of v2: identical timing, audio and captions"
+            "Theme variant of v2: identical timing, audio and captions",
+            "Corrected Dec 7: a short laugh before \"A snail\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2-dark-720p.mp4",
           "poster": "media/versions/ll10/v2/a-snail-passes-a-leaf-v2-dark-poster.jpg",
@@ -1004,7 +1008,8 @@
             "Same lesson and wording as v1: all 9 lines, verbatim and in order",
             "Code-built 3D stage: blocks stack one at a time, a line draws along both bases, the top of the tall tower glows, and the towers trade places",
             "New teaching narrator delivery (ElevenLabs, Gabriella): warm, clear, medium pace, one recording per line",
-            "Light and dark screens with identical timing, sound and captions"
+            "Light and dark screens with identical timing, sound and captions",
+            "Corrected Dec 7: a short laugh before \"Short on this side\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll11/v2/tall-and-short-towers-v2-light-720p.mp4",
           "poster": "media/versions/ll11/v2/tall-and-short-towers-v2-light-poster.jpg",
@@ -1021,7 +1026,8 @@
           "theme": "dark",
           "summary": "The same v2 on the warm dark screen.",
           "changes": [
-            "Theme variant of v2: identical timing, audio and captions"
+            "Theme variant of v2: identical timing, audio and captions",
+            "Corrected Dec 7: a short laugh before \"Short on this side\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll11/v2/tall-and-short-towers-v2-dark-720p.mp4",
           "poster": "media/versions/ll11/v2/tall-and-short-towers-v2-dark-poster.jpg",

@@ -21,7 +21,7 @@ export const LL20Stage: React.FC<StageProps> = ({ t, b, op }) => {
   const moonIn = on(t, b[1].startS, 1.7);
   if (frameIn === 0) return null;
 
-  return <At x={960} y={555 + 735 * (1 - frameIn)} z={30}>
+  return <At x={960} y={555 + 820 * (1 - frameIn)} z={30}>
     <mesh geometry={windowFrame()} receiveShadow><Clay color="#907463" op={op} /></mesh>
     <Off z={24}><mesh geometry={glass()}>
       <Clay color="#515570" op={op} rough={0.43} side={THREE.DoubleSide} />
