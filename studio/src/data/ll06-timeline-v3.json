@@ -123,10 +123,10 @@
           "endS": 22.262,
           "voice": {
             "wav": "public/audio/ll06-teach/LL06-L05.wav",
-            "dur": 1.76,
-            "onset": 0.195,
-            "offset": 1.46,
-            "atS": 19.118
+            "dur": 1.31,
+            "onset": 0.0,
+            "offset": 1.01,
+            "atS": 19.568
           }
         },
         {
@@ -163,10 +163,10 @@
           "endS": 30.183,
           "voice": {
             "wav": "public/audio/ll06-teach/LL06-L07.wav",
-            "dur": 1.68,
-            "onset": 0.085,
-            "offset": 1.423,
-            "atS": 26.981
+            "dur": 1.33,
+            "onset": 0.162,
+            "offset": 1.073,
+            "atS": 27.331
           }
         },
         {
@@ -197,10 +197,10 @@
           "endS": 37.655,
           "voice": {
             "wav": "public/audio/ll06-teach/LL06-L09.wav",
-            "dur": 1.84,
-            "onset": 0.133,
-            "offset": 1.548,
-            "atS": 34.367
+            "dur": 1.43,
+            "onset": 0.0,
+            "offset": 1.138,
+            "atS": 34.777
           }
         },
         {
@@ -333,7 +333,7 @@
     },
     {
       "id": "LL06-L05",
-      "start": 26.495,
+      "start": 26.733,
       "end": 28.36,
       "text": "One pair.",
       "take": "LL06-L05"
@@ -347,7 +347,7 @@
     },
     {
       "id": "LL06-L07",
-      "start": 34.218,
+      "start": 34.662,
       "end": 36.156,
       "text": "Another pair.",
       "take": "LL06-L07"
@@ -361,7 +361,7 @@
     },
     {
       "id": "LL06-L09",
-      "start": 41.666,
+      "start": 41.933,
       "end": 43.681,
       "text": "A red pair.",
       "take": "LL06-L09"

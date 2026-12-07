@@ -86,10 +86,10 @@
           "endS": 14.83,
           "voice": {
             "wav": "public/audio/ll11/LL11-L03.wav",
-            "dur": 2.08,
-            "onset": 0.177,
-            "offset": 1.876,
-            "atS": 11.254
+            "dur": 1.72,
+            "onset": 0.0,
+            "offset": 1.516,
+            "atS": 11.614
           }
         },
         {
@@ -270,7 +270,7 @@
     },
     {
       "id": "LL11-L03",
-      "start": 18.61,
+      "start": 18.767,
       "end": 20.909,
       "text": "Short on this side.",
       "take": "LL11-L03"

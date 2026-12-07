@@ -49,10 +49,10 @@
           "endS": 4.923,
           "voice": {
             "wav": "public/audio/ll10/LL10-L01.wav",
-            "dur": 2.08,
-            "onset": 0.18,
-            "offset": 1.803,
-            "atS": 1.42
+            "dur": 1.69,
+            "onset": 0.0,
+            "offset": 1.413,
+            "atS": 1.81
           }
         },
         {
@@ -234,7 +234,7 @@
     },
     {
       "id": "LL10-L01",
-      "start": 8.613,
+      "start": 8.8,
       "end": 10.836,
       "text": "A snail.",
       "take": "LL10-L01"

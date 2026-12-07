@@ -179,10 +179,10 @@
           "endS": 40.712,
           "voice": {
             "wav": "public/audio/ll04-teach/LL04-L08.wav",
-            "dur": 3.12,
-            "onset": 0.198,
-            "offset": 2.961,
-            "atS": 34.799
+            "dur": 2.15,
+            "onset": 0.099,
+            "offset": 1.991,
+            "atS": 35.769
           }
         }
       ],
@@ -282,7 +282,7 @@
     },
     {
       "id": "LL04-L08",
-      "start": 42.565,
+      "start": 43.432,
       "end": 45.928,
       "text": "A butterfly on a flower.",
       "take": "LL04-L08"

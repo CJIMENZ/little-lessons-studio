@@ -158,10 +158,10 @@
           "endS": 29.759,
           "voice": {
             "wav": "public/audio/ll09-teach/LL09-L07.wav",
-            "dur": 1.76,
-            "onset": 0.101,
-            "offset": 1.478,
-            "atS": 26.315
+            "dur": 1.47,
+            "onset": 0.0,
+            "offset": 1.182,
+            "atS": 26.605
           }
         },
         {
@@ -342,7 +342,7 @@
     },
     {
       "id": "LL09-L07",
-      "start": 34.034,
+      "start": 34.233,
       "end": 36.011,
       "text": "Back in the tray.",
       "take": "LL09-L07"

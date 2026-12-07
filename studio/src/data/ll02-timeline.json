@@ -249,10 +249,10 @@
       "word": "five stars",
       "voice": {
         "wav": "public/audio/ll02/LL02-G05.wav",
-        "dur": 2.32,
-        "onset": 0.192,
-        "offset": 2.193,
-        "atS": 1.1
+        "dur": 1.48,
+        "onset": 0.142,
+        "offset": 1.35,
+        "atS": 1.94
       },
       "counts": [
         {
@@ -436,10 +436,10 @@
       "word": "seven leaves",
       "voice": {
         "wav": "public/audio/ll02/LL02-G07.wav",
-        "dur": 2.16,
-        "onset": 0.215,
-        "offset": 2.002,
-        "atS": 1.1
+        "dur": 1.74,
+        "onset": 0.171,
+        "offset": 1.582,
+        "atS": 1.52
       },
       "counts": [
         {
@@ -675,10 +675,10 @@
       "word": "nine eggs",
       "voice": {
         "wav": "public/audio/ll02/LL02-G09.wav",
-        "dur": 2,
-        "onset": 0.198,
-        "offset": 1.688,
-        "atS": 1.1
+        "dur": 1.621,
+        "onset": 0.0,
+        "offset": 1.308,
+        "atS": 1.48
       },
       "counts": [
         {
@@ -966,10 +966,10 @@
       "word": "nine eggs",
       "voice": {
         "wav": "public/audio/ll02/LL02-G09.wav",
-        "dur": 2,
-        "onset": 0.198,
-        "offset": 1.688,
-        "atS": 1.1
+        "dur": 1.621,
+        "onset": 0.0,
+        "offset": 1.308,
+        "atS": 1.48
       },
       "counts": [
         {
@@ -1231,10 +1231,10 @@
       "word": "seven leaves",
       "voice": {
         "wav": "public/audio/ll02/LL02-G07.wav",
-        "dur": 2.16,
-        "onset": 0.215,
-        "offset": 2.002,
-        "atS": 1.1
+        "dur": 1.74,
+        "onset": 0.171,
+        "offset": 1.582,
+        "atS": 1.52
       },
       "counts": [
         {
@@ -1444,10 +1444,10 @@
       "word": "five stars",
       "voice": {
         "wav": "public/audio/ll02/LL02-G05.wav",
-        "dur": 2.32,
-        "onset": 0.192,
-        "offset": 2.193,
-        "atS": 1.1
+        "dur": 1.48,
+        "onset": 0.142,
+        "offset": 1.35,
+        "atS": 1.94
       },
       "counts": [
         {
@@ -1864,7 +1864,7 @@
     },
     {
       "id": "LL02-UP-05",
-      "start": 34.692,
+      "start": 35.475,
       "end": 36.993,
       "text": "Five stars.",
       "take": "LL02-G05"
@@ -1955,7 +1955,7 @@
     },
     {
       "id": "LL02-UP-07",
-      "start": 55.415,
+      "start": 55.804,
       "end": 57.502,
       "text": "Seven leaves.",
       "take": "LL02-G07"
@@ -2074,7 +2074,7 @@
     },
     {
       "id": "LL02-UP-09",
-      "start": 79.731,
+      "start": 79.9,
       "end": 81.521,
       "text": "Nine eggs.",
       "take": "LL02-G09"
@@ -2221,7 +2221,7 @@
     },
     {
       "id": "LL02-DOWN-09",
-      "start": 107.231,
+      "start": 107.4,
       "end": 109.021,
       "text": "Nine eggs.",
       "take": "LL02-G09"
@@ -2354,7 +2354,7 @@
     },
     {
       "id": "LL02-DOWN-07",
-      "start": 133.148,
+      "start": 133.538,
       "end": 135.235,
       "text": "Seven leaves.",
       "take": "LL02-G07"
@@ -2459,7 +2459,7 @@
     },
     {
       "id": "LL02-DOWN-05",
-      "start": 155.759,
+      "start": 156.542,
       "end": 158.06,
       "text": "Five stars.",
       "take": "LL02-G05"

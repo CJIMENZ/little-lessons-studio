@@ -22,10 +22,10 @@
       "title": "Circle, square, triangle",
       "voice": {
         "wav": "public/audio/ll05-teach/LL05-TITLE.wav",
-        "dur": 4.72,
-        "onset": 0.193,
-        "offset": 4.549,
-        "atS": 1.425
+        "dur": 4.3,
+        "onset": 0.247,
+        "offset": 4.129,
+        "atS": 1.845
       },
       "exitS": 0.55,
       "durS": 7.95,
@@ -288,7 +288,7 @@
   "captions": [
     {
       "id": "LL05-TITLE",
-      "start": 1.626,
+      "start": 2.08,
       "end": 6.382,
       "text": "Little Lessons. Circle, square, triangle.",
       "take": "LL05-TITLE"

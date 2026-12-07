@@ -69,10 +69,10 @@
           "endS": 8.061,
           "voice": {
             "wav": "public/audio/ll17/LL17-L02.wav",
-            "dur": 1.76,
-            "onset": 0.084,
-            "offset": 1.499,
-            "atS": 4.862
+            "dur": 1.44,
+            "onset": 0.0,
+            "offset": 1.179,
+            "atS": 5.182
           }
         },
         {
@@ -246,7 +246,7 @@
     },
     {
       "id": "LL17-L02",
-      "start": 12.651,
+      "start": 12.867,
       "end": 14.666,
       "text": "A dot tile.",
       "take": "LL17-L02"

@@ -128,10 +128,10 @@
           "endS": 18.599,
           "voice": {
             "wav": "public/audio/ll13/LL13-L05.wav",
-            "dur": 2.08,
-            "onset": 0.187,
-            "offset": 1.779,
-            "atS": 15.12
+            "dur": 1.14,
+            "onset": 0.122,
+            "offset": 0.839,
+            "atS": 16.06
           }
         },
         {
@@ -313,7 +313,7 @@
     },
     {
       "id": "LL13-L05",
-      "start": 22.787,
+      "start": 23.655,
       "end": 24.979,
       "text": "A rug.",
       "take": "LL13-L05"
