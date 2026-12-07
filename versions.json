@@ -1336,6 +1336,52 @@
       ]
     },
     {
+      "id": "ll17",
+      "code": "LL17",
+      "title": "Stripe, Dot, Stripe, Dot",
+      "note": "The main lesson page plays v2 in light and dark.",
+      "originalArchive": "https://drive.google.com/file/d/10P6bLxXI70xzDacgJxurSAaUDe0_lapw/view",
+      "versions": [
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "date": "2026-12-07",
+          "runtime": "0:54",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll17/v2/stripe-dot-stripe-dot-v2.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1QJhFKVoMLup4BbC5OerlWldhqKsZDPgN",
+          "theme": "light",
+          "summary": "Remade in the LL01 style: stripe tiles and dot tiles laid in a row to make a pattern; what comes next? Light screen.",
+          "changes": [
+            "Same lesson and wording as the original: all 9 lines, verbatim and in order (from the editable original)",
+            "Code-built 3D stage: tiles join the row one at a time as the pattern is said",
+            "New teaching narrator delivery (ElevenLabs, Gabriella): warm, clear, medium pace, one recording per line",
+            "Light and dark screens with identical timing, sound and captions"
+          ],
+          "video": "media/versions/ll17/v2/stripe-dot-stripe-dot-v2-light-720p.mp4",
+          "poster": "media/versions/ll17/v2/stripe-dot-stripe-dot-v2-light-poster.jpg",
+          "contactSheet": "media/versions/ll17/v2/ll17-v2-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "date": "2026-12-07",
+          "runtime": "0:54",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll17/v2/stripe-dot-stripe-dot-v2.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1QJhFKVoMLup4BbC5OerlWldhqKsZDPgN",
+          "theme": "dark",
+          "summary": "The same v2 on the warm dark screen.",
+          "changes": [
+            "Theme variant of v2: identical timing, audio and captions"
+          ],
+          "video": "media/versions/ll17/v2/stripe-dot-stripe-dot-v2-dark-720p.mp4",
+          "poster": "media/versions/ll17/v2/stripe-dot-stripe-dot-v2-dark-poster.jpg",
+          "contactSheet": "media/versions/ll17/v2/ll17-v2-dark-contact-sheet.jpg"
+        }
+      ]
+    },
+    {
       "id": "ll18",
       "code": "LL18",
       "title": "A Feather Drifts Down",
