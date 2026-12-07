@@ -194,6 +194,180 @@
           "drive": "https://drive.google.com/drive/folders/1orTRNEFnzQeFNNUUVGLLxhYgB4I8fvGj"
         }
       ]
+    },
+    {
+      "id": "ll03",
+      "code": "LL03",
+      "title": "Red, Yellow, Blue Cloths",
+      "note": "The main lesson page plays v2 (light screen, with a dark-screen choice).",
+      "versions": [
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "date": "2026-12-06",
+          "runtime": "1:07",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll03/v2/red-yellow-blue-cloths-v2.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1zAyP4Ozjt_x5_KlbZPeosExp2YYSe_mC",
+          "theme": "light",
+          "summary": "Remade in the LL01 style: three soft clay cloths arrive undyed and take their colour as each is named. Light screen.",
+          "changes": [
+            "Same lesson and wording as v1: all 11 lines, verbatim and in order",
+            "Code-built 3D stage: rippling cloths that colour in on \"red\", \"yellow\" and \"blue\"; the middle cloth comes forward when it is named",
+            "New warm narrator (ElevenLabs, Gabriella), one recording per line; quiet wooden notes as each colour appears",
+            "Light and dark screens with identical timing, sound and captions"
+          ],
+          "video": "media/versions/ll03/v2/red-yellow-blue-cloths-v2-light-720p.mp4",
+          "poster": "media/versions/ll03/v2/red-yellow-blue-cloths-v2-light-poster.jpg",
+          "contactSheet": "media/versions/ll03/v2/ll03-v2-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "date": "2026-12-06",
+          "runtime": "1:07",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll03/v2/red-yellow-blue-cloths-v2.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1zAyP4Ozjt_x5_KlbZPeosExp2YYSe_mC",
+          "theme": "dark",
+          "summary": "The same v2 on the warm dark screen.",
+          "changes": [
+            "Theme variant of v2: identical timing, audio and captions"
+          ],
+          "video": "media/versions/ll03/v2/red-yellow-blue-cloths-v2-dark-720p.mp4",
+          "poster": "media/versions/ll03/v2/red-yellow-blue-cloths-v2-dark-poster.jpg",
+          "contactSheet": "media/versions/ll03/v2/ll03-v2-dark-contact-sheet.jpg"
+        },
+        {
+          "id": "v1",
+          "date": "2026-12-04",
+          "runtime": "1:00",
+          "summary": "First release: static illustrated plates with a synthetic stock voice (CMU Flite).",
+          "changes": [
+            "One still picture per line, no motion"
+          ],
+          "video": "media/red-yellow-blue-cloths.mp4",
+          "captions": "media/red-yellow-blue-cloths.en.vtt",
+          "poster": "media/red-yellow-blue-cloths.jpg",
+          "drive": "https://drive.google.com/drive/folders/1Bt2MbB-nmDYO7pHfu_Wr4ZAT3MaPq7Yi"
+        }
+      ]
+    },
+    {
+      "id": "ll04",
+      "code": "LL04",
+      "title": "A Butterfly Visits a Flower",
+      "note": "The main lesson page plays v2 (light screen, with a dark-screen choice).",
+      "versions": [
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "date": "2026-12-06",
+          "runtime": "0:57",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll04/v2/butterfly-visits-a-flower-v2.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1ccyLKVjo1Ix4ID_Pl7ALqXKF3JZ_M5x0",
+          "theme": "light",
+          "summary": "Remade in the LL01 style: a clay butterfly floats across the page and settles on a flower. Light screen.",
+          "changes": [
+            "Same lesson and wording as v1: all 8 lines, verbatim and in order",
+            "Code-built 3D stage: the flower grows, the butterfly flutters closer, crosses, hovers above, comes down and slows its wings to rest on a petal",
+            "New warm narrator (ElevenLabs, Gabriella), one recording per line",
+            "Light and dark screens with identical timing, sound and captions"
+          ],
+          "video": "media/versions/ll04/v2/butterfly-visits-a-flower-v2-light-720p.mp4",
+          "poster": "media/versions/ll04/v2/butterfly-visits-a-flower-v2-light-poster.jpg",
+          "contactSheet": "media/versions/ll04/v2/ll04-v2-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "date": "2026-12-06",
+          "runtime": "0:57",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll04/v2/butterfly-visits-a-flower-v2.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1ccyLKVjo1Ix4ID_Pl7ALqXKF3JZ_M5x0",
+          "theme": "dark",
+          "summary": "The same v2 on the warm dark screen.",
+          "changes": [
+            "Theme variant of v2: identical timing, audio and captions"
+          ],
+          "video": "media/versions/ll04/v2/butterfly-visits-a-flower-v2-dark-720p.mp4",
+          "poster": "media/versions/ll04/v2/butterfly-visits-a-flower-v2-dark-poster.jpg",
+          "contactSheet": "media/versions/ll04/v2/ll04-v2-dark-contact-sheet.jpg"
+        },
+        {
+          "id": "v1",
+          "date": "2026-12-04",
+          "runtime": "1:12",
+          "summary": "First release: static illustrated plates with a synthetic stock voice (CMU Flite).",
+          "changes": [
+            "One still picture per line, no motion"
+          ],
+          "video": "media/butterfly-visits-a-flower.mp4",
+          "captions": "media/butterfly-visits-a-flower.en.vtt",
+          "poster": "media/butterfly-visits-a-flower.jpg",
+          "drive": "https://drive.google.com/drive/folders/1ozXDySEfaNAkrHmcsDG1VXdEQJhxIwqX"
+        }
+      ]
+    },
+    {
+      "id": "ll05",
+      "code": "LL05",
+      "title": "Circle, Square, Triangle",
+      "note": "The main lesson page plays v2 (light screen, with a dark-screen choice).",
+      "versions": [
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "date": "2026-12-06",
+          "runtime": "1:15",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll05/v2/circle-square-triangle-v2.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1QS0-vy25KFXDfH9QOHKWI4aYBah5Fm6x",
+          "theme": "light",
+          "summary": "Remade in the LL01 style: a clay circle, square and triangle, each outline traced as it is described. Light screen.",
+          "changes": [
+            "Same lesson and wording as v1: all 11 lines, verbatim and in order",
+            "Code-built 3D stage: the circle's edge is traced round and round, the square and triangle side by side; the corners light up while the circle rolls",
+            "New warm narrator (ElevenLabs, Gabriella), one recording per line",
+            "Light and dark screens with identical timing, sound and captions"
+          ],
+          "video": "media/versions/ll05/v2/circle-square-triangle-v2-light-720p.mp4",
+          "poster": "media/versions/ll05/v2/circle-square-triangle-v2-light-poster.jpg",
+          "contactSheet": "media/versions/ll05/v2/ll05-v2-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "date": "2026-12-06",
+          "runtime": "1:15",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll05/v2/circle-square-triangle-v2.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1QS0-vy25KFXDfH9QOHKWI4aYBah5Fm6x",
+          "theme": "dark",
+          "summary": "The same v2 on the warm dark screen.",
+          "changes": [
+            "Theme variant of v2: identical timing, audio and captions"
+          ],
+          "video": "media/versions/ll05/v2/circle-square-triangle-v2-dark-720p.mp4",
+          "poster": "media/versions/ll05/v2/circle-square-triangle-v2-dark-poster.jpg",
+          "contactSheet": "media/versions/ll05/v2/ll05-v2-dark-contact-sheet.jpg"
+        },
+        {
+          "id": "v1",
+          "date": "2026-12-04",
+          "runtime": "1:00",
+          "summary": "First release: static illustrated plates with a synthetic stock voice (CMU Flite).",
+          "changes": [
+            "One still picture per line, no motion"
+          ],
+          "video": "media/circle-square-triangle.mp4",
+          "captions": "media/circle-square-triangle.en.vtt",
+          "poster": "media/circle-square-triangle.jpg",
+          "drive": "https://drive.google.com/drive/folders/1TOeNdXS4tRGCE7GfUUt39gHVclY4S0P5"
+        }
+      ]
     }
   ]
 }
