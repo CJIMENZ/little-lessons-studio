@@ -25,7 +25,7 @@ export const LL17Stage: React.FC<StageProps> = ({ t, b, op }) => {
       return <At key={i} x={530 + 287 * i} y={585 + 620 * (1 - enter) - 22 * lift} z={32}
         ry={(isStripe ? -0.1 : 0.1) * (1 - build) + 0.12 * lift} rz={(isStripe ? 0.09 : -0.09) * (1 - build)}>
         <mesh geometry={tile()} castShadow><Clay color={isStripe ? STRIPE : DOT} op={op} glow={0.45 * lift} /></mesh>
-        {isStripe ? [-45, 0, 45].map((y) => <Stroke key={y} a={[-59, y]} b={[59, y]} p={1} z={34} color="#F0CB9C" op={op} width={16} />)
+        {isStripe ? [-45, 0, 45].map((y) => <Stroke key={y} a={[-59, y]} b={[59, y]} p={1} z={46} color="#F0CB9C" op={op} width={16} />)
           : <Off z={36}><mesh scale={[u(41), u(41), u(11)]}>
             <sphereGeometry args={[1, 24, 16]} />
             <Clay color="#F0CB9C" op={op} />
