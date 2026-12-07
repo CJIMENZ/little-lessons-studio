@@ -1,0 +1,311 @@
+{
+  "episode": "LL17",
+  "slug": "stripe-dot-stripe-dot",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1625,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL17-TITLE",
+      "text": "Little Lessons. Stripe, dot, stripe, dot.",
+      "chars": [
+        "S",
+        "D"
+      ],
+      "colors": [
+        "#BB7159",
+        "#588D91"
+      ],
+      "title": "Stripe, dot, stripe, dot",
+      "voice": {
+        "wav": "public/audio/ll17/LL17-TITLE.wav",
+        "dur": 4.16,
+        "onset": 0.135,
+        "offset": 3.867,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 7.71,
+      "durF": 231,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL17-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL17-L01",
+          "text": "A stripe tile.",
+          "word": {
+            "text": "stripe",
+            "color": "#BB7159"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.646,
+          "endS": 4.346,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L01.wav",
+            "dur": 1.44,
+            "onset": 0.102,
+            "offset": 1.148,
+            "atS": 1.498
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL17-L02",
+          "text": "A dot tile.",
+          "word": {
+            "text": "dot",
+            "color": "#588D91"
+          },
+          "startS": 4.346,
+          "speakS": 4.946,
+          "doneS": 6.361,
+          "endS": 8.061,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L02.wav",
+            "dur": 1.76,
+            "onset": 0.084,
+            "offset": 1.499,
+            "atS": 4.862
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL17-L03",
+          "text": "Stripe, dot.",
+          "word": null,
+          "startS": 8.061,
+          "speakS": 8.661,
+          "doneS": 10.026,
+          "endS": 11.726,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L03.wav",
+            "dur": 1.76,
+            "onset": 0.126,
+            "offset": 1.491,
+            "atS": 8.535
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL17-L04",
+          "text": "Stripe, dot, stripe.",
+          "word": null,
+          "startS": 11.726,
+          "speakS": 12.326,
+          "doneS": 14.551,
+          "endS": 16.251,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L04.wav",
+            "dur": 2.72,
+            "onset": 0.201,
+            "offset": 2.426,
+            "atS": 12.125
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL17-L05",
+          "text": "What comes next?",
+          "word": null,
+          "startS": 16.251,
+          "speakS": 16.851,
+          "doneS": 18.138,
+          "endS": 20.538,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L05.wav",
+            "dur": 1.76,
+            "onset": 0.196,
+            "offset": 1.483,
+            "atS": 16.655
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL17-L06",
+          "text": "A dot.",
+          "word": {
+            "text": "dot",
+            "color": "#588D91"
+          },
+          "startS": 20.538,
+          "speakS": 21.138,
+          "doneS": 22.049,
+          "endS": 23.749,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L06.wav",
+            "dur": 1.44,
+            "onset": 0.212,
+            "offset": 1.123,
+            "atS": 20.926
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL17-L07",
+          "text": "Stripe, dot. Stripe, dot.",
+          "word": null,
+          "startS": 23.749,
+          "speakS": 24.349,
+          "doneS": 27.229,
+          "endS": 28.929,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L07.wav",
+            "dur": 3.12,
+            "onset": 0.12,
+            "offset": 3,
+            "atS": 24.229
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL17-L08",
+          "text": "Stripe, dot.",
+          "word": null,
+          "startS": 28.929,
+          "speakS": 29.529,
+          "doneS": 30.894,
+          "endS": 32.594,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L08.wav",
+            "dur": 1.76,
+            "onset": 0.126,
+            "offset": 1.491,
+            "atS": 29.403
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL17-L09",
+          "text": "Stripe, dot.",
+          "word": null,
+          "startS": 32.594,
+          "speakS": 33.194,
+          "doneS": 34.559,
+          "endS": 37.459,
+          "voice": {
+            "wav": "public/audio/ll17/LL17-L09.wav",
+            "dur": 1.76,
+            "onset": 0.126,
+            "offset": 1.491,
+            "atS": 33.068
+          }
+        }
+      ],
+      "sfxList": [],
+      "exitS": 0.55,
+      "durS": 39.409,
+      "durF": 1182,
+      "absStartF": 231
+    },
+    {
+      "kind": "end",
+      "id": "LL17-END",
+      "text": "The end.",
+      "chars": [
+        "S",
+        "D"
+      ],
+      "colors": [
+        "#BB7159",
+        "#588D91"
+      ],
+      "voice": {
+        "wav": "public/audio/ll17/LL17-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1413
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL17-TITLE",
+      "start": 1.535,
+      "end": 5.667,
+      "text": "Little Lessons. Stripe, dot, stripe, dot.",
+      "take": "LL17-TITLE"
+    },
+    {
+      "id": "LL17-L01",
+      "start": 9.302,
+      "end": 10.948,
+      "text": "A stripe tile.",
+      "take": "LL17-L01"
+    },
+    {
+      "id": "LL17-L02",
+      "start": 12.651,
+      "end": 14.666,
+      "text": "A dot tile.",
+      "take": "LL17-L02"
+    },
+    {
+      "id": "LL17-L03",
+      "start": 16.359,
+      "end": 18.324,
+      "text": "Stripe, dot.",
+      "take": "LL17-L03"
+    },
+    {
+      "id": "LL17-L04",
+      "start": 20.034,
+      "end": 22.859,
+      "text": "Stripe, dot, stripe.",
+      "take": "LL17-L04"
+    },
+    {
+      "id": "LL17-L05",
+      "start": 24.563,
+      "end": 26.45,
+      "text": "What comes next?",
+      "take": "LL17-L05"
+    },
+    {
+      "id": "LL17-L06",
+      "start": 28.845,
+      "end": 30.356,
+      "text": "A dot.",
+      "take": "LL17-L06"
+    },
+    {
+      "id": "LL17-L07",
+      "start": 32.053,
+      "end": 35.533,
+      "text": "Stripe, dot. Stripe, dot.",
+      "take": "LL17-L07"
+    },
+    {
+      "id": "LL17-L08",
+      "start": 37.226,
+      "end": 39.191,
+      "text": "Stripe, dot.",
+      "take": "LL17-L08"
+    },
+    {
+      "id": "LL17-L09",
+      "start": 40.893,
+      "end": 42.858,
+      "text": "Stripe, dot.",
+      "take": "LL17-L09"
+    },
+    {
+      "id": "LL17-END",
+      "start": 48.5,
+      "end": 50.8,
+      "text": "The end.",
+      "take": "LL17-END"
+    }
+  ]
+}

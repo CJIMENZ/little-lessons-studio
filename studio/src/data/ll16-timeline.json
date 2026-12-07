@@ -1,0 +1,334 @@
+{
+  "episode": "LL16",
+  "slug": "the-stone-and-its-shadow",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1838,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL16-TITLE",
+      "text": "Little Lessons. The stone and its shadow.",
+      "chars": [
+        "S"
+      ],
+      "colors": [
+        "#879098"
+      ],
+      "title": "The stone and its shadow",
+      "voice": {
+        "wav": "public/audio/ll16/LL16-TITLE.wav",
+        "dur": 3.68,
+        "onset": 0.136,
+        "offset": 3.36,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 7.23,
+      "durF": 217,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL16-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL16-L01",
+          "text": "One stone in the light.",
+          "word": {
+            "text": "stone",
+            "color": "#879098"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 3.274,
+          "endS": 4.974,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L01.wav",
+            "dur": 1.92,
+            "onset": 0.108,
+            "offset": 1.782,
+            "atS": 1.492
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL16-L02",
+          "text": "A shadow rests beside it.",
+          "word": {
+            "text": "shadow",
+            "color": "#879098"
+          },
+          "startS": 4.974,
+          "speakS": 5.574,
+          "doneS": 7.399,
+          "endS": 9.099,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L02.wav",
+            "dur": 2.16,
+            "onset": 0.102,
+            "offset": 1.927,
+            "atS": 5.472
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL16-L03",
+          "text": "The sun is on this side.",
+          "word": {
+            "text": "sun",
+            "color": "#D8A44E"
+          },
+          "startS": 9.099,
+          "speakS": 9.699,
+          "doneS": 11.334,
+          "endS": 13.034,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L03.wav",
+            "dur": 2,
+            "onset": 0.097,
+            "offset": 1.732,
+            "atS": 9.602
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL16-L04",
+          "text": "The shadow reaches the other way.",
+          "word": null,
+          "startS": 13.034,
+          "speakS": 13.634,
+          "doneS": 15.538,
+          "endS": 17.238,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L04.wav",
+            "dur": 2.32,
+            "onset": 0.118,
+            "offset": 2.022,
+            "atS": 13.516
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL16-L05",
+          "text": "Across our picture goes the sun.",
+          "word": null,
+          "startS": 17.238,
+          "speakS": 17.838,
+          "doneS": 19.897,
+          "endS": 22.197,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L05.wav",
+            "dur": 2.4,
+            "onset": 0,
+            "offset": 2.059,
+            "atS": 17.838
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL16-L06",
+          "text": "Now the shadow is close to the stone.",
+          "word": null,
+          "startS": 22.197,
+          "speakS": 22.797,
+          "doneS": 25.141,
+          "endS": 26.841,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L06.wav",
+            "dur": 2.72,
+            "onset": 0.207,
+            "offset": 2.551,
+            "atS": 22.59
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL16-L07",
+          "text": "The light moves on.",
+          "word": null,
+          "startS": 26.841,
+          "speakS": 27.441,
+          "doneS": 28.85,
+          "endS": 30.55,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L07.wav",
+            "dur": 1.76,
+            "onset": 0.082,
+            "offset": 1.491,
+            "atS": 27.359
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL16-L08",
+          "text": "Look where the shadow goes.",
+          "word": {
+            "text": "shadow",
+            "color": "#879098"
+          },
+          "startS": 30.55,
+          "speakS": 31.15,
+          "doneS": 32.804,
+          "endS": 34.504,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L08.wav",
+            "dur": 2,
+            "onset": 0.103,
+            "offset": 1.757,
+            "atS": 31.047
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL16-L09",
+          "text": "A shadow on the other side.",
+          "word": null,
+          "startS": 34.504,
+          "speakS": 35.104,
+          "doneS": 37.798,
+          "endS": 40.098,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L09.wav",
+            "dur": 2.88,
+            "onset": 0.1,
+            "offset": 2.794,
+            "atS": 35.004
+          }
+        },
+        {
+          "i": 9,
+          "id": "LL16-L10",
+          "text": "The same stone.",
+          "word": null,
+          "startS": 40.098,
+          "speakS": 40.698,
+          "doneS": 42.116,
+          "endS": 45.016,
+          "voice": {
+            "wav": "public/audio/ll16/LL16-L10.wav",
+            "dur": 1.84,
+            "onset": 0.099,
+            "offset": 1.517,
+            "atS": 40.599
+          }
+        }
+      ],
+      "sfxList": [],
+      "exitS": 0.55,
+      "durS": 46.966,
+      "durF": 1409,
+      "absStartF": 217
+    },
+    {
+      "kind": "end",
+      "id": "LL16-END",
+      "text": "The end.",
+      "chars": [
+        "S"
+      ],
+      "colors": [
+        "#879098"
+      ],
+      "voice": {
+        "wav": "public/audio/ll16/LL16-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1626
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL16-TITLE",
+      "start": 1.536,
+      "end": 5.16,
+      "text": "Little Lessons. The stone and its shadow.",
+      "take": "LL16-TITLE"
+    },
+    {
+      "id": "LL16-L01",
+      "start": 8.841,
+      "end": 11.115,
+      "text": "One stone in the light.",
+      "take": "LL16-L01"
+    },
+    {
+      "id": "LL16-L02",
+      "start": 12.802,
+      "end": 15.227,
+      "text": "A shadow rests beside it.",
+      "take": "LL16-L02"
+    },
+    {
+      "id": "LL16-L03",
+      "start": 16.93,
+      "end": 19.165,
+      "text": "The sun is on this side.",
+      "take": "LL16-L03"
+    },
+    {
+      "id": "LL16-L04",
+      "start": 20.851,
+      "end": 23.355,
+      "text": "The shadow reaches the other way.",
+      "take": "LL16-L04"
+    },
+    {
+      "id": "LL16-L05",
+      "start": 25.067,
+      "end": 27.726,
+      "text": "Across our picture goes the sun.",
+      "take": "LL16-L05"
+    },
+    {
+      "id": "LL16-L06",
+      "start": 30.04,
+      "end": 32.984,
+      "text": "Now the shadow is close to the stone.",
+      "take": "LL16-L06"
+    },
+    {
+      "id": "LL16-L07",
+      "start": 34.682,
+      "end": 36.691,
+      "text": "The light moves on.",
+      "take": "LL16-L07"
+    },
+    {
+      "id": "LL16-L08",
+      "start": 38.37,
+      "end": 40.624,
+      "text": "Look where the shadow goes.",
+      "take": "LL16-L08"
+    },
+    {
+      "id": "LL16-L09",
+      "start": 42.333,
+      "end": 45.627,
+      "text": "A shadow on the other side.",
+      "take": "LL16-L09"
+    },
+    {
+      "id": "LL16-L10",
+      "start": 47.932,
+      "end": 49.95,
+      "text": "The same stone.",
+      "take": "LL16-L10"
+    },
+    {
+      "id": "LL16-END",
+      "start": 55.6,
+      "end": 57.9,
+      "text": "The end.",
+      "take": "LL16-END"
+    }
+  ]
+}

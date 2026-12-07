@@ -13,6 +13,10 @@ import { LL11Stage } from './LL11Stage';
 import { LL12Stage } from './LL12Stage';
 import { LL13Stage } from './LL13Stage';
 import { LL14Stage } from './LL14Stage';
+import { LL15Stage } from './LL15Stage';
+import { LL16Stage } from './LL16Stage';
+import { LL17Stage } from './LL17Stage';
+import { LL18Stage } from './LL18Stage';
 import ll03 from '../data/ll03-timeline.json';
 import ll04 from '../data/ll04-timeline.json';
 import ll05 from '../data/ll05-timeline.json';
@@ -25,6 +29,10 @@ import ll11 from '../data/ll11-timeline.json';
 import ll12 from '../data/ll12-timeline.json';
 import ll13 from '../data/ll13-timeline.json';
 import ll14 from '../data/ll14-timeline.json';
+import ll15 from '../data/ll15-timeline.json';
+import ll16 from '../data/ll16-timeline.json';
+import ll17 from '../data/ll17-timeline.json';
+import ll18 from '../data/ll18-timeline.json';
 
 /** Every remade lesson: its measured timeline and its stage. */
 export const LESSON_REGISTRY: Record<string, { tl: Timeline; Stage: React.FC<StageProps> }> = {
@@ -40,4 +48,8 @@ export const LESSON_REGISTRY: Record<string, { tl: Timeline; Stage: React.FC<Sta
   LL12: { tl: ll12 as unknown as Timeline, Stage: LL12Stage },
   LL13: { tl: ll13 as unknown as Timeline, Stage: LL13Stage },
   LL14: { tl: ll14 as unknown as Timeline, Stage: LL14Stage },
+  LL15: { tl: ll15 as unknown as Timeline, Stage: LL15Stage },
+  LL16: { tl: ll16 as unknown as Timeline, Stage: LL16Stage },
+  LL17: { tl: ll17 as unknown as Timeline, Stage: LL17Stage },
+  LL18: { tl: ll18 as unknown as Timeline, Stage: LL18Stage },
 };

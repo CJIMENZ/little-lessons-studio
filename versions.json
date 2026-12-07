@@ -1215,6 +1215,51 @@
           "drive": "https://drive.google.com/drive/folders/1pOwPdvDCwFMRjgY0ng-wGYTIsjxiGPFd"
         }
       ]
+    },
+    {
+      "id": "ll15",
+      "code": "LL15",
+      "title": "Hat, Scarf, Mitten",
+      "note": "The main lesson page plays v2 in light and dark.",
+      "originalArchive": "https://drive.google.com/file/d/1Ysc6pF1204RZ2GFNg-kFvZ4Sov0ZWXzy/view",
+      "versions": [
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "theme": "light",
+          "date": "2026-12-07",
+          "runtime": "1:00",
+          "status": "Current: plays on the main lesson page",
+          "drive": "https://drive.google.com/drive/folders/1jTna7O551BgjSA2ZkZcJw753HLyyK-M2",
+          "summary": "Find the folded band, the fringe and the place for your thumb. Light screen.",
+          "changes": [
+            "Code-built motion and Gabriella’s teaching narration",
+            "Both themes use the same narration, timing and canonical captions"
+          ],
+          "video": "media/versions/ll15/v2/hat-scarf-mitten-v2-light-720p.mp4",
+          "captions": "media/versions/ll15/v2/hat-scarf-mitten-v2.en.vtt",
+          "poster": "media/versions/ll15/v2/hat-scarf-mitten-v2-light-poster.jpg",
+          "contactSheet": "media/versions/ll15/v2/ll15-v2-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v2",
+          "variantOf": "v2",
+          "theme": "dark",
+          "date": "2026-12-07",
+          "runtime": "1:00",
+          "status": "Current: plays on the main lesson page",
+          "drive": "https://drive.google.com/drive/folders/1jTna7O551BgjSA2ZkZcJw753HLyyK-M2",
+          "summary": "Find the folded band, the fringe and the place for your thumb. Dark screen.",
+          "changes": [
+            "Code-built motion and Gabriella’s teaching narration",
+            "Both themes use the same narration, timing and canonical captions"
+          ],
+          "video": "media/versions/ll15/v2/hat-scarf-mitten-v2-dark-720p.mp4",
+          "captions": "media/versions/ll15/v2/hat-scarf-mitten-v2.en.vtt",
+          "poster": "media/versions/ll15/v2/hat-scarf-mitten-v2-dark-poster.jpg",
+          "contactSheet": "media/versions/ll15/v2/ll15-v2-dark-contact-sheet.jpg"
+        }
+      ]
     }
   ]
 }

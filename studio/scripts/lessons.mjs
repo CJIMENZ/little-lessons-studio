@@ -88,4 +88,28 @@ export const LESSONS = {
     hold: { 1: 0.8, 2: 0.8, 4: 1.4, 5: 0.8, 6: 1.6 },
     sfx: [[2, 1.1, 'tick', -18]],
   },
+  LL15: {
+    title: 'Hat, scarf, mitten', titleChars: ['H', 'S', 'M'], titleColors: ['#5D86A5', '#AC5E50', '#63927D'],
+    endChars: ['H', 'S', 'M'], endColors: ['#5D86A5', '#AC5E50', '#63927D'],
+    words: { 0: ['hat', '#5D86A5'], 1: ['band', '#5D86A5'], 2: ['scarf', '#AC5E50'], 3: ['fringe', '#AC5E50'], 4: ['mitten', '#63927D'], 5: ['thumb', '#63927D'] },
+    hold: { 8: 0.7, 10: 1.2 },
+  },
+  LL16: {
+    title: 'The stone and its shadow', titleChars: ['S'], titleColors: ['#879098'],
+    endChars: ['S'], endColors: ['#879098'],
+    words: { 0: ['stone', '#879098'], 1: ['shadow', '#879098'], 2: ['sun', '#D8A44E'], 7: ['shadow', '#879098'] },
+    hold: { 4: 0.6, 8: 0.6, 9: 1.2 },
+  },
+  LL17: {
+    title: 'Stripe, dot, stripe, dot', titleChars: ['S', 'D'], titleColors: ['#BB7159', '#588D91'],
+    endChars: ['S', 'D'], endColors: ['#BB7159', '#588D91'],
+    words: { 0: ['stripe', '#BB7159'], 1: ['dot', '#588D91'], 5: ['dot', '#588D91'] },
+    hold: { 4: 0.7, 8: 1.2 },
+  },
+  LL18: {
+    title: 'A feather drifts down', titleChars: ['F'], titleColors: ['#B591AE'],
+    endChars: ['F'], endColors: ['#B591AE'],
+    words: { 0: ['feather', '#B591AE'], 1: ['drifts', '#B591AE'], 3: ['stone', '#859399'], 5: ['still', '#B591AE'] },
+    hold: { 1: 0.8, 2: 0.8, 5: 1.2 },
+  },
 };
