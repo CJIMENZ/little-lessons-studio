@@ -122,7 +122,7 @@
           "voice": {
             "wav": "public/audio/ll03-teach/LL03-L05.wav",
             "dur": 1.84,
-            "onset": 0.119,
+            "onset": 0.291,
             "offset": 1.577,
             "atS": 18.763
           }
@@ -230,7 +230,7 @@
           "voice": {
             "wav": "public/audio/ll03-teach/LL03-L11.wav",
             "dur": 1.68,
-            "onset": 0.119,
+            "onset": 0.241,
             "offset": 1.406,
             "atS": 45.692
           }
@@ -290,7 +290,7 @@
       "voice": {
         "wav": "public/audio/ll03-teach/LL03-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.666
       },
@@ -338,7 +338,7 @@
     },
     {
       "id": "LL03-L05",
-      "start": 26.686,
+      "start": 26.858,
       "end": 28.744,
       "text": "And here is blue.",
       "take": "LL03-L05"
@@ -380,14 +380,14 @@
     },
     {
       "id": "LL03-L11",
-      "start": 53.619,
+      "start": 53.741,
       "end": 55.506,
       "text": "You can choose a color.",
       "take": "LL03-L11"
     },
     {
       "id": "LL03-END",
-      "start": 62.433,
+      "start": 63.361,
       "end": 64.733,
       "text": "The end.",
       "take": "LL03-END"

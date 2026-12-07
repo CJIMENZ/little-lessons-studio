@@ -201,7 +201,7 @@
       "voice": {
         "wav": "public/audio/ll20/LL20-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -277,7 +277,7 @@
     },
     {
       "id": "LL20-END",
-      "start": 42.833,
+      "start": 43.761,
       "end": 45.133,
       "text": "The end.",
       "take": "LL20-END"

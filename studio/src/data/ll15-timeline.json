@@ -72,7 +72,7 @@
           "voice": {
             "wav": "public/audio/ll15/LL15-L02.wav",
             "dur": 2.08,
-            "onset": 0.164,
+            "onset": 0.368,
             "offset": 1.775,
             "atS": 4.566
           }
@@ -152,7 +152,7 @@
           "voice": {
             "wav": "public/audio/ll15/LL15-L06.wav",
             "dur": 2.16,
-            "onset": 0.086,
+            "onset": 0.197,
             "offset": 1.852,
             "atS": 18.599
           }
@@ -169,7 +169,7 @@
           "voice": {
             "wav": "public/audio/ll15/LL15-L07.wav",
             "dur": 2.16,
-            "onset": 0.105,
+            "onset": 0.518,
             "offset": 1.875,
             "atS": 22.646
           }
@@ -266,7 +266,7 @@
       "voice": {
         "wav": "public/audio/ll15/LL15-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -293,7 +293,7 @@
     },
     {
       "id": "LL15-L02",
-      "start": 12.197,
+      "start": 12.401,
       "end": 14.408,
       "text": "It has a folded band.",
       "take": "LL15-L02"
@@ -321,14 +321,14 @@
     },
     {
       "id": "LL15-L06",
-      "start": 26.153,
+      "start": 26.264,
       "end": 28.519,
       "text": "A little place for a thumb.",
       "take": "LL15-L06"
     },
     {
       "id": "LL15-L07",
-      "start": 30.205,
+      "start": 30.618,
       "end": 32.575,
       "text": "A hat for a head.",
       "take": "LL15-L07"
@@ -363,7 +363,7 @@
     },
     {
       "id": "LL15-END",
-      "start": 54.2,
+      "start": 55.128,
       "end": 56.5,
       "text": "The end.",
       "take": "LL15-END"

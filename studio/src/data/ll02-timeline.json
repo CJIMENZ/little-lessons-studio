@@ -1746,7 +1746,7 @@
       "voice": {
         "wav": "public/audio/ll02/LL02-END.wav",
         "dur": 3.76,
-        "onset": 0,
+        "onset": 0.335,
         "offset": 3.606,
         "atS": 1.4
       },
@@ -2599,7 +2599,7 @@
     },
     {
       "id": "LL02-END",
-      "start": 192.633,
+      "start": 192.968,
       "end": 196.539,
       "text": "Up to ten, and back to one. The end.",
       "take": "LL02-END"

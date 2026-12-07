@@ -159,7 +159,7 @@
           "voice": {
             "wav": "public/audio/ll14/LL14-L07.wav",
             "dur": 2.32,
-            "onset": 0,
+            "onset": 0.209,
             "offset": 2.024,
             "atS": 28.848
           }
@@ -190,7 +190,7 @@
       "voice": {
         "wav": "public/audio/ll14/LL14-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -252,14 +252,14 @@
     },
     {
       "id": "LL14-L07",
-      "start": 35.833,
+      "start": 36.042,
       "end": 38.457,
       "text": "The puddle is still again.",
       "take": "LL14-L07"
     },
     {
       "id": "LL14-END",
-      "start": 44.533,
+      "start": 45.461,
       "end": 46.833,
       "text": "The end.",
       "take": "LL14-END"

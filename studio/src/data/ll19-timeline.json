@@ -142,7 +142,7 @@
           "voice": {
             "wav": "public/audio/ll19/LL19-L06.wav",
             "dur": 2.48,
-            "onset": 0,
+            "onset": 0.163,
             "offset": 2.313,
             "atS": 20.944
           }
@@ -159,7 +159,7 @@
           "voice": {
             "wav": "public/audio/ll19/LL19-L07.wav",
             "dur": 1.76,
-            "onset": 0,
+            "onset": 0.123,
             "offset": 1.494,
             "atS": 26.257
           }
@@ -221,7 +221,7 @@
       "voice": {
         "wav": "public/audio/ll19/LL19-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -276,14 +276,14 @@
     },
     {
       "id": "LL19-L06",
-      "start": 28.167,
+      "start": 28.33,
       "end": 31.08,
       "text": "These halves are the same size.",
       "take": "LL19-L06"
     },
     {
       "id": "LL19-L07",
-      "start": 33.5,
+      "start": 33.623,
       "end": 35.594,
       "text": "Bring the halves together.",
       "take": "LL19-L07"
@@ -304,7 +304,7 @@
     },
     {
       "id": "LL19-END",
-      "start": 48.667,
+      "start": 49.595,
       "end": 50.967,
       "text": "The end.",
       "take": "LL19-END"

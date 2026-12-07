@@ -68,7 +68,7 @@
           "voice": {
             "wav": "public/audio/ll18/LL18-L02.wav",
             "dur": 1.84,
-            "onset": 0.128,
+            "onset": 0.296,
             "offset": 1.526,
             "atS": 5.209
           }
@@ -105,7 +105,7 @@
           "voice": {
             "wav": "public/audio/ll18/LL18-L04.wav",
             "dur": 1.68,
-            "onset": 0.12,
+            "onset": 0.232,
             "offset": 1.402,
             "atS": 14.761
           }
@@ -122,7 +122,7 @@
           "voice": {
             "wav": "public/audio/ll18/LL18-L05.wav",
             "dur": 1.92,
-            "onset": 0.084,
+            "onset": 0.408,
             "offset": 1.645,
             "atS": 18.379
           }
@@ -167,7 +167,7 @@
       "voice": {
         "wav": "public/audio/ll18/LL18-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -194,7 +194,7 @@
     },
     {
       "id": "LL18-L02",
-      "start": 12.328,
+      "start": 12.496,
       "end": 14.326,
       "text": "It drifts this way.",
       "take": "LL18-L02"
@@ -208,14 +208,14 @@
     },
     {
       "id": "LL18-L04",
-      "start": 21.887,
+      "start": 21.999,
       "end": 23.769,
       "text": "Down by the stone.",
       "take": "LL18-L04"
     },
     {
       "id": "LL18-L05",
-      "start": 25.451,
+      "start": 25.775,
       "end": 27.612,
       "text": "The feather settles.",
       "take": "LL18-L05"
@@ -229,7 +229,7 @@
     },
     {
       "id": "LL18-END",
-      "start": 37.167,
+      "start": 38.095,
       "end": 39.467,
       "text": "The end.",
       "take": "LL18-END"

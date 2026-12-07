@@ -122,7 +122,7 @@
           "voice": {
             "wav": "public/audio/ll09-teach/LL09-L05.wav",
             "dur": 2.4,
-            "onset": 0.114,
+            "onset": 0.182,
             "offset": 2.073,
             "atS": 17.618
           }
@@ -196,7 +196,7 @@
           "voice": {
             "wav": "public/audio/ll09-teach/LL09-L09.wav",
             "dur": 1.52,
-            "onset": 0.09,
+            "onset": 0.358,
             "offset": 1.203,
             "atS": 34.225
           }
@@ -213,7 +213,7 @@
           "voice": {
             "wav": "public/audio/ll09-teach/LL09-L10.wav",
             "dur": 1.52,
-            "onset": 0,
+            "onset": 0.409,
             "offset": 1.266,
             "atS": 38.236
           }
@@ -280,7 +280,7 @@
       "voice": {
         "wav": "public/audio/ll09-teach/LL09-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.666
       },
@@ -328,7 +328,7 @@
     },
     {
       "id": "LL09-L05",
-      "start": 25.381,
+      "start": 25.449,
       "end": 27.94,
       "text": "The block is above the tray.",
       "take": "LL09-L05"
@@ -356,14 +356,14 @@
     },
     {
       "id": "LL09-L09",
-      "start": 41.957,
+      "start": 42.225,
       "end": 43.67,
       "text": "On this side.",
       "take": "LL09-L09"
     },
     {
       "id": "LL09-L10",
-      "start": 45.867,
+      "start": 46.276,
       "end": 47.733,
       "text": "And above it.",
       "take": "LL09-L10"
@@ -377,7 +377,7 @@
     },
     {
       "id": "LL09-END",
-      "start": 58.433,
+      "start": 59.361,
       "end": 60.733,
       "text": "The end.",
       "take": "LL09-END"

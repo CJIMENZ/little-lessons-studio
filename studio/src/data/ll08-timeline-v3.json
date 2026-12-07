@@ -106,7 +106,7 @@
           "voice": {
             "wav": "public/audio/ll08-teach/LL08-L04.wav",
             "dur": 2.24,
-            "onset": 0.104,
+            "onset": 0.208,
             "offset": 2.143,
             "atS": 15.707
           }
@@ -123,7 +123,7 @@
           "voice": {
             "wav": "public/audio/ll08-teach/LL08-L05.wav",
             "dur": 1.52,
-            "onset": 0,
+            "onset": 0.352,
             "offset": 1.234,
             "atS": 21.492
           }
@@ -157,7 +157,7 @@
           "voice": {
             "wav": "public/audio/ll08-teach/LL08-L07.wav",
             "dur": 2.08,
-            "onset": 0.211,
+            "onset": 0.338,
             "offset": 1.964,
             "atS": 32.29
           }
@@ -190,7 +190,7 @@
       "voice": {
         "wav": "public/audio/ll08-teach/LL08-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.666
       },
@@ -231,14 +231,14 @@
     },
     {
       "id": "LL08-L04",
-      "start": 23.204,
+      "start": 23.308,
       "end": 25.843,
       "text": "Now it is over the top.",
       "take": "LL08-L04"
     },
     {
       "id": "LL08-L05",
-      "start": 28.9,
+      "start": 29.252,
       "end": 30.734,
       "text": "On it goes.",
       "take": "LL08-L05"
@@ -252,14 +252,14 @@
     },
     {
       "id": "LL08-L07",
-      "start": 39.911,
+      "start": 40.038,
       "end": 42.264,
       "text": "The hill is still here.",
       "take": "LL08-L07"
     },
     {
       "id": "LL08-END",
-      "start": 49.6,
+      "start": 50.528,
       "end": 51.9,
       "text": "The end.",
       "take": "LL08-END"

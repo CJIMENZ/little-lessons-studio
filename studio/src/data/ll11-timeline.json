@@ -121,7 +121,7 @@
           "voice": {
             "wav": "public/audio/ll11/LL11-L05.wav",
             "dur": 2.24,
-            "onset": 0.166,
+            "onset": 0.298,
             "offset": 1.994,
             "atS": 18.863
           }
@@ -236,7 +236,7 @@
       "voice": {
         "wav": "public/audio/ll11/LL11-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -284,7 +284,7 @@
     },
     {
       "id": "LL11-L05",
-      "start": 26.199,
+      "start": 26.331,
       "end": 28.627,
       "text": "They start down here together.",
       "take": "LL11-L05"
@@ -319,7 +319,7 @@
     },
     {
       "id": "LL11-END",
-      "start": 51.3,
+      "start": 52.228,
       "end": 53.6,
       "text": "The end.",
       "take": "LL11-END"

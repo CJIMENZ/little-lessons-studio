@@ -70,7 +70,7 @@
           "voice": {
             "wav": "public/audio/ll06-teach/LL06-L02.wav",
             "dur": 1.92,
-            "onset": 0,
+            "onset": 0.43,
             "offset": 1.657,
             "atS": 5.799
           }
@@ -285,7 +285,7 @@
       "voice": {
         "wav": "public/audio/ll06-teach/LL06-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.666
       },
@@ -312,7 +312,7 @@
     },
     {
       "id": "LL06-L02",
-      "start": 12.967,
+      "start": 13.397,
       "end": 15.224,
       "text": "Another blue sock.",
       "take": "LL06-L02"
@@ -382,7 +382,7 @@
     },
     {
       "id": "LL06-END",
-      "start": 58.8,
+      "start": 59.728,
       "end": 61.1,
       "text": "The end.",
       "take": "LL06-END"

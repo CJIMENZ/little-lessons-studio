@@ -66,7 +66,7 @@
       "voice": {
         "wav": "public/audio/voice/LL01-AB-03.wav",
         "dur": 2,
-        "onset": 0,
+        "onset": 0.179,
         "offset": 1.737,
         "atS": 1
       },
@@ -127,7 +127,7 @@
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-D.wav",
         "dur": 2.24,
-        "onset": 0.094,
+        "onset": 0.253,
         "offset": 1.992,
         "atS": 1
       },
@@ -678,7 +678,7 @@
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-W.wav",
         "dur": 2.48,
-        "onset": 0,
+        "onset": 0.154,
         "offset": 2.212,
         "atS": 1
       },
@@ -710,7 +710,7 @@
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-X.wav",
         "dur": 2.4,
-        "onset": 0.106,
+        "onset": 0.343,
         "offset": 2.24,
         "atS": 1
       },
@@ -816,7 +816,7 @@
     },
     {
       "id": "LL01-AB-03",
-      "start": 14.7,
+      "start": 14.879,
       "end": 16.787,
       "text": "B is for boy."
     },
@@ -828,7 +828,7 @@
     },
     {
       "id": "LL01-AZ-D",
-      "start": 27.461,
+      "start": 27.62,
       "end": 29.709,
       "text": "D is for a drum."
     },
@@ -942,13 +942,13 @@
     },
     {
       "id": "LL01-AZ-W",
-      "start": 153.1,
+      "start": 153.254,
       "end": 155.662,
       "text": "W is for a wagon."
     },
     {
       "id": "LL01-AZ-X",
-      "start": 160.006,
+      "start": 160.243,
       "end": 162.49,
       "text": "X is for a xylophone."
     },

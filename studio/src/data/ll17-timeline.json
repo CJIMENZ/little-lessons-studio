@@ -22,7 +22,7 @@
       "voice": {
         "wav": "public/audio/ll17/LL17-TITLE.wav",
         "dur": 4.16,
-        "onset": 0.135,
+        "onset": 0.224,
         "offset": 3.867,
         "atS": 1.4
       },
@@ -219,7 +219,7 @@
       "voice": {
         "wav": "public/audio/ll17/LL17-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -232,7 +232,7 @@
   "captions": [
     {
       "id": "LL17-TITLE",
-      "start": 1.535,
+      "start": 1.624,
       "end": 5.667,
       "text": "Little Lessons. Stripe, dot, stripe, dot.",
       "take": "LL17-TITLE"
@@ -302,7 +302,7 @@
     },
     {
       "id": "LL17-END",
-      "start": 48.5,
+      "start": 49.428,
       "end": 50.8,
       "text": "The end.",
       "take": "LL17-END"

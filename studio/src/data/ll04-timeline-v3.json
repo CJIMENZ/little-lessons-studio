@@ -143,7 +143,7 @@
           "voice": {
             "wav": "public/audio/ll04-teach/LL04-L06.wav",
             "dur": 1.52,
-            "onset": 0.083,
+            "onset": 0.212,
             "offset": 1.302,
             "atS": 25.888
           }
@@ -213,7 +213,7 @@
       "voice": {
         "wav": "public/audio/ll04-teach/LL04-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.666
       },
@@ -268,7 +268,7 @@
     },
     {
       "id": "LL04-L06",
-      "start": 33.55,
+      "start": 33.679,
       "end": 35.369,
       "text": "Down it comes.",
       "take": "LL04-L06"
@@ -289,7 +289,7 @@
     },
     {
       "id": "LL04-END",
-      "start": 51.9,
+      "start": 52.828,
       "end": 54.2,
       "text": "The end.",
       "take": "LL04-END"

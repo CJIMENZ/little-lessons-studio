@@ -275,7 +275,7 @@
       "voice": {
         "wav": "public/audio/ll05-teach/LL05-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.666
       },
@@ -372,7 +372,7 @@
     },
     {
       "id": "LL05-END",
-      "start": 69.933,
+      "start": 70.861,
       "end": 72.233,
       "text": "The end.",
       "take": "LL05-END"

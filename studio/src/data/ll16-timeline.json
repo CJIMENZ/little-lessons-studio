@@ -193,7 +193,7 @@
           "voice": {
             "wav": "public/audio/ll16/LL16-L09.wav",
             "dur": 2.88,
-            "onset": 0.1,
+            "onset": 0.908,
             "offset": 2.794,
             "atS": 35.004
           }
@@ -235,7 +235,7 @@
       "voice": {
         "wav": "public/audio/ll16/LL16-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.926,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -311,7 +311,7 @@
     },
     {
       "id": "LL16-L09",
-      "start": 42.333,
+      "start": 43.141,
       "end": 45.627,
       "text": "A shadow on the other side.",
       "take": "LL16-L09"
@@ -325,7 +325,7 @@
     },
     {
       "id": "LL16-END",
-      "start": 55.6,
+      "start": 56.526,
       "end": 57.9,
       "text": "The end.",
       "take": "LL16-END"

@@ -162,7 +162,7 @@
           "voice": {
             "wav": "public/audio/ll07-teach/LL07-L07.wav",
             "dur": 2.4,
-            "onset": 0.117,
+            "onset": 0.509,
             "offset": 2.082,
             "atS": 28.4
           }
@@ -179,7 +179,7 @@
           "voice": {
             "wav": "public/audio/ll07-teach/LL07-L08.wav",
             "dur": 2.08,
-            "onset": 0.163,
+            "onset": 0.272,
             "offset": 1.765,
             "atS": 32.822
           }
@@ -233,7 +233,7 @@
           "voice": {
             "wav": "public/audio/ll07-teach/LL07-L11.wav",
             "dur": 1.76,
-            "onset": 0,
+            "onset": 0.422,
             "offset": 1.55,
             "atS": 46.405
           }
@@ -278,7 +278,7 @@
       "voice": {
         "wav": "public/audio/ll07-teach/LL07-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.666
       },
@@ -340,14 +340,14 @@
     },
     {
       "id": "LL07-L07",
-      "start": 36.384,
+      "start": 36.776,
       "end": 38.949,
       "text": "A bowl and a spoon.",
       "take": "LL07-L07"
     },
     {
       "id": "LL07-L08",
-      "start": 40.863,
+      "start": 40.972,
       "end": 43.065,
       "text": "Which one has this handle?",
       "take": "LL07-L08"
@@ -368,14 +368,14 @@
     },
     {
       "id": "LL07-L11",
-      "start": 54.267,
+      "start": 54.689,
       "end": 56.417,
       "text": "Our place is set.",
       "take": "LL07-L11"
     },
     {
       "id": "LL07-END",
-      "start": 63.1,
+      "start": 64.028,
       "end": 65.4,
       "text": "The end.",
       "take": "LL07-END"

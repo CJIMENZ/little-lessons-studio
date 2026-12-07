@@ -92,7 +92,7 @@
           "voice": {
             "wav": "public/audio/ll13/LL13-L03.wav",
             "dur": 1.44,
-            "onset": 0.116,
+            "onset": 0.499,
             "offset": 1.177,
             "atS": 7.975
           }
@@ -149,7 +149,7 @@
           "voice": {
             "wav": "public/audio/ll13/LL13-L06.wav",
             "dur": 2.32,
-            "onset": 0.084,
+            "onset": 0.429,
             "offset": 2.195,
             "atS": 19.115
           }
@@ -186,7 +186,7 @@
           "voice": {
             "wav": "public/audio/ll13/LL13-L08.wav",
             "dur": 2,
-            "onset": 0.118,
+            "onset": 0.529,
             "offset": 1.702,
             "atS": 27.999
           }
@@ -220,7 +220,7 @@
           "voice": {
             "wav": "public/audio/ll13/LL13-L10.wav",
             "dur": 2.24,
-            "onset": 0,
+            "onset": 0.585,
             "offset": 1.948,
             "atS": 37.623
           }
@@ -265,7 +265,7 @@
       "voice": {
         "wav": "public/audio/ll13/LL13-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -299,7 +299,7 @@
     },
     {
       "id": "LL13-L03",
-      "start": 15.549,
+      "start": 15.932,
       "end": 17.21,
       "text": "A table.",
       "take": "LL13-L03"
@@ -320,7 +320,7 @@
     },
     {
       "id": "LL13-L06",
-      "start": 26.651,
+      "start": 26.996,
       "end": 29.362,
       "text": "A little fringe along the edge.",
       "take": "LL13-L06"
@@ -334,7 +334,7 @@
     },
     {
       "id": "LL13-L08",
-      "start": 35.585,
+      "start": 35.996,
       "end": 37.769,
       "text": "A rug on the floor.",
       "take": "LL13-L08"
@@ -348,14 +348,14 @@
     },
     {
       "id": "LL13-L10",
-      "start": 45.1,
+      "start": 45.685,
       "end": 47.648,
       "text": "A quiet little room.",
       "take": "LL13-L10"
     },
     {
       "id": "LL13-END",
-      "start": 53.7,
+      "start": 54.628,
       "end": 56,
       "text": "The end.",
       "take": "LL13-END"

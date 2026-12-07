@@ -90,7 +90,7 @@
           "voice": {
             "wav": "public/audio/ll10/LL10-L03.wav",
             "dur": 2.08,
-            "onset": 0,
+            "onset": 0.43,
             "offset": 1.771,
             "atS": 9.604
           }
@@ -107,7 +107,7 @@
           "voice": {
             "wav": "public/audio/ll10/LL10-L04.wav",
             "dur": 3.28,
-            "onset": 0.177,
+            "onset": 0.376,
             "offset": 3.105,
             "atS": 13.498
           }
@@ -147,7 +147,7 @@
           "voice": {
             "wav": "public/audio/ll10/LL10-L06.wav",
             "dur": 2,
-            "onset": 0.094,
+            "onset": 0.297,
             "offset": 1.735,
             "atS": 25.395
           }
@@ -214,7 +214,7 @@
       "voice": {
         "wav": "public/audio/ll10/LL10-END.wav",
         "dur": 2.08,
-        "onset": 0,
+        "onset": 0.928,
         "offset": 1.9,
         "atS": 1.4
       },
@@ -248,14 +248,14 @@
     },
     {
       "id": "LL10-L03",
-      "start": 16.6,
+      "start": 17.03,
       "end": 18.971,
       "text": "A leaf lies ahead.",
       "take": "LL10-L03"
     },
     {
       "id": "LL10-L04",
-      "start": 20.677,
+      "start": 20.876,
       "end": 24.205,
       "text": "Slowly, the snail slides along.",
       "take": "LL10-L04"
@@ -269,7 +269,7 @@
     },
     {
       "id": "LL10-L06",
-      "start": 32.494,
+      "start": 32.697,
       "end": 34.735,
       "text": "Past the leaf it goes.",
       "take": "LL10-L06"
@@ -290,7 +290,7 @@
     },
     {
       "id": "LL10-END",
-      "start": 50.033,
+      "start": 50.961,
       "end": 52.333,
       "text": "The end.",
       "take": "LL10-END"
