@@ -1,7 +1,8 @@
 {
   "episode": "LL01",
   "title": "Letters A–Z",
-  "version": "v4",
+  "version": "v5",
+  "delivery": "teaching: [cheerful] [clearly], keyword stressed",
   "voice": {
     "provider": "ElevenLabs",
     "name": "Gabriella - Warm Narrator",
@@ -12,12 +13,12 @@
   "title_card": {
     "id": "LL01-TITLE",
     "text": "Little Lessons. Letters, A to Z.",
-    "take": "assets/voice-takes/LL01-TITLE.mp3"
+    "take": "assets/teach-takes/ll01/LL01-TITLE.mp3"
   },
   "end_card": {
     "id": "LL01-END",
     "text": "From A to Z. The end.",
-    "take": "assets/voice-takes/LL01-END.mp3"
+    "take": "assets/teach-takes/ll01/LL01-END.mp3"
   },
   "cues": [
     {
@@ -28,9 +29,9 @@
       "object": "apple",
       "color": "#B9503C",
       "sfx": null,
-      "wordStart": 2.08,
+      "wordStart": 1.12,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AB-01.mp3"
+      "take": "assets/teach-takes/ll01/LL01-A.mp3"
     },
     {
       "id": "LL01-AB-03",
@@ -40,9 +41,9 @@
       "object": "boy",
       "color": "#3E7F7C",
       "sfx": null,
-      "wordStart": 1.12,
+      "wordStart": 1.2,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AB-03.mp3"
+      "take": "assets/teach-takes/ll01/LL01-B.mp3"
     },
     {
       "id": "LL01-AZ-C",
@@ -52,9 +53,9 @@
       "object": "cat",
       "color": "#C0702E",
       "sfx": null,
-      "wordStart": 2,
+      "wordStart": 1.2,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-C.mp3"
+      "take": "assets/teach-takes/ll01/LL01-C.mp3"
     },
     {
       "id": "LL01-AZ-D",
@@ -64,9 +65,9 @@
       "object": "drum",
       "color": "#B4473A",
       "sfx": "drum",
-      "wordStart": 1.52,
+      "wordStart": 1.44,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-D.mp3"
+      "take": "assets/teach-takes/ll01/LL01-D.mp3"
     },
     {
       "id": "LL01-AZ-E",
@@ -76,9 +77,9 @@
       "object": "egg",
       "color": "#8C6A4A",
       "sfx": null,
-      "wordStart": 2.32,
+      "wordStart": 1.76,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-E.mp3"
+      "take": "assets/teach-takes/ll01/LL01-E.mp3"
     },
     {
       "id": "LL01-AZ-F",
@@ -90,7 +91,7 @@
       "sfx": null,
       "wordStart": 1.44,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-F.mp3"
+      "take": "assets/teach-takes/ll01/LL01-F.mp3"
     },
     {
       "id": "LL01-AZ-G",
@@ -101,8 +102,8 @@
       "color": "#B4473A",
       "sfx": null,
       "wordStart": 1.52,
-      "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-G.mp3"
+      "trimStart": 1.2,
+      "take": "assets/teach-takes/ll01/LL01-G.mp3"
     },
     {
       "id": "LL01-AZ-H",
@@ -112,9 +113,9 @@
       "object": "hat",
       "color": "#3E6F8C",
       "sfx": null,
-      "wordStart": 2.08,
+      "wordStart": 1.52,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-H.mp3"
+      "take": "assets/teach-takes/ll01/LL01-H.mp3"
     },
     {
       "id": "LL01-AZ-I",
@@ -124,9 +125,9 @@
       "object": "igloo",
       "color": "#4C7896",
       "sfx": null,
-      "wordStart": 2.52,
+      "wordStart": 1.44,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-I.mp3"
+      "take": "assets/teach-takes/ll01/LL01-I.mp3"
     },
     {
       "id": "LL01-AZ-J",
@@ -138,7 +139,7 @@
       "sfx": null,
       "wordStart": 1.6,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-J.mp3"
+      "take": "assets/teach-takes/ll01/LL01-J.mp3"
     },
     {
       "id": "LL01-AZ-K",
@@ -148,9 +149,9 @@
       "object": "kite",
       "color": "#B4473A",
       "sfx": null,
-      "wordStart": 2,
+      "wordStart": 1.52,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-K.mp3"
+      "take": "assets/teach-takes/ll01/LL01-K.mp3"
     },
     {
       "id": "LL01-AZ-L",
@@ -160,9 +161,9 @@
       "object": "leaf",
       "color": "#5E8A52",
       "sfx": null,
-      "wordStart": 2.08,
+      "wordStart": 1.36,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-L.mp3"
+      "take": "assets/teach-takes/ll01/LL01-L.mp3"
     },
     {
       "id": "LL01-AZ-M",
@@ -172,9 +173,9 @@
       "object": "moon",
       "color": "#9A7624",
       "sfx": null,
-      "wordStart": 2.16,
+      "wordStart": 1.44,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-M.mp3"
+      "take": "assets/teach-takes/ll01/LL01-M.mp3"
     },
     {
       "id": "LL01-AZ-N",
@@ -184,9 +185,9 @@
       "object": "nest",
       "color": "#7B5442",
       "sfx": null,
-      "wordStart": 2.08,
+      "wordStart": 1.36,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-N.mp3"
+      "take": "assets/teach-takes/ll01/LL01-N.mp3"
     },
     {
       "id": "LL01-AZ-O",
@@ -198,7 +199,7 @@
       "sfx": null,
       "wordStart": 1.52,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-O.mp3"
+      "take": "assets/teach-takes/ll01/LL01-O.mp3"
     },
     {
       "id": "LL01-AZ-P",
@@ -208,9 +209,9 @@
       "object": "pear",
       "color": "#6E8A3E",
       "sfx": null,
-      "wordStart": 2.08,
+      "wordStart": 1.36,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-P.mp3"
+      "take": "assets/teach-takes/ll01/LL01-P.mp3"
     },
     {
       "id": "LL01-AZ-Q",
@@ -220,9 +221,9 @@
       "object": "quilt",
       "color": "#8A5E8C",
       "sfx": null,
-      "wordStart": 1.6,
+      "wordStart": 1.36,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-Q.mp3"
+      "take": "assets/teach-takes/ll01/LL01-Q.mp3"
     },
     {
       "id": "LL01-AZ-R",
@@ -232,9 +233,9 @@
       "object": "rocket",
       "color": "#B4473A",
       "sfx": null,
-      "wordStart": 1.52,
+      "wordStart": 1.44,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-R.mp3"
+      "take": "assets/teach-takes/ll01/LL01-R.mp3"
     },
     {
       "id": "LL01-AZ-S",
@@ -244,9 +245,9 @@
       "object": "star",
       "color": "#A9781E",
       "sfx": null,
-      "wordStart": 2,
+      "wordStart": 1.2,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-S.mp3"
+      "take": "assets/teach-takes/ll01/LL01-S.mp3"
     },
     {
       "id": "LL01-AZ-T",
@@ -256,9 +257,9 @@
       "object": "train",
       "color": "#3E7F7C",
       "sfx": null,
-      "wordStart": 1.92,
+      "wordStart": 1.28,
       "trimStart": 0,
-      "take": "assets/voice-takes-v3/LL01-AZ-T.mp3"
+      "take": "assets/teach-takes/ll01/LL01-T.mp3"
     },
     {
       "id": "LL01-AZ-U",
@@ -268,9 +269,9 @@
       "object": "umbrella",
       "color": "#7E5C8C",
       "sfx": null,
-      "wordStart": 1.52,
+      "wordStart": 1.68,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-U.mp3"
+      "take": "assets/teach-takes/ll01/LL01-U.mp3"
     },
     {
       "id": "LL01-AZ-V",
@@ -280,9 +281,9 @@
       "object": "vase",
       "color": "#3E7F7C",
       "sfx": null,
-      "wordStart": 1.52,
+      "wordStart": 1.6,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-V.mp3"
+      "take": "assets/teach-takes/ll01/LL01-V.mp3"
     },
     {
       "id": "LL01-AZ-W",
@@ -292,9 +293,9 @@
       "object": "wagon",
       "color": "#B4473A",
       "sfx": null,
-      "wordStart": 1.52,
+      "wordStart": 1.6,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-W.mp3"
+      "take": "assets/teach-takes/ll01/LL01-W.mp3"
     },
     {
       "id": "LL01-AZ-X",
@@ -304,9 +305,9 @@
       "object": "xylophone",
       "color": "#4C7896",
       "sfx": "xylophone",
-      "wordStart": 1.36,
+      "wordStart": 1.44,
       "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-X.mp3"
+      "take": "assets/teach-takes/ll01/LL01-X.mp3"
     },
     {
       "id": "LL01-AZ-Y",
@@ -316,9 +317,9 @@
       "object": "yarn",
       "color": "#B9503C",
       "sfx": null,
-      "wordStart": 1.2,
-      "trimStart": 0,
-      "take": "assets/voice-takes/LL01-AZ-Y.mp3"
+      "wordStart": 1.24,
+      "trimStart": 1,
+      "take": "assets/teach-takes/ll01/LL01-Y.mp3"
     },
     {
       "id": "LL01-AZ-Z",
@@ -328,9 +329,9 @@
       "object": "zipper",
       "color": "#3E7F7C",
       "sfx": null,
-      "wordStart": 1.76,
-      "trimStart": 1.2,
-      "take": "assets/voice-takes-v3/LL01-AZ-Z.mp3"
+      "wordStart": 1.44,
+      "trimStart": 0,
+      "take": "assets/teach-takes/ll01/LL01-Z.mp3"
     }
   ]
 }

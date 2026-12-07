@@ -1,0 +1,364 @@
+{
+  "episode": "LL13",
+  "slug": "chair-table-rug",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1781,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL13-TITLE",
+      "text": "Little Lessons. Chair, table, rug.",
+      "chars": [
+        "C",
+        "T",
+        "R"
+      ],
+      "colors": [
+        "#4F8F8C",
+        "#D9A23A",
+        "#C8553D"
+      ],
+      "title": "Chair, table, rug",
+      "voice": {
+        "wav": "public/audio/ll13/LL13-TITLE.wav",
+        "dur": 3.92,
+        "onset": 0.137,
+        "offset": 3.756,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 7.47,
+      "durF": 224,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL13-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL13-L01",
+          "text": "A chair.",
+          "word": {
+            "text": "chair",
+            "color": "#4F8F8C"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.4,
+          "endS": 4.1,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L01.wav",
+            "dur": 1.28,
+            "onset": 0.213,
+            "offset": 1.013,
+            "atS": 1.387
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL13-L02",
+          "text": "Here is the seat.",
+          "word": {
+            "text": "seat",
+            "color": "#4F8F8C"
+          },
+          "startS": 4.1,
+          "speakS": 4.7,
+          "doneS": 5.791,
+          "endS": 7.491,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L02.wav",
+            "dur": 1.44,
+            "onset": 0.121,
+            "offset": 1.212,
+            "atS": 4.579
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL13-L03",
+          "text": "A table.",
+          "word": {
+            "text": "table",
+            "color": "#D9A23A"
+          },
+          "startS": 7.491,
+          "speakS": 8.091,
+          "doneS": 9.152,
+          "endS": 10.852,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L03.wav",
+            "dur": 1.44,
+            "onset": 0.116,
+            "offset": 1.177,
+            "atS": 7.975
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL13-L04",
+          "text": "Here is its flat top.",
+          "word": null,
+          "startS": 10.852,
+          "speakS": 11.452,
+          "doneS": 13.007,
+          "endS": 14.707,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L04.wav",
+            "dur": 1.76,
+            "onset": 0.115,
+            "offset": 1.67,
+            "atS": 11.337
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL13-L05",
+          "text": "A rug.",
+          "word": {
+            "text": "rug",
+            "color": "#C8553D"
+          },
+          "startS": 14.707,
+          "speakS": 15.307,
+          "doneS": 16.899,
+          "endS": 18.599,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L05.wav",
+            "dur": 2.08,
+            "onset": 0.187,
+            "offset": 1.779,
+            "atS": 15.12
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL13-L06",
+          "text": "A little fringe along the edge.",
+          "word": {
+            "text": "fringe",
+            "color": "#C8553D"
+          },
+          "startS": 18.599,
+          "speakS": 19.199,
+          "doneS": 21.31,
+          "endS": 23.01,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L06.wav",
+            "dur": 2.32,
+            "onset": 0.084,
+            "offset": 2.195,
+            "atS": 19.115
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL13-L07",
+          "text": "A chair beside a table.",
+          "word": {
+            "text": "beside",
+            "color": "#4F8F8C"
+          },
+          "startS": 23.01,
+          "speakS": 23.61,
+          "doneS": 25.217,
+          "endS": 27.517,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L07.wav",
+            "dur": 2,
+            "onset": 0.101,
+            "offset": 1.708,
+            "atS": 23.509
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL13-L08",
+          "text": "A rug on the floor.",
+          "word": null,
+          "startS": 27.517,
+          "speakS": 28.117,
+          "doneS": 29.701,
+          "endS": 32.001,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L08.wav",
+            "dur": 2,
+            "onset": 0.118,
+            "offset": 1.702,
+            "atS": 27.999
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL13-L09",
+          "text": "Chair, table, rug.",
+          "word": null,
+          "startS": 32.001,
+          "speakS": 32.601,
+          "doneS": 34.723,
+          "endS": 37.023,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L09.wav",
+            "dur": 2.4,
+            "onset": 0.098,
+            "offset": 2.22,
+            "atS": 32.503
+          }
+        },
+        {
+          "i": 9,
+          "id": "LL13-L10",
+          "text": "A quiet little room.",
+          "word": null,
+          "startS": 37.023,
+          "speakS": 37.623,
+          "doneS": 39.571,
+          "endS": 42.871,
+          "voice": {
+            "wav": "public/audio/ll13/LL13-L10.wav",
+            "dur": 2.24,
+            "onset": 0,
+            "offset": 1.948,
+            "atS": 37.623
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -17,
+          "atS": 1.6
+        },
+        {
+          "name": "tick",
+          "gainDb": -17,
+          "atS": 8.091
+        },
+        {
+          "name": "tick",
+          "gainDb": -17,
+          "atS": 15.307
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 44.821,
+      "durF": 1345,
+      "absStartF": 224
+    },
+    {
+      "kind": "end",
+      "id": "LL13-END",
+      "text": "The end.",
+      "chars": [
+        "C",
+        "T",
+        "R"
+      ],
+      "colors": [
+        "#4F8F8C",
+        "#D9A23A",
+        "#C8553D"
+      ],
+      "voice": {
+        "wav": "public/audio/ll13/LL13-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1569
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL13-TITLE",
+      "start": 1.537,
+      "end": 5.556,
+      "text": "Little Lessons. Chair, table, rug.",
+      "take": "LL13-TITLE"
+    },
+    {
+      "id": "LL13-L01",
+      "start": 9.08,
+      "end": 10.48,
+      "text": "A chair.",
+      "take": "LL13-L01"
+    },
+    {
+      "id": "LL13-L02",
+      "start": 12.154,
+      "end": 13.845,
+      "text": "Here is the seat.",
+      "take": "LL13-L02"
+    },
+    {
+      "id": "LL13-L03",
+      "start": 15.549,
+      "end": 17.21,
+      "text": "A table.",
+      "take": "LL13-L03"
+    },
+    {
+      "id": "LL13-L04",
+      "start": 18.915,
+      "end": 21.07,
+      "text": "Here is its flat top.",
+      "take": "LL13-L04"
+    },
+    {
+      "id": "LL13-L05",
+      "start": 22.787,
+      "end": 24.979,
+      "text": "A rug.",
+      "take": "LL13-L05"
+    },
+    {
+      "id": "LL13-L06",
+      "start": 26.651,
+      "end": 29.362,
+      "text": "A little fringe along the edge.",
+      "take": "LL13-L06"
+    },
+    {
+      "id": "LL13-L07",
+      "start": 31.068,
+      "end": 33.275,
+      "text": "A chair beside a table.",
+      "take": "LL13-L07"
+    },
+    {
+      "id": "LL13-L08",
+      "start": 35.585,
+      "end": 37.769,
+      "text": "A rug on the floor.",
+      "take": "LL13-L08"
+    },
+    {
+      "id": "LL13-L09",
+      "start": 40.065,
+      "end": 42.787,
+      "text": "Chair, table, rug.",
+      "take": "LL13-L09"
+    },
+    {
+      "id": "LL13-L10",
+      "start": 45.1,
+      "end": 47.648,
+      "text": "A quiet little room.",
+      "take": "LL13-L10"
+    },
+    {
+      "id": "LL13-END",
+      "start": 53.7,
+      "end": 56,
+      "text": "The end.",
+      "take": "LL13-END"
+    }
+  ]
+}

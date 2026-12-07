@@ -9,6 +9,9 @@ import { LESSONS } from './lessons.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const EP = process.argv[2];
+// TEACH=1: the "teaching" delivery (Dec 7): takes from assets/<ep>-takes-teach/ and the shared teaching "The end."
+const TEACHD = process.env.TEACH === '1';
+const VERSION = process.env.VERSION ?? 'v2';
 const ep = EP.toLowerCase();
 const doc = JSON.parse(readFileSync(`${root}/series/scripts.json`, 'utf8')).episodes.find((e) => e.code === EP);
 const cfg = LESSONS[EP];
@@ -34,8 +37,9 @@ function prep(id, src) {
 }
 
 const LEAD = 0.6, HOLD = 1.7, START = 1.0, TAIL = 1.4, EXIT = 0.55;
-const title = prep(`${EP}-TITLE`, `assets/${ep}-takes/${EP}-TITLE.mp3`);
-const end = prep(`${EP}-END`, 'assets/shared-takes/THE-END.mp3');
+const TK = TEACHD ? `${ep}-takes-teach` : `${ep}-takes`;
+const title = prep(`${EP}-TITLE`, `assets/${TK}/${EP}-TITLE.mp3`);
+const end = prep(`${EP}-END`, TEACHD ? 'assets/shared-takes/THE-END-teach.mp3' : 'assets/shared-takes/THE-END.mp3');
 const scenes = [];
 scenes.push({ kind: 'title', id: `${EP}-TITLE`, text: `Little Lessons. ${cfg.title}.`, chars: cfg.titleChars, colors: cfg.titleColors, title: cfg.title, voice: { ...title, atS: 1.4 }, exitS: EXIT, durS: +(1.4 + title.dur + 1.6 + EXIT).toFixed(3) });
 
@@ -44,7 +48,7 @@ scenes.push({ kind: 'title', id: `${EP}-TITLE`, text: `Little Lessons. ${cfg.tit
 let t = START;
 const lines = doc.cues.map((text, i) => {
   const id = `${EP}-L${String(i + 1).padStart(2, '0')}`;
-  const v = prep(id, `assets/${ep}-takes/${id}.mp3`);
+  const v = prep(id, `assets/${TK}/${id}.mp3`);
   const startS = t, speakS = t + LEAD, atS = speakS - v.onset, doneS = atS + v.offset;
   t = doneS + HOLD + (cfg.hold?.[i] ?? 0);
   const w = cfg.words?.[i];
@@ -72,6 +76,6 @@ for (let i = 0; i < captions.length - 1; i++) if (captions[i].end > captions[i +
 const spoken = captions.filter((c) => /-L\d\d$/.test(c.id)).map((c) => c.text);
 if (JSON.stringify(spoken) !== JSON.stringify(doc.cues)) throw new Error('caption ledger does not match canonical cues');
 mkdirSync(`${root}/out`, { recursive: true });
-writeFileSync(`${root}/out/${doc.slug}-v2.en.vtt`, 'WEBVTT\n\n' + captions.map((c) => `${fmt(c.start)} --> ${fmt(c.end)}\n${c.text}\n`).join('\n'));
-writeFileSync(`${root}/src/data/${ep}-timeline.json`, JSON.stringify({ episode: EP, slug: doc.slug, version: 'v2', fps: FPS, totalF, scenes, captions }, null, 2) + '\n');
+writeFileSync(`${root}/out/${doc.slug}-${VERSION}.en.vtt`, 'WEBVTT\n\n' + captions.map((c) => `${fmt(c.start)} --> ${fmt(c.end)}\n${c.text}\n`).join('\n'));
+writeFileSync(`${root}/src/data/${ep}-timeline.json`, JSON.stringify({ episode: EP, slug: doc.slug, version: VERSION, delivery: TEACHD ? 'teaching' : 'warm slow', fps: FPS, totalF, scenes, captions }, null, 2) + '\n');
 console.log(EP, 'lines', lines.length, 'cues', captions.length, 'total', (totalF / FPS).toFixed(1), 's');

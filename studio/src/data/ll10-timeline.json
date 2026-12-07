@@ -1,0 +1,299 @@
+{
+  "episode": "LL10",
+  "slug": "a-snail-passes-a-leaf",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1671,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL10-TITLE",
+      "text": "Little Lessons. A snail passes a leaf.",
+      "chars": [
+        "S",
+        "L"
+      ],
+      "colors": [
+        "#B98259",
+        "#6E9A5A"
+      ],
+      "title": "A snail passes a leaf",
+      "voice": {
+        "wav": "public/audio/ll10/LL10-TITLE.wav",
+        "dur": 3.44,
+        "onset": 0.128,
+        "offset": 3.326,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 6.99,
+      "durF": 210,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL10-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL10-L01",
+          "text": "A snail.",
+          "word": {
+            "text": "snail",
+            "color": "#B98259"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 3.223,
+          "endS": 4.923,
+          "voice": {
+            "wav": "public/audio/ll10/LL10-L01.wav",
+            "dur": 2.08,
+            "onset": 0.18,
+            "offset": 1.803,
+            "atS": 1.42
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL10-L02",
+          "text": "There is a curl on its shell.",
+          "word": {
+            "text": "curl",
+            "color": "#B98259"
+          },
+          "startS": 4.923,
+          "speakS": 5.523,
+          "doneS": 7.304,
+          "endS": 9.004,
+          "voice": {
+            "wav": "public/audio/ll10/LL10-L02.wav",
+            "dur": 2.16,
+            "onset": 0.091,
+            "offset": 1.872,
+            "atS": 5.432
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL10-L03",
+          "text": "A leaf lies ahead.",
+          "word": {
+            "text": "leaf",
+            "color": "#6E9A5A"
+          },
+          "startS": 9.004,
+          "speakS": 9.604,
+          "doneS": 11.375,
+          "endS": 13.075,
+          "voice": {
+            "wav": "public/audio/ll10/LL10-L03.wav",
+            "dur": 2.08,
+            "onset": 0,
+            "offset": 1.771,
+            "atS": 9.604
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL10-L04",
+          "text": "Slowly, the snail slides along.",
+          "word": null,
+          "startS": 13.075,
+          "speakS": 13.675,
+          "doneS": 16.603,
+          "endS": 19.903,
+          "voice": {
+            "wav": "public/audio/ll10/LL10-L04.wav",
+            "dur": 3.28,
+            "onset": 0.177,
+            "offset": 3.105,
+            "atS": 13.498
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL10-L05",
+          "text": "Here it is, beside the leaf.",
+          "word": {
+            "text": "beside",
+            "color": "#B98259"
+          },
+          "startS": 19.903,
+          "speakS": 20.503,
+          "doneS": 22.389,
+          "endS": 24.889,
+          "voice": {
+            "wav": "public/audio/ll10/LL10-L05.wav",
+            "dur": 2.16,
+            "onset": 0.121,
+            "offset": 2.007,
+            "atS": 20.382
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL10-L06",
+          "text": "Past the leaf it goes.",
+          "word": {
+            "text": "past",
+            "color": "#B98259"
+          },
+          "startS": 24.889,
+          "speakS": 25.489,
+          "doneS": 27.13,
+          "endS": 30.23,
+          "voice": {
+            "wav": "public/audio/ll10/LL10-L06.wav",
+            "dur": 2,
+            "onset": 0.094,
+            "offset": 1.735,
+            "atS": 25.395
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL10-L07",
+          "text": "The leaf stays here.",
+          "word": null,
+          "startS": 30.23,
+          "speakS": 30.83,
+          "doneS": 32.118,
+          "endS": 33.818,
+          "voice": {
+            "wav": "public/audio/ll10/LL10-L07.wav",
+            "dur": 1.68,
+            "onset": 0.108,
+            "offset": 1.396,
+            "atS": 30.722
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL10-L08",
+          "text": "The snail is on the other side.",
+          "word": null,
+          "startS": 33.818,
+          "speakS": 34.418,
+          "doneS": 36.567,
+          "endS": 39.667,
+          "voice": {
+            "wav": "public/audio/ll10/LL10-L08.wav",
+            "dur": 2.56,
+            "onset": 0.112,
+            "offset": 2.261,
+            "atS": 34.306
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -17,
+          "atS": 9.604
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 41.617,
+      "durF": 1249,
+      "absStartF": 210
+    },
+    {
+      "kind": "end",
+      "id": "LL10-END",
+      "text": "The end.",
+      "chars": [
+        "S",
+        "L"
+      ],
+      "colors": [
+        "#B98259",
+        "#6E9A5A"
+      ],
+      "voice": {
+        "wav": "public/audio/ll10/LL10-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1459
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL10-TITLE",
+      "start": 1.528,
+      "end": 5.126,
+      "text": "Little Lessons. A snail passes a leaf.",
+      "take": "LL10-TITLE"
+    },
+    {
+      "id": "LL10-L01",
+      "start": 8.613,
+      "end": 10.836,
+      "text": "A snail.",
+      "take": "LL10-L01"
+    },
+    {
+      "id": "LL10-L02",
+      "start": 12.524,
+      "end": 14.905,
+      "text": "There is a curl on its shell.",
+      "take": "LL10-L02"
+    },
+    {
+      "id": "LL10-L03",
+      "start": 16.6,
+      "end": 18.971,
+      "text": "A leaf lies ahead.",
+      "take": "LL10-L03"
+    },
+    {
+      "id": "LL10-L04",
+      "start": 20.677,
+      "end": 24.205,
+      "text": "Slowly, the snail slides along.",
+      "take": "LL10-L04"
+    },
+    {
+      "id": "LL10-L05",
+      "start": 27.488,
+      "end": 29.974,
+      "text": "Here it is, beside the leaf.",
+      "take": "LL10-L05"
+    },
+    {
+      "id": "LL10-L06",
+      "start": 32.494,
+      "end": 34.735,
+      "text": "Past the leaf it goes.",
+      "take": "LL10-L06"
+    },
+    {
+      "id": "LL10-L07",
+      "start": 37.841,
+      "end": 39.729,
+      "text": "The leaf stays here.",
+      "take": "LL10-L07"
+    },
+    {
+      "id": "LL10-L08",
+      "start": 41.412,
+      "end": 44.161,
+      "text": "The snail is on the other side.",
+      "take": "LL10-L08"
+    },
+    {
+      "id": "LL10-END",
+      "start": 50.033,
+      "end": 52.333,
+      "text": "The end.",
+      "take": "LL10-END"
+    }
+  ]
+}

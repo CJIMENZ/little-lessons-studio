@@ -1,0 +1,328 @@
+{
+  "episode": "LL11",
+  "slug": "tall-and-short-towers",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1709,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL11-TITLE",
+      "text": "Little Lessons. Tall and short towers.",
+      "chars": [
+        "T",
+        "S"
+      ],
+      "colors": [
+        "#4F8F8C",
+        "#C8553D"
+      ],
+      "title": "Tall and short towers",
+      "voice": {
+        "wav": "public/audio/ll11/LL11-TITLE.wav",
+        "dur": 3.6,
+        "onset": 0.125,
+        "offset": 3.437,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 7.15,
+      "durF": 215,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL11-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL11-L01",
+          "text": "Here is a short tower.",
+          "word": {
+            "text": "short",
+            "color": "#C8553D"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 3.115,
+          "endS": 5.415,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L01.wav",
+            "dur": 1.92,
+            "onset": 0.115,
+            "offset": 1.63,
+            "atS": 1.485
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL11-L02",
+          "text": "Here is a tall tower.",
+          "word": {
+            "text": "tall",
+            "color": "#4F8F8C"
+          },
+          "startS": 5.415,
+          "speakS": 6.015,
+          "doneS": 7.931,
+          "endS": 10.831,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L02.wav",
+            "dur": 2.16,
+            "onset": 0.122,
+            "offset": 2.038,
+            "atS": 5.893
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL11-L03",
+          "text": "Short on this side.",
+          "word": null,
+          "startS": 10.831,
+          "speakS": 11.431,
+          "doneS": 13.13,
+          "endS": 14.83,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L03.wav",
+            "dur": 2.08,
+            "onset": 0.177,
+            "offset": 1.876,
+            "atS": 11.254
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL11-L04",
+          "text": "Tall on this side.",
+          "word": null,
+          "startS": 14.83,
+          "speakS": 15.43,
+          "doneS": 16.729,
+          "endS": 18.429,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L04.wav",
+            "dur": 1.76,
+            "onset": 0.183,
+            "offset": 1.482,
+            "atS": 15.247
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL11-L05",
+          "text": "They start down here together.",
+          "word": null,
+          "startS": 18.429,
+          "speakS": 19.029,
+          "doneS": 20.857,
+          "endS": 22.557,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L05.wav",
+            "dur": 2.24,
+            "onset": 0.166,
+            "offset": 1.994,
+            "atS": 18.863
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL11-L06",
+          "text": "This top reaches higher.",
+          "word": {
+            "text": "higher",
+            "color": "#4F8F8C"
+          },
+          "startS": 22.557,
+          "speakS": 23.157,
+          "doneS": 24.957,
+          "endS": 26.657,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L06.wav",
+            "dur": 2.16,
+            "onset": 0.098,
+            "offset": 1.898,
+            "atS": 23.059
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL11-L07",
+          "text": "Where is the tall one now?",
+          "word": null,
+          "startS": 26.657,
+          "speakS": 27.257,
+          "doneS": 28.975,
+          "endS": 32.275,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L07.wav",
+            "dur": 2.08,
+            "onset": 0.089,
+            "offset": 1.807,
+            "atS": 27.168
+          }
+        },
+        {
+          "i": 7,
+          "id": "LL11-L08",
+          "text": "Tall on the left.",
+          "word": {
+            "text": "left",
+            "color": "#4F8F8C"
+          },
+          "startS": 32.275,
+          "speakS": 32.875,
+          "doneS": 34.103,
+          "endS": 35.803,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L08.wav",
+            "dur": 1.68,
+            "onset": 0.183,
+            "offset": 1.411,
+            "atS": 32.692
+          }
+        },
+        {
+          "i": 8,
+          "id": "LL11-L09",
+          "text": "Short on the right.",
+          "word": {
+            "text": "right",
+            "color": "#C8553D"
+          },
+          "startS": 35.803,
+          "speakS": 36.403,
+          "doneS": 37.693,
+          "endS": 40.793,
+          "voice": {
+            "wav": "public/audio/ll11/LL11-L09.wav",
+            "dur": 1.6,
+            "onset": 0.112,
+            "offset": 1.402,
+            "atS": 36.291
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -17,
+          "atS": 1.6
+        },
+        {
+          "name": "tick",
+          "gainDb": -17,
+          "atS": 6.015
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 42.743,
+      "durF": 1282,
+      "absStartF": 215
+    },
+    {
+      "kind": "end",
+      "id": "LL11-END",
+      "text": "The end.",
+      "chars": [
+        "T",
+        "S"
+      ],
+      "colors": [
+        "#4F8F8C",
+        "#C8553D"
+      ],
+      "voice": {
+        "wav": "public/audio/ll11/LL11-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1497
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL11-TITLE",
+      "start": 1.525,
+      "end": 5.237,
+      "text": "Little Lessons. Tall and short towers.",
+      "take": "LL11-TITLE"
+    },
+    {
+      "id": "LL11-L01",
+      "start": 8.782,
+      "end": 10.897,
+      "text": "Here is a short tower.",
+      "take": "LL11-L01"
+    },
+    {
+      "id": "LL11-L02",
+      "start": 13.189,
+      "end": 15.705,
+      "text": "Here is a tall tower.",
+      "take": "LL11-L02"
+    },
+    {
+      "id": "LL11-L03",
+      "start": 18.61,
+      "end": 20.909,
+      "text": "Short on this side.",
+      "take": "LL11-L03"
+    },
+    {
+      "id": "LL11-L04",
+      "start": 22.583,
+      "end": 24.482,
+      "text": "Tall on this side.",
+      "take": "LL11-L04"
+    },
+    {
+      "id": "LL11-L05",
+      "start": 26.199,
+      "end": 28.627,
+      "text": "They start down here together.",
+      "take": "LL11-L05"
+    },
+    {
+      "id": "LL11-L06",
+      "start": 30.331,
+      "end": 32.731,
+      "text": "This top reaches higher.",
+      "take": "LL11-L06"
+    },
+    {
+      "id": "LL11-L07",
+      "start": 34.422,
+      "end": 36.74,
+      "text": "Where is the tall one now?",
+      "take": "LL11-L07"
+    },
+    {
+      "id": "LL11-L08",
+      "start": 40.05,
+      "end": 41.878,
+      "text": "Tall on the left.",
+      "take": "LL11-L08"
+    },
+    {
+      "id": "LL11-L09",
+      "start": 43.579,
+      "end": 45.469,
+      "text": "Short on the right.",
+      "take": "LL11-L09"
+    },
+    {
+      "id": "LL11-END",
+      "start": 51.3,
+      "end": 53.6,
+      "text": "The end.",
+      "take": "LL11-END"
+    }
+  ]
+}

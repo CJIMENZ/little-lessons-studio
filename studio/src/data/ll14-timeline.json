@@ -1,0 +1,268 @@
+{
+  "episode": "LL14",
+  "slug": "a-raindrop-makes-a-ring",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1506,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL14-TITLE",
+      "text": "Little Lessons. A raindrop makes a ring.",
+      "chars": [
+        "R"
+      ],
+      "colors": [
+        "#5B7FA6"
+      ],
+      "title": "A raindrop makes a ring",
+      "voice": {
+        "wav": "public/audio/ll14/LL14-TITLE.wav",
+        "dur": 3.44,
+        "onset": 0.124,
+        "offset": 3.266,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 6.99,
+      "durF": 210,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL14-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL14-L01",
+          "text": "A puddle.",
+          "word": {
+            "text": "puddle",
+            "color": "#5B7FA6"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 2.238,
+          "endS": 3.938,
+          "voice": {
+            "wav": "public/audio/ll14/LL14-L01.wav",
+            "dur": 1.36,
+            "onset": 0.447,
+            "offset": 1.085,
+            "atS": 1.153
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL14-L02",
+          "text": "Its surface is still.",
+          "word": null,
+          "startS": 3.938,
+          "speakS": 4.538,
+          "doneS": 6.113,
+          "endS": 8.613,
+          "voice": {
+            "wav": "public/audio/ll14/LL14-L02.wav",
+            "dur": 2,
+            "onset": 0.12,
+            "offset": 1.695,
+            "atS": 4.418
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL14-L03",
+          "text": "A raindrop comes down.",
+          "word": {
+            "text": "raindrop",
+            "color": "#5B7FA6"
+          },
+          "startS": 8.613,
+          "speakS": 9.213,
+          "doneS": 10.696,
+          "endS": 13.196,
+          "voice": {
+            "wav": "public/audio/ll14/LL14-L03.wav",
+            "dur": 2,
+            "onset": 0.18,
+            "offset": 1.663,
+            "atS": 9.033
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL14-L04",
+          "text": "Where it landed, a little ring.",
+          "word": {
+            "text": "ring",
+            "color": "#5B7FA6"
+          },
+          "startS": 13.196,
+          "speakS": 13.796,
+          "doneS": 16.23,
+          "endS": 17.93,
+          "voice": {
+            "wav": "public/audio/ll14/LL14-L04.wav",
+            "dur": 2.8,
+            "onset": 0.083,
+            "offset": 2.517,
+            "atS": 13.713
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL14-L05",
+          "text": "The ring spreads wider.",
+          "word": {
+            "text": "wider",
+            "color": "#5B7FA6"
+          },
+          "startS": 17.93,
+          "speakS": 18.53,
+          "doneS": 20.508,
+          "endS": 23.608,
+          "voice": {
+            "wav": "public/audio/ll14/LL14-L05.wav",
+            "dur": 2.24,
+            "onset": 0,
+            "offset": 1.978,
+            "atS": 18.53
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL14-L06",
+          "text": "The ring is gone.",
+          "word": null,
+          "startS": 23.608,
+          "speakS": 24.208,
+          "doneS": 25.748,
+          "endS": 28.248,
+          "voice": {
+            "wav": "public/audio/ll14/LL14-L06.wav",
+            "dur": 1.84,
+            "onset": 0,
+            "offset": 1.54,
+            "atS": 24.208
+          }
+        },
+        {
+          "i": 6,
+          "id": "LL14-L07",
+          "text": "The puddle is still again.",
+          "word": null,
+          "startS": 28.248,
+          "speakS": 28.848,
+          "doneS": 30.872,
+          "endS": 34.172,
+          "voice": {
+            "wav": "public/audio/ll14/LL14-L07.wav",
+            "dur": 2.32,
+            "onset": 0,
+            "offset": 2.024,
+            "atS": 28.848
+          }
+        }
+      ],
+      "sfxList": [
+        {
+          "name": "tick",
+          "gainDb": -18,
+          "atS": 10.313
+        }
+      ],
+      "exitS": 0.55,
+      "durS": 36.122,
+      "durF": 1084,
+      "absStartF": 210
+    },
+    {
+      "kind": "end",
+      "id": "LL14-END",
+      "text": "The end.",
+      "chars": [
+        "R"
+      ],
+      "colors": [
+        "#5B7FA6"
+      ],
+      "voice": {
+        "wav": "public/audio/ll14/LL14-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1294
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL14-TITLE",
+      "start": 1.524,
+      "end": 5.066,
+      "text": "Little Lessons. A raindrop makes a ring.",
+      "take": "LL14-TITLE"
+    },
+    {
+      "id": "LL14-L01",
+      "start": 8.614,
+      "end": 9.852,
+      "text": "A puddle.",
+      "take": "LL14-L01"
+    },
+    {
+      "id": "LL14-L02",
+      "start": 11.553,
+      "end": 13.728,
+      "text": "Its surface is still.",
+      "take": "LL14-L02"
+    },
+    {
+      "id": "LL14-L03",
+      "start": 16.213,
+      "end": 18.296,
+      "text": "A raindrop comes down.",
+      "take": "LL14-L03"
+    },
+    {
+      "id": "LL14-L04",
+      "start": 20.783,
+      "end": 23.817,
+      "text": "Where it landed, a little ring.",
+      "take": "LL14-L04"
+    },
+    {
+      "id": "LL14-L05",
+      "start": 25.533,
+      "end": 28.111,
+      "text": "The ring spreads wider.",
+      "take": "LL14-L05"
+    },
+    {
+      "id": "LL14-L06",
+      "start": 31.2,
+      "end": 33.34,
+      "text": "The ring is gone.",
+      "take": "LL14-L06"
+    },
+    {
+      "id": "LL14-L07",
+      "start": 35.833,
+      "end": 38.457,
+      "text": "The puddle is still again.",
+      "take": "LL14-L07"
+    },
+    {
+      "id": "LL14-END",
+      "start": 44.533,
+      "end": 46.833,
+      "text": "The end.",
+      "take": "LL14-END"
+    }
+  ]
+}

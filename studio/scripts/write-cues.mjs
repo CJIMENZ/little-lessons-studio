@@ -1,6 +1,6 @@
 // Authoring source for LL01 v2. Text and order follow the v1 captions exactly.
 // wordStart = start (s) of the object word inside its ElevenLabs take (from the take's alignment data).
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync } from 'node:fs';
 // v4 (Dec 6, owner): exactly one scene and one narrated cue per letter, A–Z in order.
 // The second A (alligator) and second B (banana) scenes from v1–v3 are removed with their snap/bite sounds.
 const rows = [
@@ -41,17 +41,27 @@ const V3 = {
 };
 // Local trims (seconds cut from the start of a take): the v3 Z take opens with a soft sigh before the letter.
 const TRIM = { 'LL01-AZ-Z': 1.2 };
-const cues = rows.map(([id, letter, word, text, object, color, wordStart, sfx]) => ({
+// v5 (Dec 7, owner): "less sleepy, more like teaching". Same Gabriella voice, new delivery "[cheerful] [clearly] X is for a WORD."
+// (object word stressed), one take per letter in assets/teach-takes/ll01/. wordStart = keyword start from each take's alignment.
+const TEACH = process.env.TEACH === '1';
+const TW = TEACH ? JSON.parse(readFileSync(new URL('../assets/teach-takes/ll01/wordstarts.json', import.meta.url), 'utf8')) : null;
+const TEACH_TRIM = { G: 1.2, Y: 1.0 }; // breath / soft laugh before the letter
+const cues = TEACH ? rows.map(([id, letter, word, text, object, color, , sfx]) => ({
+  id, letter, word, text, object, color, sfx: sfx ?? null,
+  wordStart: +(TW[letter] - (TEACH_TRIM[letter] ?? 0)).toFixed(3),
+  trimStart: TEACH_TRIM[letter] ?? 0,
+  take: `assets/teach-takes/ll01/LL01-${letter}.mp3`,
+})) : rows.map(([id, letter, word, text, object, color, wordStart, sfx]) => ({
   id, letter, word, text, object, color, sfx: sfx ?? null,
   wordStart: +((V3[id] ?? wordStart) - (TRIM[id] ?? 0)).toFixed(3),
   trimStart: TRIM[id] ?? 0,
   take: V3[id] !== undefined ? `assets/voice-takes-v3/${id}.mp3` : `assets/voice-takes/${id}.mp3`,
 }));
 const doc = {
-  episode: 'LL01', title: 'Letters A–Z', version: 'v4',
+  episode: 'LL01', title: 'Letters A–Z', version: TEACH ? 'v5' : 'v4', delivery: TEACH ? 'teaching: [cheerful] [clearly], keyword stressed' : 'warm slow',
   voice: { provider: 'ElevenLabs', name: 'Gabriella - Warm Narrator', voice_id: 'vYcEaGsdNl4URUaHv1FH', model: 'eleven_v4', flow_id: 'Pai39O2670zOhSNuEN5R' },
-  title_card: { id: 'LL01-TITLE', text: 'Little Lessons. Letters, A to Z.', take: 'assets/voice-takes/LL01-TITLE.mp3' },
-  end_card: { id: 'LL01-END', text: 'From A to Z. The end.', take: 'assets/voice-takes/LL01-END.mp3' },
+  title_card: { id: 'LL01-TITLE', text: 'Little Lessons. Letters, A to Z.', take: TEACH ? 'assets/teach-takes/ll01/LL01-TITLE.mp3' : 'assets/voice-takes/LL01-TITLE.mp3' },
+  end_card: { id: 'LL01-END', text: 'From A to Z. The end.', take: TEACH ? 'assets/teach-takes/ll01/LL01-END.mp3' : 'assets/voice-takes/LL01-END.mp3' },
   cues,
 };
 writeFileSync(new URL('../src/data/cues.json', import.meta.url), JSON.stringify(doc, null, 2) + '\n');

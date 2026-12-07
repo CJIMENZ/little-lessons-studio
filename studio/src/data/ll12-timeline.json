@@ -1,0 +1,238 @@
+{
+  "episode": "LL12",
+  "slug": "a-line-through-a-leaf",
+  "version": "v2",
+  "delivery": "teaching",
+  "fps": 30,
+  "totalF": 1378,
+  "scenes": [
+    {
+      "kind": "title",
+      "id": "LL12-TITLE",
+      "text": "Little Lessons. A line through a leaf.",
+      "chars": [
+        "L"
+      ],
+      "colors": [
+        "#6E9A5A"
+      ],
+      "title": "A line through a leaf",
+      "voice": {
+        "wav": "public/audio/ll12/LL12-TITLE.wav",
+        "dur": 3.2,
+        "onset": 0.125,
+        "offset": 3.079,
+        "atS": 1.4
+      },
+      "exitS": 0.55,
+      "durS": 6.75,
+      "durF": 203,
+      "absStartF": 0
+    },
+    {
+      "kind": "stage",
+      "id": "LL12-STAGE",
+      "lines": [
+        {
+          "i": 0,
+          "id": "LL12-L01",
+          "text": "One green leaf.",
+          "word": {
+            "text": "leaf",
+            "color": "#6E9A5A"
+          },
+          "startS": 1,
+          "speakS": 1.6,
+          "doneS": 3.01,
+          "endS": 4.71,
+          "voice": {
+            "wav": "public/audio/ll12/LL12-L01.wav",
+            "dur": 1.76,
+            "onset": 0.202,
+            "offset": 1.612,
+            "atS": 1.398
+          }
+        },
+        {
+          "i": 1,
+          "id": "LL12-L02",
+          "text": "A little stem at this end.",
+          "word": {
+            "text": "stem",
+            "color": "#8C6A4A"
+          },
+          "startS": 4.71,
+          "speakS": 5.31,
+          "doneS": 7.341,
+          "endS": 9.041,
+          "voice": {
+            "wav": "public/audio/ll12/LL12-L02.wav",
+            "dur": 2.32,
+            "onset": 0,
+            "offset": 2.031,
+            "atS": 5.31
+          }
+        },
+        {
+          "i": 2,
+          "id": "LL12-L03",
+          "text": "A line runs up the middle.",
+          "word": {
+            "text": "line",
+            "color": "#6E9A5A"
+          },
+          "startS": 9.041,
+          "speakS": 9.641,
+          "doneS": 11.429,
+          "endS": 14.129,
+          "voice": {
+            "wav": "public/audio/ll12/LL12-L03.wav",
+            "dur": 2.16,
+            "onset": 0.116,
+            "offset": 1.904,
+            "atS": 9.525
+          }
+        },
+        {
+          "i": 3,
+          "id": "LL12-L04",
+          "text": "Smaller lines meet the long one.",
+          "word": null,
+          "startS": 14.129,
+          "speakS": 14.729,
+          "doneS": 16.709,
+          "endS": 19.809,
+          "voice": {
+            "wav": "public/audio/ll12/LL12-L04.wav",
+            "dur": 2.24,
+            "onset": 0.105,
+            "offset": 2.085,
+            "atS": 14.624
+          }
+        },
+        {
+          "i": 4,
+          "id": "LL12-L05",
+          "text": "From the stem to the tip.",
+          "word": {
+            "text": "tip",
+            "color": "#6E9A5A"
+          },
+          "startS": 19.809,
+          "speakS": 20.409,
+          "doneS": 22.136,
+          "endS": 25.036,
+          "voice": {
+            "wav": "public/audio/ll12/LL12-L05.wav",
+            "dur": 2.08,
+            "onset": 0.087,
+            "offset": 1.814,
+            "atS": 20.322
+          }
+        },
+        {
+          "i": 5,
+          "id": "LL12-L06",
+          "text": "One green leaf.",
+          "word": null,
+          "startS": 25.036,
+          "speakS": 25.636,
+          "doneS": 27.046,
+          "endS": 30.146,
+          "voice": {
+            "wav": "public/audio/ll12/LL12-L06.wav",
+            "dur": 1.76,
+            "onset": 0.202,
+            "offset": 1.612,
+            "atS": 25.434
+          }
+        }
+      ],
+      "sfxList": [],
+      "exitS": 0.55,
+      "durS": 32.096,
+      "durF": 963,
+      "absStartF": 203
+    },
+    {
+      "kind": "end",
+      "id": "LL12-END",
+      "text": "The end.",
+      "chars": [
+        "L"
+      ],
+      "colors": [
+        "#6E9A5A"
+      ],
+      "voice": {
+        "wav": "public/audio/ll12/LL12-END.wav",
+        "dur": 2.08,
+        "onset": 0,
+        "offset": 1.9,
+        "atS": 1.4
+      },
+      "exitS": 0,
+      "durS": 7.08,
+      "durF": 212,
+      "absStartF": 1166
+    }
+  ],
+  "captions": [
+    {
+      "id": "LL12-TITLE",
+      "start": 1.525,
+      "end": 4.879,
+      "text": "Little Lessons. A line through a leaf.",
+      "take": "LL12-TITLE"
+    },
+    {
+      "id": "LL12-L01",
+      "start": 8.369,
+      "end": 10.379,
+      "text": "One green leaf.",
+      "take": "LL12-L01"
+    },
+    {
+      "id": "LL12-L02",
+      "start": 12.067,
+      "end": 14.698,
+      "text": "A little stem at this end.",
+      "take": "LL12-L02"
+    },
+    {
+      "id": "LL12-L03",
+      "start": 16.416,
+      "end": 18.804,
+      "text": "A line runs up the middle.",
+      "take": "LL12-L03"
+    },
+    {
+      "id": "LL12-L04",
+      "start": 21.505,
+      "end": 24.085,
+      "text": "Smaller lines meet the long one.",
+      "take": "LL12-L04"
+    },
+    {
+      "id": "LL12-L05",
+      "start": 27.187,
+      "end": 29.514,
+      "text": "From the stem to the tip.",
+      "take": "LL12-L05"
+    },
+    {
+      "id": "LL12-L06",
+      "start": 32.402,
+      "end": 34.412,
+      "text": "One green leaf.",
+      "take": "LL12-L06"
+    },
+    {
+      "id": "LL12-END",
+      "start": 40.267,
+      "end": 42.567,
+      "text": "The end.",
+      "take": "LL12-END"
+    }
+  ]
+}
