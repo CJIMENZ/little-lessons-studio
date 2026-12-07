@@ -191,7 +191,8 @@
           "summary": "Count up to ten and back with Gabriella’s teaching delivery. Light screen.",
           "changes": [
             "The same 119 lesson lines and two cards, with fresh narration and captions aligned to the counts",
-            "The counting motion uses the new cue timings. Both themes share one audio master."
+            "The counting motion uses the new cue timings. Both themes share one audio master.",
+            "Corrected Dec 7: a short laugh before \"Five stars\", \"Seven leaves\" and \"Nine eggs\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll02/v3/count-up-and-back-v3-light-720p.mp4",
           "poster": "media/versions/ll02/v3/count-up-and-back-v3-light-poster.jpg",
@@ -209,7 +210,8 @@
           "summary": "Count up to ten and back with Gabriella’s teaching delivery. Dark screen.",
           "changes": [
             "The same 119 lesson lines and two cards, with fresh narration and captions aligned to the counts",
-            "The counting motion uses the new cue timings. Both themes share one audio master."
+            "The counting motion uses the new cue timings. Both themes share one audio master.",
+            "Corrected Dec 7: a short laugh before \"Five stars\", \"Seven leaves\" and \"Nine eggs\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll02/v3/count-up-and-back-v3-dark-720p.mp4",
           "poster": "media/versions/ll02/v3/count-up-and-back-v3-dark-poster.jpg",
@@ -380,7 +382,8 @@
           "changes": [
             "Owner change (Dec 7): less sleepy, more like teaching. Same Gabriella voice, every line re-recorded with a brighter, clearer delivery and the key word stressed",
             "Audio-only revision: the picture is exactly v2; each new line starts at the same moment as before, so the calm holds and motion are unchanged",
-            "Captions re-timed to the new recordings; one sound master for both screens"
+            "Captions re-timed to the new recordings; one sound master for both screens",
+            "Corrected Dec 7: a short laugh before \"A butterfly on a flower\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll04/v3/butterfly-visits-a-flower-v3-light-720p.mp4",
           "poster": "media/versions/ll04/v3/butterfly-visits-a-flower-v3-light-poster.jpg",
@@ -397,7 +400,8 @@
           "theme": "dark",
           "summary": "The same v3 on the warm dark screen.",
           "changes": [
-            "Theme variant of v3: identical timing, audio and captions"
+            "Theme variant of v3: identical timing, audio and captions",
+            "Corrected Dec 7: a short laugh before \"A butterfly on a flower\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll04/v3/butterfly-visits-a-flower-v3-dark-720p.mp4",
           "poster": "media/versions/ll04/v3/butterfly-visits-a-flower-v3-dark-poster.jpg",
@@ -1126,7 +1130,8 @@
             "Same lesson and wording as v1: all 10 lines, verbatim and in order",
             "Code-built 3D stage: the seat, the flat top and the fringe glow in turn; the chair moves beside the table and the rug slides under them",
             "New teaching narrator delivery (ElevenLabs, Gabriella): warm, clear, medium pace, one recording per line",
-            "Light and dark screens with identical timing, sound and captions"
+            "Light and dark screens with identical timing, sound and captions",
+            "Corrected Dec 7: a short breath before \"A rug\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll13/v2/chair-table-rug-v2-light-720p.mp4",
           "poster": "media/versions/ll13/v2/chair-table-rug-v2-light-poster.jpg",
@@ -1143,7 +1148,8 @@
           "theme": "dark",
           "summary": "The same v2 on the warm dark screen.",
           "changes": [
-            "Theme variant of v2: identical timing, audio and captions"
+            "Theme variant of v2: identical timing, audio and captions",
+            "Corrected Dec 7: a short breath before \"A rug\" removed; words and picture unchanged"
           ],
           "video": "media/versions/ll13/v2/chair-table-rug-v2-dark-720p.mp4",
           "poster": "media/versions/ll13/v2/chair-table-rug-v2-dark-poster.jpg",
