@@ -5,14 +5,50 @@
       "id": "ll01",
       "code": "LL01",
       "title": "Letters A–Z",
-      "note": "The main lesson page plays v5 (light screen, with a dark-screen choice). Every earlier cut stays here to compare.",
+      "note": "The main lesson page plays v6 (light screen, with a dark-screen choice). Every earlier cut stays here to compare.",
       "versions": [
+        {
+          "id": "v6",
+          "variantOf": "v6",
+          "date": "2026-12-07",
+          "runtime": "3:07",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll01/v6/letters-a-z-v6.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1ZEyKoa9eGWMmfJ7mNvANu8Z_Q9ABTnvN",
+          "theme": "light",
+          "summary": "Clean narration: the same lesson with the stray chuckles and laughs taken out of the narrator's lines. Light screen.",
+          "changes": [
+            "Owner correction (Dec 7): removed a short incidental chuckle/laugh before 3 line(s): LL01-AB-03, LL01-AZ-D, LL01-AZ-W",
+            "Only the extra sounds are silenced (short fades); every word, the picture, the timing and the repeat pauses are unchanged; captions start on the first word",
+            "One cleaned sound master for both screens"
+          ],
+          "video": "media/versions/ll01/v6/letters-a-z-v6-light-720p.mp4",
+          "poster": "media/versions/ll01/v6/letters-a-z-v6-light-poster.jpg",
+          "contactSheet": "media/versions/ll01/v6/ll01-v6-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v6",
+          "variantOf": "v6",
+          "date": "2026-12-07",
+          "runtime": "3:07",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll01/v6/letters-a-z-v6.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1ZEyKoa9eGWMmfJ7mNvANu8Z_Q9ABTnvN",
+          "theme": "dark",
+          "summary": "The same v6 on the warm dark screen.",
+          "changes": [
+            "Theme variant of v6: identical timing, audio and captions"
+          ],
+          "video": "media/versions/ll01/v6/letters-a-z-v6-dark-720p.mp4",
+          "poster": "media/versions/ll01/v6/letters-a-z-v6-dark-poster.jpg",
+          "contactSheet": "media/versions/ll01/v6/ll01-v6-dark-contact-sheet.jpg"
+        },
         {
           "id": "v5",
           "variantOf": "v5",
           "date": "2026-12-07",
           "runtime": "3:07",
-          "status": "Current: plays on the main lesson page",
+          "status": "Earlier cut, kept to compare",
           "captions": "media/versions/ll01/v5/letters-a-z-v5.en.vtt",
           "drive": "https://drive.google.com/drive/folders/1SYSu0UGNqnhfupqO89zSWOVPG_kuQgku",
           "theme": "light",
@@ -20,7 +56,8 @@
           "changes": [
             "Owner change (Dec 7): less sleepy, more like teaching. Same Gabriella voice, re-recorded with a brighter, clearer delivery and the picture word stressed (“B is for BOY”)",
             "Medium pace with a shorter lead-in; the calm hold after each letter stays so a child can repeat it",
-            "Scenes re-timed to the new lines (3:07, was 3:16); same look and gentle motion; captions re-timed; one sound master for both screens"
+            "Scenes re-timed to the new lines (3:07, was 3:16); same look and gentle motion; captions re-timed; one sound master for both screens",
+            "Known issue: the narrator has a stray chuckle before some lines; fixed in v6"
           ],
           "video": "media/versions/ll01/v5/letters-a-z-v5-light-720p.mp4",
           "poster": "media/versions/ll01/v5/letters-a-z-v5-light-poster.jpg",
@@ -31,13 +68,14 @@
           "variantOf": "v5",
           "date": "2026-12-07",
           "runtime": "3:07",
-          "status": "Current: plays on the main lesson page",
+          "status": "Earlier cut, kept to compare",
           "captions": "media/versions/ll01/v5/letters-a-z-v5.en.vtt",
           "drive": "https://drive.google.com/drive/folders/1SYSu0UGNqnhfupqO89zSWOVPG_kuQgku",
           "theme": "dark",
           "summary": "The same v5 on the warm dark screen.",
           "changes": [
-            "Theme variant of v5: identical timing, audio and captions"
+            "Theme variant of v5: identical timing, audio and captions",
+            "Known issue: the narrator has a stray chuckle before some lines; fixed in v6"
           ],
           "video": "media/versions/ll01/v5/letters-a-z-v5-dark-720p.mp4",
           "poster": "media/versions/ll01/v5/letters-a-z-v5-dark-poster.jpg",
