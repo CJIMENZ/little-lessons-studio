@@ -710,7 +710,7 @@
       "voice": {
         "wav": "public/audio/voice/LL01-AZ-X.wav",
         "dur": 2.4,
-        "onset": 0.343,
+        "onset": 0.106,
         "offset": 2.24,
         "atS": 1
       },
@@ -948,7 +948,7 @@
     },
     {
       "id": "LL01-AZ-X",
-      "start": 160.243,
+      "start": 160.237,
       "end": 162.49,
       "text": "X is for a xylophone."
     },
