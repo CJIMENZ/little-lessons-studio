@@ -177,14 +177,50 @@
       "id": "ll02",
       "code": "LL02",
       "title": "Count up and back",
-      "note": "The main lesson page plays v2 (light screen, with a dark-screen choice).",
+      "note": "The main lesson page plays the teaching-voice v3 in light and dark.",
       "versions": [
+        {
+          "id": "v3",
+          "variantOf": "v3",
+          "date": "2026-12-07",
+          "runtime": "3:20",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll02/v3/count-up-and-back-v3.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1wM1_BPXndzKTDkGbPR6hVirt80kUba7-",
+          "theme": "light",
+          "summary": "Count up to ten and back with Gabriella’s teaching delivery. Light screen.",
+          "changes": [
+            "The same 119 lesson lines and two cards, with fresh narration and captions aligned to the counts",
+            "The counting motion uses the new cue timings. Both themes share one audio master."
+          ],
+          "video": "media/versions/ll02/v3/count-up-and-back-v3-light-720p.mp4",
+          "poster": "media/versions/ll02/v3/count-up-and-back-v3-light-poster.jpg",
+          "contactSheet": "media/versions/ll02/v3/ll02-v3-light-contact-sheet.jpg"
+        },
+        {
+          "id": "v3",
+          "variantOf": "v3",
+          "date": "2026-12-07",
+          "runtime": "3:20",
+          "status": "Current: plays on the main lesson page",
+          "captions": "media/versions/ll02/v3/count-up-and-back-v3.en.vtt",
+          "drive": "https://drive.google.com/drive/folders/1wM1_BPXndzKTDkGbPR6hVirt80kUba7-",
+          "theme": "dark",
+          "summary": "Count up to ten and back with Gabriella’s teaching delivery. Dark screen.",
+          "changes": [
+            "The same 119 lesson lines and two cards, with fresh narration and captions aligned to the counts",
+            "The counting motion uses the new cue timings. Both themes share one audio master."
+          ],
+          "video": "media/versions/ll02/v3/count-up-and-back-v3-dark-720p.mp4",
+          "poster": "media/versions/ll02/v3/count-up-and-back-v3-dark-poster.jpg",
+          "contactSheet": "media/versions/ll02/v3/ll02-v3-dark-contact-sheet.jpg"
+        },
         {
           "id": "v2",
           "variantOf": "v2",
           "date": "2026-12-06",
           "runtime": "3:33",
-          "status": "Current: plays on the main lesson page",
+          "status": "Earlier render",
           "captions": "media/versions/ll02/v2/count-up-and-back-v2.en.vtt",
           "drive": "https://drive.google.com/drive/folders/1njeu6pb0kWB7S8IsblBxuYUDWeI7_ysA",
           "theme": "light",
@@ -204,7 +240,7 @@
           "variantOf": "v2",
           "date": "2026-12-06",
           "runtime": "3:33",
-          "status": "Current: plays on the main lesson page",
+          "status": "Earlier render",
           "captions": "media/versions/ll02/v2/count-up-and-back-v2.en.vtt",
           "drive": "https://drive.google.com/drive/folders/1njeu6pb0kWB7S8IsblBxuYUDWeI7_ysA",
           "theme": "dark",
