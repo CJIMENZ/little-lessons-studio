@@ -5,10 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6eddf">
   <meta name="description" content="Quiet, illustrated videos for practicing letters, counting, colors, shapes, and everyday words.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; font-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com; font-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Little Lessons</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="player.js" defer></script>
 </head>
 <body>
   <main>
@@ -20,525 +19,45 @@
       <img src="media/cover.webp" width="563" height="300" alt="">
     </header>
 
-    <section class="library" aria-label="Lessons">
+    <section class="library feature" aria-label="Lessons">
       <article class="lesson">
         <header>
-          <h2 id="letters">Letters A–Z</h2>
-          <span class="runtime">3:07</span>
+          <h2 id="all-lessons">Little Lessons: all twenty lessons</h2>
+          <span class="runtime">about 24 minutes</span>
         </header>
         <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll01/v6/letters-a-z-v6-light-poster.jpg" aria-labelledby="letters"
-            data-light-src="media/versions/ll01/v6/letters-a-z-v6-light-720p.mp4" data-light-poster="media/versions/ll01/v6/letters-a-z-v6-light-poster.jpg"
-            data-dark-src="media/versions/ll01/v6/letters-a-z-v6-dark-720p.mp4" data-dark-poster="media/versions/ll01/v6/letters-a-z-v6-dark-poster.jpg">
-            <source src="media/versions/ll01/v6/letters-a-z-v6-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll01/v6/letters-a-z-v6.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll01/v6/letters-a-z-v6-light-720p.mp4">Open Letters A–Z</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Letters A–Z" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
+          <!-- YOUTUBE_ID_TBD: replace with the real YouTube video ID after upload (two places in this file). -->
+          <iframe width="1280" height="720" loading="lazy" allowfullscreen
+            src="https://www.youtube-nocookie.com/embed/YOUTUBE_ID_TBD?rel=0"
+            title="Little Lessons: all twenty lessons"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen"></iframe>
         </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Letters A–Z">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Say each letter and name its picture, from apple to zipper.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="counting">Count up and back</h2>
-          <span class="runtime">3:20</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll02/v4/count-up-and-back-v4-light-poster.jpg" aria-labelledby="counting"
-            data-light-src="media/versions/ll02/v4/count-up-and-back-v4-light-720p.mp4" data-light-poster="media/versions/ll02/v4/count-up-and-back-v4-light-poster.jpg"
-            data-dark-src="media/versions/ll02/v4/count-up-and-back-v4-dark-720p.mp4" data-dark-poster="media/versions/ll02/v4/count-up-and-back-v4-dark-poster.jpg">
-            <source src="media/versions/ll02/v4/count-up-and-back-v4-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll02/v4/count-up-and-back-v4.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll02/v4/count-up-and-back-v4-light-720p.mp4">Open Count up and back</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Count up and back" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Count up and back">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Count to ten and back to one. Point to each picture as you count.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="red-yellow-blue-cloths">Red, Yellow, Blue Cloths</h2>
-          <span class="runtime">1:07</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll03/v4/red-yellow-blue-cloths-v4-light-poster.jpg" aria-labelledby="red-yellow-blue-cloths"
-            data-light-src="media/versions/ll03/v4/red-yellow-blue-cloths-v4-light-720p.mp4" data-light-poster="media/versions/ll03/v4/red-yellow-blue-cloths-v4-light-poster.jpg"
-            data-dark-src="media/versions/ll03/v4/red-yellow-blue-cloths-v4-dark-720p.mp4" data-dark-poster="media/versions/ll03/v4/red-yellow-blue-cloths-v4-dark-poster.jpg">
-            <source src="media/versions/ll03/v4/red-yellow-blue-cloths-v4-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll03/v4/red-yellow-blue-cloths-v4.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll03/v4/red-yellow-blue-cloths-v4-light-720p.mp4">Open Red, Yellow, Blue Cloths</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Red, Yellow, Blue Cloths" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Red, Yellow, Blue Cloths">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Name red, yellow, and blue as three cloths change places.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="butterfly-visits-a-flower">A Butterfly Visits a Flower</h2>
-          <span class="runtime">0:57</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll04/v4/butterfly-visits-a-flower-v4-light-poster.jpg" aria-labelledby="butterfly-visits-a-flower"
-            data-light-src="media/versions/ll04/v4/butterfly-visits-a-flower-v4-light-720p.mp4" data-light-poster="media/versions/ll04/v4/butterfly-visits-a-flower-v4-light-poster.jpg"
-            data-dark-src="media/versions/ll04/v4/butterfly-visits-a-flower-v4-dark-720p.mp4" data-dark-poster="media/versions/ll04/v4/butterfly-visits-a-flower-v4-dark-poster.jpg">
-            <source src="media/versions/ll04/v4/butterfly-visits-a-flower-v4-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll04/v4/butterfly-visits-a-flower-v4.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll04/v4/butterfly-visits-a-flower-v4-light-720p.mp4">Open A Butterfly Visits a Flower</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play A Butterfly Visits a Flower" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for A Butterfly Visits a Flower">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Follow a butterfly as it floats down and settles on a flower.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="circle-square-triangle">Circle, Square, Triangle</h2>
-          <span class="runtime">1:15</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll05/v4/circle-square-triangle-v4-light-poster.jpg" aria-labelledby="circle-square-triangle"
-            data-light-src="media/versions/ll05/v4/circle-square-triangle-v4-light-720p.mp4" data-light-poster="media/versions/ll05/v4/circle-square-triangle-v4-light-poster.jpg"
-            data-dark-src="media/versions/ll05/v4/circle-square-triangle-v4-dark-720p.mp4" data-dark-poster="media/versions/ll05/v4/circle-square-triangle-v4-dark-poster.jpg">
-            <source src="media/versions/ll05/v4/circle-square-triangle-v4-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll05/v4/circle-square-triangle-v4.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll05/v4/circle-square-triangle-v4-light-720p.mp4">Open Circle, Square, Triangle</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Circle, Square, Triangle" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Circle, Square, Triangle">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Trace a circle, a square, and a triangle and look for their corners.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="two-socks-make-a-pair">Two Socks Make a Pair</h2>
-          <span class="runtime">1:04</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll06/v4/two-socks-make-a-pair-v4-light-poster.jpg" aria-labelledby="two-socks-make-a-pair"
-            data-light-src="media/versions/ll06/v4/two-socks-make-a-pair-v4-light-720p.mp4" data-light-poster="media/versions/ll06/v4/two-socks-make-a-pair-v4-light-poster.jpg"
-            data-dark-src="media/versions/ll06/v4/two-socks-make-a-pair-v4-dark-720p.mp4" data-dark-poster="media/versions/ll06/v4/two-socks-make-a-pair-v4-dark-poster.jpg">
-            <source src="media/versions/ll06/v4/two-socks-make-a-pair-v4-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll06/v4/two-socks-make-a-pair-v4.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll06/v4/two-socks-make-a-pair-v4-light-720p.mp4">Open Two Socks Make a Pair</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Two Socks Make a Pair" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Two Socks Make a Pair">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Put two socks together to make a pair. Can you count both pairs?</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="cup-bowl-spoon">Cup, Bowl, Spoon</h2>
-          <span class="runtime">1:08</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll07/v4/cup-bowl-spoon-v4-light-poster.jpg" aria-labelledby="cup-bowl-spoon"
-            data-light-src="media/versions/ll07/v4/cup-bowl-spoon-v4-light-720p.mp4" data-light-poster="media/versions/ll07/v4/cup-bowl-spoon-v4-light-poster.jpg"
-            data-dark-src="media/versions/ll07/v4/cup-bowl-spoon-v4-dark-720p.mp4" data-dark-poster="media/versions/ll07/v4/cup-bowl-spoon-v4-dark-poster.jpg">
-            <source src="media/versions/ll07/v4/cup-bowl-spoon-v4-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll07/v4/cup-bowl-spoon-v4.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll07/v4/cup-bowl-spoon-v4-light-720p.mp4">Open Cup, Bowl, Spoon</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Cup, Bowl, Spoon" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Cup, Bowl, Spoon">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Find the cup, bowl, and spoon and look at their shapes.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="cloud-crosses-the-hill">A Cloud Crosses the Hill</h2>
-          <span class="runtime">0:54</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll08/v4/cloud-crosses-the-hill-v4-light-poster.jpg" aria-labelledby="cloud-crosses-the-hill"
-            data-light-src="media/versions/ll08/v4/cloud-crosses-the-hill-v4-light-720p.mp4" data-light-poster="media/versions/ll08/v4/cloud-crosses-the-hill-v4-light-poster.jpg"
-            data-dark-src="media/versions/ll08/v4/cloud-crosses-the-hill-v4-dark-720p.mp4" data-dark-poster="media/versions/ll08/v4/cloud-crosses-the-hill-v4-dark-poster.jpg">
-            <source src="media/versions/ll08/v4/cloud-crosses-the-hill-v4-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll08/v4/cloud-crosses-the-hill-v4.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll08/v4/cloud-crosses-the-hill-v4-light-720p.mp4">Open A Cloud Crosses the Hill</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play A Cloud Crosses the Hill" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for A Cloud Crosses the Hill">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Follow a cloud as it drifts over a green hill.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="in-beside-above">In, Beside, Above</h2>
-          <span class="runtime">1:03</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll09/v4/in-beside-above-v4-light-poster.jpg" aria-labelledby="in-beside-above"
-            data-light-src="media/versions/ll09/v4/in-beside-above-v4-light-720p.mp4" data-light-poster="media/versions/ll09/v4/in-beside-above-v4-light-poster.jpg"
-            data-dark-src="media/versions/ll09/v4/in-beside-above-v4-dark-720p.mp4" data-dark-poster="media/versions/ll09/v4/in-beside-above-v4-dark-poster.jpg">
-            <source src="media/versions/ll09/v4/in-beside-above-v4-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll09/v4/in-beside-above-v4.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll09/v4/in-beside-above-v4-light-720p.mp4">Open In, Beside, Above</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play In, Beside, Above" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for In, Beside, Above">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Find the block in the tray, beside it, and above it.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="a-snail-passes-a-leaf">A Snail Passes a Leaf</h2>
-          <span class="runtime">0:56</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-poster.jpg" aria-labelledby="a-snail-passes-a-leaf"
-            data-light-src="media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-720p.mp4" data-light-poster="media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll10/v3/a-snail-passes-a-leaf-v3-dark-720p.mp4" data-dark-poster="media/versions/ll10/v3/a-snail-passes-a-leaf-v3-dark-poster.jpg">
-            <source src="media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll10/v3/a-snail-passes-a-leaf-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-720p.mp4">Open A Snail Passes a Leaf</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play A Snail Passes a Leaf" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for A Snail Passes a Leaf">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Watch a slow snail pass a resting leaf. The leaf stays; the snail moves on.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="tall-and-short-towers">Tall and Short Towers</h2>
-          <span class="runtime">0:57</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll11/v3/tall-and-short-towers-v3-light-poster.jpg" aria-labelledby="tall-and-short-towers"
-            data-light-src="media/versions/ll11/v3/tall-and-short-towers-v3-light-720p.mp4" data-light-poster="media/versions/ll11/v3/tall-and-short-towers-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll11/v3/tall-and-short-towers-v3-dark-720p.mp4" data-dark-poster="media/versions/ll11/v3/tall-and-short-towers-v3-dark-poster.jpg">
-            <source src="media/versions/ll11/v3/tall-and-short-towers-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll11/v3/tall-and-short-towers-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll11/v3/tall-and-short-towers-v3-light-720p.mp4">Open Tall and Short Towers</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Tall and Short Towers" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Tall and Short Towers">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Compare two towers that share the same baseline. Which one reaches higher?</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="a-line-through-a-leaf">A Line Through a Leaf</h2>
-          <span class="runtime">0:46</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll12/v3/a-line-through-a-leaf-v3-light-poster.jpg" aria-labelledby="a-line-through-a-leaf"
-            data-light-src="media/versions/ll12/v3/a-line-through-a-leaf-v3-light-720p.mp4" data-light-poster="media/versions/ll12/v3/a-line-through-a-leaf-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll12/v3/a-line-through-a-leaf-v3-dark-720p.mp4" data-dark-poster="media/versions/ll12/v3/a-line-through-a-leaf-v3-dark-poster.jpg">
-            <source src="media/versions/ll12/v3/a-line-through-a-leaf-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll12/v3/a-line-through-a-leaf-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll12/v3/a-line-through-a-leaf-v3-light-720p.mp4">Open A Line Through a Leaf</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play A Line Through a Leaf" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for A Line Through a Leaf">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Trace the line through a green leaf, from the stem to the tip.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="chair-table-rug">Chair, Table, Rug</h2>
-          <span class="runtime">0:59</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll13/v3/chair-table-rug-v3-light-poster.jpg" aria-labelledby="chair-table-rug"
-            data-light-src="media/versions/ll13/v3/chair-table-rug-v3-light-720p.mp4" data-light-poster="media/versions/ll13/v3/chair-table-rug-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll13/v3/chair-table-rug-v3-dark-720p.mp4" data-dark-poster="media/versions/ll13/v3/chair-table-rug-v3-dark-poster.jpg">
-            <source src="media/versions/ll13/v3/chair-table-rug-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll13/v3/chair-table-rug-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll13/v3/chair-table-rug-v3-light-720p.mp4">Open Chair, Table, Rug</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Chair, Table, Rug" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Chair, Table, Rug">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Find the chair, table, and rug in a quiet little room.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="a-raindrop-makes-a-ring">A Raindrop Makes a Ring</h2>
-          <span class="runtime">0:50</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-light-poster.jpg" aria-labelledby="a-raindrop-makes-a-ring"
-            data-light-src="media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-light-720p.mp4" data-light-poster="media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-dark-720p.mp4" data-dark-poster="media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-dark-poster.jpg">
-            <source src="media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll14/v3/a-raindrop-makes-a-ring-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-light-720p.mp4">Open A Raindrop Makes a Ring</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play A Raindrop Makes a Ring" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for A Raindrop Makes a Ring">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Watch a raindrop make a ring that spreads across a puddle.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="hat-scarf-mitten">Hat, Scarf, Mitten</h2>
-          <span class="runtime">1:00</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll15/v3/hat-scarf-mitten-v3-light-poster.jpg" aria-labelledby="hat-scarf-mitten"
-            data-light-src="media/versions/ll15/v3/hat-scarf-mitten-v3-light-720p.mp4" data-light-poster="media/versions/ll15/v3/hat-scarf-mitten-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll15/v3/hat-scarf-mitten-v3-dark-720p.mp4" data-dark-poster="media/versions/ll15/v3/hat-scarf-mitten-v3-dark-poster.jpg">
-            <source src="media/versions/ll15/v3/hat-scarf-mitten-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll15/v3/hat-scarf-mitten-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll15/v3/hat-scarf-mitten-v3-light-720p.mp4">Open Hat, Scarf, Mitten</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Hat, Scarf, Mitten" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Hat, Scarf, Mitten">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Find the folded band, the fringe and the place for your thumb.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="the-stone-and-its-shadow">The Stone and Its Shadow</h2>
-          <span class="runtime">1:01</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll16/v3/the-stone-and-its-shadow-v3-light-poster.jpg" aria-labelledby="the-stone-and-its-shadow"
-            data-light-src="media/versions/ll16/v3/the-stone-and-its-shadow-v3-light-720p.mp4" data-light-poster="media/versions/ll16/v3/the-stone-and-its-shadow-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll16/v3/the-stone-and-its-shadow-v3-dark-720p.mp4" data-dark-poster="media/versions/ll16/v3/the-stone-and-its-shadow-v3-dark-poster.jpg">
-            <source src="media/versions/ll16/v3/the-stone-and-its-shadow-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll16/v3/the-stone-and-its-shadow-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll16/v3/the-stone-and-its-shadow-v3-light-720p.mp4">Open The Stone and Its Shadow</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play The Stone and Its Shadow" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for The Stone and Its Shadow">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Watch the shadow move as the stone stays in the same place.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="stripe-dot-stripe-dot">Stripe, Dot, Stripe, Dot</h2>
-          <span class="runtime">0:54</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll17/v3/stripe-dot-stripe-dot-v3-light-poster.jpg" aria-labelledby="stripe-dot-stripe-dot"
-            data-light-src="media/versions/ll17/v3/stripe-dot-stripe-dot-v3-light-720p.mp4" data-light-poster="media/versions/ll17/v3/stripe-dot-stripe-dot-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll17/v3/stripe-dot-stripe-dot-v3-dark-720p.mp4" data-dark-poster="media/versions/ll17/v3/stripe-dot-stripe-dot-v3-dark-poster.jpg">
-            <source src="media/versions/ll17/v3/stripe-dot-stripe-dot-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll17/v3/stripe-dot-stripe-dot-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll17/v3/stripe-dot-stripe-dot-v3-light-720p.mp4">Open Stripe, Dot, Stripe, Dot</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Stripe, Dot, Stripe, Dot" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Stripe, Dot, Stripe, Dot">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Say the pattern with the tiles: stripe, dot, stripe, dot. What comes next?</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="a-feather-drifts-down">A Feather Drifts Down</h2>
-          <span class="runtime">0:43</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll18/v3/a-feather-drifts-down-v3-light-poster.jpg" aria-labelledby="a-feather-drifts-down"
-            data-light-src="media/versions/ll18/v3/a-feather-drifts-down-v3-light-720p.mp4" data-light-poster="media/versions/ll18/v3/a-feather-drifts-down-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll18/v3/a-feather-drifts-down-v3-dark-720p.mp4" data-dark-poster="media/versions/ll18/v3/a-feather-drifts-down-v3-dark-poster.jpg">
-            <source src="media/versions/ll18/v3/a-feather-drifts-down-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll18/v3/a-feather-drifts-down-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll18/v3/a-feather-drifts-down-v3-light-720p.mp4">Open A Feather Drifts Down</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play A Feather Drifts Down" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for A Feather Drifts Down">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Follow a feather as it drifts down and settles beside a stone.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="two-halves-of-one-page">Two Halves of One Page</h2>
-          <span class="runtime">0:54</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll19/v3/two-halves-of-one-page-v3-light-poster.jpg" aria-labelledby="two-halves-of-one-page"
-            data-light-src="media/versions/ll19/v3/two-halves-of-one-page-v3-light-720p.mp4" data-light-poster="media/versions/ll19/v3/two-halves-of-one-page-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll19/v3/two-halves-of-one-page-v3-dark-720p.mp4" data-dark-poster="media/versions/ll19/v3/two-halves-of-one-page-v3-dark-poster.jpg">
-            <source src="media/versions/ll19/v3/two-halves-of-one-page-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll19/v3/two-halves-of-one-page-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll19/v3/two-halves-of-one-page-v3-light-720p.mp4">Open Two Halves of One Page</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play Two Halves of One Page" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for Two Halves of One Page">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Watch one sheet become two halves of the same size, then one whole again.</p>
-      </article>
-
-      <article class="lesson">
-        <header>
-          <h2 id="a-moon-in-the-window">A Moon in the Window</h2>
-          <span class="runtime">0:48</span>
-        </header>
-        <div class="player">
-          <video controls playsinline preload="none" width="1280" height="720"
-            poster="media/versions/ll20/v3/a-moon-in-the-window-v3-light-poster.jpg" aria-labelledby="a-moon-in-the-window"
-            data-light-src="media/versions/ll20/v3/a-moon-in-the-window-v3-light-720p.mp4" data-light-poster="media/versions/ll20/v3/a-moon-in-the-window-v3-light-poster.jpg"
-            data-dark-src="media/versions/ll20/v3/a-moon-in-the-window-v3-dark-720p.mp4" data-dark-poster="media/versions/ll20/v3/a-moon-in-the-window-v3-dark-poster.jpg">
-            <source src="media/versions/ll20/v3/a-moon-in-the-window-v3-light-720p.mp4" type="video/mp4">
-            <track src="media/versions/ll20/v3/a-moon-in-the-window-v3.en.vtt" kind="captions" srclang="en" label="English" default>
-            Your browser does not support embedded video. <a href="media/versions/ll20/v3/a-moon-in-the-window-v3-light-720p.mp4">Open A Moon in the Window</a>.
-          </video>
-          <button class="play" type="button" aria-label="Play A Moon in the Window" hidden>
-            <span aria-hidden="true"></span> Play
-          </button>
-        </div>
-        <p class="theme-choice" role="group" aria-label="Screen for A Moon in the Window">
-          <button type="button" class="theme-button" data-theme="light" aria-pressed="true">Light screen</button>
-          <button type="button" class="theme-button" data-theme="dark" aria-pressed="false">Dark screen</button>
-        </p>
-        <p class="player-status" role="status" hidden></p>
-        <p>Look out of an evening window: a little moon, one star, and one more. Goodnight.</p>
+        <p>Letters, counting, colors, shapes, and everyday words in one calm video. English captions are available in the player.</p>
+        <p><a href="https://www.youtube.com/watch?v=YOUTUBE_ID_TBD">Watch on YouTube</a></p>
+        <h3 id="lesson-list">In this video</h3>
+        <ol class="chapters" aria-labelledby="lesson-list">
+          <li>Letters A–Z</li>
+          <li>Count up and back</li>
+          <li>Red, Yellow, Blue Cloths</li>
+          <li>A Butterfly Visits a Flower</li>
+          <li>Circle, Square, Triangle</li>
+          <li>Two Socks Make a Pair</li>
+          <li>Cup, Bowl, Spoon</li>
+          <li>A Cloud Crosses the Hill</li>
+          <li>In, Beside, Above</li>
+          <li>A Snail Passes a Leaf</li>
+          <li>Tall and Short Towers</li>
+          <li>A Line Through a Leaf</li>
+          <li>Chair, Table, Rug</li>
+          <li>A Raindrop Makes a Ring</li>
+          <li>Hat, Scarf, Mitten</li>
+          <li>The Stone and Its Shadow</li>
+          <li>Stripe, Dot, Stripe, Dot</li>
+          <li>A Feather Drifts Down</li>
+          <li>Two Halves of One Page</li>
+          <li>A Moon in the Window</li>
+        </ol>
       </article>
     </section>
 
@@ -550,7 +69,7 @@
       <a href="media/little-lessons-play-cards.pdf">Print play cards <span>(PDF)</span></a>
     </aside>
 
-    <p class="site-versions"><a href="versions.html">See every version of each lesson</a></p>
+    <p class="site-versions"><a href="versions.html">Archive: every cut of each lesson, with captions</a></p>
   </main>
 </body>
 </html>

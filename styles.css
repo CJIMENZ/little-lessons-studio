@@ -78,7 +78,7 @@ h1, h2 {
 .runtime { color: var(--secondary); font-size: .91rem; font-variant-numeric: tabular-nums; }
 .lesson p { margin: .75rem .15rem 0; color: var(--secondary); }
 
-video {
+video, .player iframe {
   display: block;
   width: 100%;
   height: auto;
@@ -186,3 +186,9 @@ a { color: var(--green); }
 .theme-choice { display: flex; gap: .5rem; margin: .6rem .15rem 0 !important; }
 .theme-button { min-height: 40px; padding: .3rem .85rem; border: 1px solid var(--line); border-radius: 1.2rem; background: var(--panel); color: var(--ink); font: 600 .92rem/1 system-ui, sans-serif; cursor: pointer; }
 .theme-button[aria-pressed="true"] { background: #573d31; border-color: #573d31; color: #fff9ed; }
+
+/* Single combined video on the main page */
+.library.feature { grid-template-columns: minmax(0, 1fr); }
+.lesson h3 { margin: 1rem .15rem 0; font-family: Georgia, serif; font-weight: 400; font-size: 1.25rem; }
+.chapters { margin: .4rem .15rem 0; padding-left: 1.6rem; color: var(--secondary); columns: 16rem 2; column-gap: 2rem; }
+.chapters li { margin: .15rem 0; break-inside: avoid; }
