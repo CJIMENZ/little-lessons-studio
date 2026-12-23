@@ -1,0 +1,322 @@
+[
+  {
+    "id": "letters",
+    "label": "Lesson 1",
+    "title": "Letters A–Z",
+    "description": "Say each letter and name its picture, from apple to zipper.",
+    "runtime": "3:07",
+    "captions": "media/versions/ll01/v6/letters-a-z-v6.en.vtt",
+    "dark": {
+      "video": "media/versions/ll01/v6/letters-a-z-v6-dark-720p.mp4",
+      "picture": "media/versions/ll01/v6/letters-a-z-v6-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll01/v6/letters-a-z-v6-light-720p.mp4",
+      "picture": "media/versions/ll01/v6/letters-a-z-v6-light-poster.jpg"
+    }
+  },
+  {
+    "id": "counting",
+    "label": "Lesson 2",
+    "title": "Count up and back",
+    "description": "Count to ten and back to one. Point to each picture as you count.",
+    "runtime": "3:20",
+    "captions": "media/versions/ll02/v4/count-up-and-back-v4.en.vtt",
+    "dark": {
+      "video": "media/versions/ll02/v4/count-up-and-back-v4-dark-720p.mp4",
+      "picture": "media/versions/ll02/v4/count-up-and-back-v4-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll02/v4/count-up-and-back-v4-light-720p.mp4",
+      "picture": "media/versions/ll02/v4/count-up-and-back-v4-light-poster.jpg"
+    }
+  },
+  {
+    "id": "red-yellow-blue-cloths",
+    "label": "Lesson 3",
+    "title": "Red, Yellow, Blue Cloths",
+    "description": "Name red, yellow, and blue as three cloths change places.",
+    "runtime": "1:07",
+    "captions": "media/versions/ll03/v4/red-yellow-blue-cloths-v4.en.vtt",
+    "dark": {
+      "video": "media/versions/ll03/v4/red-yellow-blue-cloths-v4-dark-720p.mp4",
+      "picture": "media/versions/ll03/v4/red-yellow-blue-cloths-v4-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll03/v4/red-yellow-blue-cloths-v4-light-720p.mp4",
+      "picture": "media/versions/ll03/v4/red-yellow-blue-cloths-v4-light-poster.jpg"
+    }
+  },
+  {
+    "id": "butterfly-visits-a-flower",
+    "label": "Lesson 4",
+    "title": "A Butterfly Visits a Flower",
+    "description": "Follow a butterfly as it floats down and settles on a flower.",
+    "runtime": "0:57",
+    "captions": "media/versions/ll04/v4/butterfly-visits-a-flower-v4.en.vtt",
+    "dark": {
+      "video": "media/versions/ll04/v4/butterfly-visits-a-flower-v4-dark-720p.mp4",
+      "picture": "media/versions/ll04/v4/butterfly-visits-a-flower-v4-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll04/v4/butterfly-visits-a-flower-v4-light-720p.mp4",
+      "picture": "media/versions/ll04/v4/butterfly-visits-a-flower-v4-light-poster.jpg"
+    }
+  },
+  {
+    "id": "circle-square-triangle",
+    "label": "Lesson 5",
+    "title": "Circle, Square, Triangle",
+    "description": "Trace a circle, a square, and a triangle and look for their corners.",
+    "runtime": "1:15",
+    "captions": "media/versions/ll05/v4/circle-square-triangle-v4.en.vtt",
+    "dark": {
+      "video": "media/versions/ll05/v4/circle-square-triangle-v4-dark-720p.mp4",
+      "picture": "media/versions/ll05/v4/circle-square-triangle-v4-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll05/v4/circle-square-triangle-v4-light-720p.mp4",
+      "picture": "media/versions/ll05/v4/circle-square-triangle-v4-light-poster.jpg"
+    }
+  },
+  {
+    "id": "two-socks-make-a-pair",
+    "label": "Lesson 6",
+    "title": "Two Socks Make a Pair",
+    "description": "Put two socks together to make a pair. Can you count both pairs?",
+    "runtime": "1:04",
+    "captions": "media/versions/ll06/v4/two-socks-make-a-pair-v4.en.vtt",
+    "dark": {
+      "video": "media/versions/ll06/v4/two-socks-make-a-pair-v4-dark-720p.mp4",
+      "picture": "media/versions/ll06/v4/two-socks-make-a-pair-v4-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll06/v4/two-socks-make-a-pair-v4-light-720p.mp4",
+      "picture": "media/versions/ll06/v4/two-socks-make-a-pair-v4-light-poster.jpg"
+    }
+  },
+  {
+    "id": "cup-bowl-spoon",
+    "label": "Lesson 7",
+    "title": "Cup, Bowl, Spoon",
+    "description": "Find the cup, bowl, and spoon and look at their shapes.",
+    "runtime": "1:08",
+    "captions": "media/versions/ll07/v4/cup-bowl-spoon-v4.en.vtt",
+    "dark": {
+      "video": "media/versions/ll07/v4/cup-bowl-spoon-v4-dark-720p.mp4",
+      "picture": "media/versions/ll07/v4/cup-bowl-spoon-v4-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll07/v4/cup-bowl-spoon-v4-light-720p.mp4",
+      "picture": "media/versions/ll07/v4/cup-bowl-spoon-v4-light-poster.jpg"
+    }
+  },
+  {
+    "id": "cloud-crosses-the-hill",
+    "label": "Lesson 8",
+    "title": "A Cloud Crosses the Hill",
+    "description": "Follow a cloud as it drifts over a green hill.",
+    "runtime": "0:54",
+    "captions": "media/versions/ll08/v4/cloud-crosses-the-hill-v4.en.vtt",
+    "dark": {
+      "video": "media/versions/ll08/v4/cloud-crosses-the-hill-v4-dark-720p.mp4",
+      "picture": "media/versions/ll08/v4/cloud-crosses-the-hill-v4-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll08/v4/cloud-crosses-the-hill-v4-light-720p.mp4",
+      "picture": "media/versions/ll08/v4/cloud-crosses-the-hill-v4-light-poster.jpg"
+    }
+  },
+  {
+    "id": "in-beside-above",
+    "label": "Lesson 9",
+    "title": "In, Beside, Above",
+    "description": "Find the block in the tray, beside it, and above it.",
+    "runtime": "1:03",
+    "captions": "media/versions/ll09/v4/in-beside-above-v4.en.vtt",
+    "dark": {
+      "video": "media/versions/ll09/v4/in-beside-above-v4-dark-720p.mp4",
+      "picture": "media/versions/ll09/v4/in-beside-above-v4-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll09/v4/in-beside-above-v4-light-720p.mp4",
+      "picture": "media/versions/ll09/v4/in-beside-above-v4-light-poster.jpg"
+    }
+  },
+  {
+    "id": "a-snail-passes-a-leaf",
+    "label": "Lesson 10",
+    "title": "A Snail Passes a Leaf",
+    "description": "Watch a slow snail pass a resting leaf. The leaf stays; the snail moves on.",
+    "runtime": "0:56",
+    "captions": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3-dark-720p.mp4",
+      "picture": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-720p.mp4",
+      "picture": "media/versions/ll10/v3/a-snail-passes-a-leaf-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "tall-and-short-towers",
+    "label": "Lesson 11",
+    "title": "Tall and Short Towers",
+    "description": "Compare two towers that share the same baseline. Which one reaches higher?",
+    "runtime": "0:57",
+    "captions": "media/versions/ll11/v3/tall-and-short-towers-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll11/v3/tall-and-short-towers-v3-dark-720p.mp4",
+      "picture": "media/versions/ll11/v3/tall-and-short-towers-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll11/v3/tall-and-short-towers-v3-light-720p.mp4",
+      "picture": "media/versions/ll11/v3/tall-and-short-towers-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "a-line-through-a-leaf",
+    "label": "Lesson 12",
+    "title": "A Line Through a Leaf",
+    "description": "Trace the line through a green leaf, from the stem to the tip.",
+    "runtime": "0:46",
+    "captions": "media/versions/ll12/v3/a-line-through-a-leaf-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll12/v3/a-line-through-a-leaf-v3-dark-720p.mp4",
+      "picture": "media/versions/ll12/v3/a-line-through-a-leaf-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll12/v3/a-line-through-a-leaf-v3-light-720p.mp4",
+      "picture": "media/versions/ll12/v3/a-line-through-a-leaf-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "chair-table-rug",
+    "label": "Lesson 13",
+    "title": "Chair, Table, Rug",
+    "description": "Find the chair, table, and rug in a quiet little room.",
+    "runtime": "0:59",
+    "captions": "media/versions/ll13/v3/chair-table-rug-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll13/v3/chair-table-rug-v3-dark-720p.mp4",
+      "picture": "media/versions/ll13/v3/chair-table-rug-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll13/v3/chair-table-rug-v3-light-720p.mp4",
+      "picture": "media/versions/ll13/v3/chair-table-rug-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "a-raindrop-makes-a-ring",
+    "label": "Lesson 14",
+    "title": "A Raindrop Makes a Ring",
+    "description": "Watch a raindrop make a ring that spreads across a puddle.",
+    "runtime": "0:50",
+    "captions": "media/versions/ll14/v3/a-raindrop-makes-a-ring-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-dark-720p.mp4",
+      "picture": "media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-light-720p.mp4",
+      "picture": "media/versions/ll14/v3/a-raindrop-makes-a-ring-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "hat-scarf-mitten",
+    "label": "Lesson 15",
+    "title": "Hat, Scarf, Mitten",
+    "description": "Find the folded band, the fringe and the place for your thumb.",
+    "runtime": "1:00",
+    "captions": "media/versions/ll15/v3/hat-scarf-mitten-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll15/v3/hat-scarf-mitten-v3-dark-720p.mp4",
+      "picture": "media/versions/ll15/v3/hat-scarf-mitten-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll15/v3/hat-scarf-mitten-v3-light-720p.mp4",
+      "picture": "media/versions/ll15/v3/hat-scarf-mitten-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "the-stone-and-its-shadow",
+    "label": "Lesson 16",
+    "title": "The Stone and Its Shadow",
+    "description": "Watch the shadow move as the stone stays in the same place.",
+    "runtime": "1:01",
+    "captions": "media/versions/ll16/v3/the-stone-and-its-shadow-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll16/v3/the-stone-and-its-shadow-v3-dark-720p.mp4",
+      "picture": "media/versions/ll16/v3/the-stone-and-its-shadow-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll16/v3/the-stone-and-its-shadow-v3-light-720p.mp4",
+      "picture": "media/versions/ll16/v3/the-stone-and-its-shadow-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "stripe-dot-stripe-dot",
+    "label": "Lesson 17",
+    "title": "Stripe, Dot, Stripe, Dot",
+    "description": "Say the pattern with the tiles: stripe, dot, stripe, dot. What comes next?",
+    "runtime": "0:54",
+    "captions": "media/versions/ll17/v3/stripe-dot-stripe-dot-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll17/v3/stripe-dot-stripe-dot-v3-dark-720p.mp4",
+      "picture": "media/versions/ll17/v3/stripe-dot-stripe-dot-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll17/v3/stripe-dot-stripe-dot-v3-light-720p.mp4",
+      "picture": "media/versions/ll17/v3/stripe-dot-stripe-dot-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "a-feather-drifts-down",
+    "label": "Lesson 18",
+    "title": "A Feather Drifts Down",
+    "description": "Follow a feather as it drifts down and settles beside a stone.",
+    "runtime": "0:43",
+    "captions": "media/versions/ll18/v3/a-feather-drifts-down-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll18/v3/a-feather-drifts-down-v3-dark-720p.mp4",
+      "picture": "media/versions/ll18/v3/a-feather-drifts-down-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll18/v3/a-feather-drifts-down-v3-light-720p.mp4",
+      "picture": "media/versions/ll18/v3/a-feather-drifts-down-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "two-halves-of-one-page",
+    "label": "Lesson 19",
+    "title": "Two Halves of One Page",
+    "description": "Watch one sheet become two halves of the same size, then one whole again.",
+    "runtime": "0:54",
+    "captions": "media/versions/ll19/v3/two-halves-of-one-page-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll19/v3/two-halves-of-one-page-v3-dark-720p.mp4",
+      "picture": "media/versions/ll19/v3/two-halves-of-one-page-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll19/v3/two-halves-of-one-page-v3-light-720p.mp4",
+      "picture": "media/versions/ll19/v3/two-halves-of-one-page-v3-light-poster.jpg"
+    }
+  },
+  {
+    "id": "a-moon-in-the-window",
+    "label": "Lesson 20",
+    "title": "A Moon in the Window",
+    "description": "Look out of an evening window: a little moon, one star, and one more. Goodnight.",
+    "runtime": "0:48",
+    "captions": "media/versions/ll20/v3/a-moon-in-the-window-v3.en.vtt",
+    "dark": {
+      "video": "media/versions/ll20/v3/a-moon-in-the-window-v3-dark-720p.mp4",
+      "picture": "media/versions/ll20/v3/a-moon-in-the-window-v3-dark-poster.jpg"
+    },
+    "light": {
+      "video": "media/versions/ll20/v3/a-moon-in-the-window-v3-light-720p.mp4",
+      "picture": "media/versions/ll20/v3/a-moon-in-the-window-v3-light-poster.jpg"
+    }
+  }
+]

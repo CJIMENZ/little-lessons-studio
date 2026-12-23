@@ -27,7 +27,7 @@ function versionCard(episode, version) {
     el("h3", { id: titleId, text: `${label(version)} · ${version.date}` }),
     version.runtime ? el("span", { class: "runtime", text: version.runtime }) : null);
   card.append(header);
-  if (version.status) card.append(el("p", { class: "version-status", text: version.status }));
+  if (version.status) card.append(el("p", { class: version.status === "Current cut" ? "version-status now" : "version-status", text: version.status }));
   if (typeof version.variantOf === "string") card.append(el("p", { class: "version-variant", text: `Theme variant of ${version.variantOf}: same timing, narration, sounds and captions.` }));
   card.append(el("p", { class: "version-summary", text: version.summary }));
 
@@ -45,7 +45,7 @@ function versionCard(episode, version) {
   if (Array.isArray(version.changes) && version.changes.length) {
     const list = el("ul", { class: "version-changes" });
     for (const change of version.changes) if (typeof change === "string") list.append(el("li", { text: change }));
-    card.append(list);
+    card.append(el("details", {}, el("summary", { text: "What changed" }), list));
   }
 
   const links = el("p", { class: "version-links" });
@@ -76,6 +76,8 @@ async function load() {
       root.append(section);
     }
     status.hidden = true;
+    // The list is drawn after the page loads, so a saved link such as #ll05-title is followed here.
+    if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: "instant" });
   } catch {
     status.textContent = "The versions list couldn’t load. Reload the page to try again.";
   }

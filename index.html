@@ -1,74 +1,47 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6eddf">
-  <meta name="description" content="Quiet, illustrated videos for practicing letters, counting, colors, shapes, and everyday words.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com; font-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>Little Lessons</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17121f">
+<meta name="description" content="Quiet, illustrated videos for practicing letters, counting, colors, shapes, and everyday words.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; font-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Little Lessons</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16.0 2.0L20.1 11.3L30.3 12.4L22.7 19.2L24.8 29.1L16.0 24.0L7.2 29.1L9.3 19.2L1.7 12.4L11.9 11.3z' fill='%23f6b45e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=bedtime-look-1">
+<script defer src="player.js?v=bedtime-look-1"></script>
 </head>
 <body>
-  <main>
-    <header class="hero">
-      <div>
-        <h1>Little<br class="title-break"> Lessons</h1>
-        <p>Look, listen, and say it together.</p>
-      </div>
-      <img src="media/cover.webp" width="563" height="300" alt="">
-    </header>
+<header id="site">
+  <a class="logo" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.0 2.0L20.1 11.3L30.3 12.4L22.7 19.2L24.8 29.1L16.0 24.0L7.2 29.1L9.3 19.2L1.7 12.4L11.9 11.3z"/></svg><span>Little Lessons</span></a>
+  <nav aria-label="Main"><a href="#lessons">Lessons</a><a href="#play-cards">Play cards</a><a href="versions.html">Archive</a></nav>
+</header>
+<main>
+  <section id="all-lessons" class="hero" aria-labelledby="hero-title">
+    <img src="media/cover.webp" width="563" height="300" alt="">
+    <div class="hero-text">
+      <p class="tag">All twenty lessons · about 24 minutes</p>
+      <h1 id="hero-title">Little Lessons</h1>
+      <p class="lead">Look, listen, and say it together.</p>
+      <p class="more">Letters, counting, colors, shapes, and everyday words in one calm video. English captions are available in the player.</p>
+      <div class="cta" hidden><button class="go" id="watch-all">▶&#xFE0E; Watch</button><button id="today" hidden>Today’s lesson</button></div>
+    </div>
+  </section>
+  <p id="status" role="status"></p>
+  <noscript><p class="plain">Turn on JavaScript for the lesson player, or <a href="https://www.youtube.com/watch?v=VKHFuQuJnc0">watch all twenty lessons on YouTube</a>.</p></noscript>
+  <section id="lessons" aria-label="Lessons"><ol id="lesson-list"></ol></section>
+  <section id="play-cards" class="strip" aria-labelledby="activity-title">
+    <div><h2 id="activity-title">Play away from the screen</h2><p>Find a letter, name a picture, or take turns counting.</p></div>
+    <a class="button go" href="media/little-lessons-play-cards.pdf">Print play cards <small>(PDF)</small></a>
+  </section>
+</main>
+<footer id="foot"><a href="versions.html">Archive: every cut of each lesson, with captions</a><a href="https://www.youtube.com/watch?v=VKHFuQuJnc0">Watch on YouTube</a></footer>
 
-    <section class="library feature" aria-label="Lessons">
-      <article class="lesson">
-        <header>
-          <h2 id="all-lessons">Little Lessons: all twenty lessons</h2>
-          <span class="runtime">about 24 minutes</span>
-        </header>
-        <div class="player">
-          <iframe width="1280" height="720" loading="lazy" allowfullscreen
-            src="https://www.youtube-nocookie.com/embed/VKHFuQuJnc0?rel=0"
-            title="Little Lessons: all twenty lessons"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="encrypted-media; picture-in-picture; fullscreen"></iframe>
-        </div>
-        <p>Letters, counting, colors, shapes, and everyday words in one calm video. English captions are available in the player.</p>
-        <p><a href="https://www.youtube.com/watch?v=VKHFuQuJnc0">Watch on YouTube</a></p>
-        <h3 id="lesson-list">In this video</h3>
-        <ol class="chapters" aria-labelledby="lesson-list">
-          <li>Letters A–Z</li>
-          <li>Count up and back</li>
-          <li>Red, Yellow, Blue Cloths</li>
-          <li>A Butterfly Visits a Flower</li>
-          <li>Circle, Square, Triangle</li>
-          <li>Two Socks Make a Pair</li>
-          <li>Cup, Bowl, Spoon</li>
-          <li>A Cloud Crosses the Hill</li>
-          <li>In, Beside, Above</li>
-          <li>A Snail Passes a Leaf</li>
-          <li>Tall and Short Towers</li>
-          <li>A Line Through a Leaf</li>
-          <li>Chair, Table, Rug</li>
-          <li>A Raindrop Makes a Ring</li>
-          <li>Hat, Scarf, Mitten</li>
-          <li>The Stone and Its Shadow</li>
-          <li>Stripe, Dot, Stripe, Dot</li>
-          <li>A Feather Drifts Down</li>
-          <li>Two Halves of One Page</li>
-          <li>A Moon in the Window</li>
-        </ol>
-      </article>
-    </section>
-
-    <aside class="activity" aria-labelledby="activity-title">
-      <div>
-        <h2 id="activity-title">Play away from the screen</h2>
-        <p>Find a letter, name a picture, or take turns counting.</p>
-      </div>
-      <a href="media/little-lessons-play-cards.pdf">Print play cards <span>(PDF)</span></a>
-    </aside>
-
-    <p class="site-versions"><a href="versions.html">Archive: every cut of each lesson, with captions</a></p>
-  </main>
+<dialog id="theatre" aria-labelledby="t-title">
+  <div class="t-bar"><h2 id="t-title"></h2><button id="t-close" aria-label="Close and go back to the lessons">✕ Close</button></div>
+  <div id="t-screen"></div>
+  <p id="t-note" role="status"></p>
+  <div class="t-foot"><button id="t-switch"></button><a id="t-link"></a></div>
+</dialog>
 </body>
 </html>
