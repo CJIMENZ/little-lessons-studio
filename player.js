@@ -91,6 +91,9 @@ function card(lesson) {
   art.setAttribute("aria-label", `Watch ${lesson.label}: ${lesson.title}`);
   const image = make("img");
   image.loading = "lazy";
+  image.decoding = "async";
+  image.width = 1280;
+  image.height = 720;
   image.src = lesson.light.picture;
   image.alt = "";
   art.append(image, make("span", "play"));

@@ -20,6 +20,15 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
+// A film's still picture is fetched only when the film is near the screen (there are over a hundred).
+const posters = new IntersectionObserver((entries) => {
+  for (const { isIntersecting, target } of entries) {
+    if (!isIntersecting) continue;
+    target.setAttribute("poster", target.dataset.poster);
+    posters.unobserve(target);
+  }
+}, { rootMargin: "800px 0px" });
+
 function versionCard(episode, version) {
   const titleId = `${episode.id}-${version.id}${typeof version.theme === "string" ? `-${version.theme}` : ""}`;
   const card = el("article", { class: "lesson version", "aria-labelledby": titleId });
@@ -33,7 +42,11 @@ function versionCard(episode, version) {
 
   if (ok(version.video, mediaPath)) {
     const video = el("video", { controls: "", playsinline: "", preload: "none", width: "1280", height: "720" });
-    if (ok(version.poster, mediaPath)) video.setAttribute("poster", version.poster);
+    video.setAttribute("aria-label", `${episode.title}, ${label(version)}`);
+    if (ok(version.poster, mediaPath)) {
+      video.dataset.poster = version.poster;
+      posters.observe(video);
+    }
     video.append(el("source", { src: version.video, type: "video/mp4" }));
     if (ok(version.captions, mediaPath)) video.append(el("track", { src: version.captions, kind: "captions", srclang: "en", label: "English", default: "" }));
     video.addEventListener("play", () => {
